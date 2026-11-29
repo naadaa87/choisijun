@@ -64,6 +64,11 @@ export const LEAD_SOURCES = [
     q: `SELECT id AS ref, created_at AS at, kind, ${J('name', 'org')} AS name, ${J('phone', 'email')} AS contact, TRIM(title || char(10) || message) AS text, status FROM inquiries` },
   { site: 'myeonmyeon', bind: 'DB_MYEONMYEON', label: '문의', by: 'id',
     q: `SELECT id AS ref, created_at AS at, kind, ${J('name', 'org')} AS name, ${J('phone', 'email')} AS contact, TRIM(title || char(10) || message) AS text, status FROM inquiries` },
+  { site: 'myeonmyeon', bind: 'DB_MYEONMYEON', label: '제휴·협찬', by: 'id',
+    q: `SELECT id AS ref, created_at AS at, CASE kind WHEN 'launch' THEN '신제품 소개·정보 등록' WHEN 'sample' THEN '시식단·제품 협찬' WHEN 'content' THEN '콘텐츠 협업·광고'
+        WHEN 'event' THEN '행사·시식회·팝업' WHEN 'commerce' THEN '라면몰·판매 제휴' WHEN 'data' THEN '데이터·리포트' WHEN 'media' THEN '취재·미디어' ELSE '그 밖의 제안' END AS kind,
+        ${J('company', N('brand'), 'name', P('· ', 'role'))} AS name, ${J(N('phone'), 'email')} AS contact,
+        TRIM(title || CASE budget WHEN 'none' THEN ' · 예산 미정' WHEN 'product' THEN ' · 제품 제공만' WHEN 's' THEN ' · 100만 원 미만' WHEN 'm' THEN ' · 100만~500만 원' WHEN 'l' THEN ' · 500만 원 이상' ELSE '' END || ${P(' · 시기 ', 'period')} || char(10) || message) AS text, status FROM proposals` },
   { site: 'myeonmyeon', bind: 'DB_MYEONMYEON', label: '정보 제보·오류', by: 'id', soft: true,
     q: `SELECT id AS ref, created_at AS at, kind, '' AS name, ${N('contact')} AS contact, TRIM(${P('라면 ', 'slug')} || char(10) || message) AS text, status FROM reports` },
   { site: 'mychallenge', bind: 'DB_MYCHALLENGE', label: '참가 신청', by: 'id',
