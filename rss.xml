@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:49:07 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:49:28 +0900</lastBuildDate>
     <item>
-      <title>사업을 접는 이유, 공간이 아니라 구조였습니다 — 시작 전에 보는 네 가지 | 최시준</title>
-      <link>https://choisijun.com/insights/structure-not-space</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/structure-not-space</guid>
-      <description>여러 브랜드를 실험하며 접은 사업도 있습니다. 돌아보면 공통점은 공간이 나빠서가 아니라 구조가 틀려서였습니다. 그 경험에서 나온, 시작하기 전에 확인하는 네 가지 구조를 적었습니다.</description>
-      <category>생각</category>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
+      <title>렌트프리 대신 수익쉐어 — 수익을 나누는 임대가 맞는 건물, 안 맞는 건물 | 최시준</title>
+      <link>https://choisijun.com/insights/revenue-share-lease</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/revenue-share-lease</guid>
+      <description>렌트프리는 공실을 빨리 채우는 데 쓰이지만, 기간이 끝난 뒤의 위험은 그대로 남습니다. 수익을 나누는 임대(수익쉐어)가 건물주에게 맞는 경우와 맞지 않는 경우, 그리고 계약 전에 정해야 할 보고 체계를 정리했습니다.</description>
+      <category>건물 기획</category>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>건물 기획 가이드 — 통건물 공실, 마스터리스, 1층 기획 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-building</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-building</guid>
+      <description>통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.</description>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>사업을 접는 이유, 공간이 아니라 구조였습니다 — 시작 전에 보는 네 가지 | 최시준</title>
+      <link>https://choisijun.com/insights/structure-not-space</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/structure-not-space</guid>
+      <description>여러 브랜드를 실험하며 접은 사업도 있습니다. 돌아보면 공통점은 공간이 나빠서가 아니라 구조가 틀려서였습니다. 그 경험에서 나온, 시작하기 전에 확인하는 네 가지 구조를 적었습니다.</description>
+      <category>생각</category>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -205,13 +220,6 @@
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>건물 기획 가이드 — 통건물 공실, 마스터리스, 1층 기획 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-building</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-building</guid>
-      <description>통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.</description>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>파티룸 · 공간대여 창업 가이드 — 계약 전 점검부터 첫 달까지 | 최시준</title>
       <link>https://choisijun.com/insights/topic-startup</link>
       <guid isPermaLink="true">https://choisijun.com/insights/topic-startup</guid>
@@ -294,13 +302,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/unmanned-store-trend</guid>
       <description>고용원 없는 자영업자가 430만 명을 넘었습니다. 무인 매장이 늘어나는 이유를 인건비 하나로 보면 절반만 보입니다. 24시간 수요, 미리 결제하는 습관, 운영을 시스템으로 옮길 수 있게 된 변화를 현장에서 본 대로 정리했습니다.</description>
       <category>시장 · 산업</category>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>개인정보처리방침 | 최시준 · ㈜블랭크</title>
-      <link>https://choisijun.com/privacy</link>
-      <guid isPermaLink="true">https://choisijun.com/privacy</guid>
-      <description>최시준 홈페이지(choisijun.com)를 운영하는 ㈜블랭크의 개인정보처리방침입니다. 수집 항목, 이용 목적, 보관 기간, 처리 위탁, 이용자 권리를 안내합니다.</description>
       <pubDate>Wed, 18 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
