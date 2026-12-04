@@ -6,20 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:41:33 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:49:00 +0900</lastBuildDate>
     <item>
-      <title>고등학생에게 전공을 설명하는 법 — 학과 소개보다 대학생의 지금·과거·앞으로 | 최시준</title>
-      <link>https://choisijun.com/insights/career-class-for-teens</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/career-class-for-teens</guid>
-      <description>고등학생에게 전공을 설명할 때 학과 소개서를 읽어 주면 잘 남지 않습니다. 진로교육 메이저리그에서 쓴 순서, 학생이 먼저 자기를 말하고 대학생 멘토가 지금·과거·앞으로를 이야기하는 방식을 정리했습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <title>공간대여 전문가는 무슨 일을 하나 — 발굴에서 발전까지 일곱 단계 | 최시준</title>
+      <link>https://choisijun.com/insights/what-a-space-rental-expert-does</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/what-a-space-rental-expert-does</guid>
+      <description>공간대여 전문가는 인테리어를 잘하는 사람이 아니라 매물 발굴부터 운영과 개선까지 전 과정을 여러 번 겪어 본 사람입니다. 10년 동안 340개+ 공간을 만들며 반복한 일곱 단계를 순서대로 정리했습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
+      <link>https://choisijun.com/media</link>
+      <guid isPermaLink="true">https://choisijun.com/media</guid>
+      <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
+      <link>https://choisijun.com/insights</link>
+      <guid isPermaLink="true">https://choisijun.com/insights</guid>
+      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-story</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
+      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>고등학생에게 전공을 설명하는 법 — 학과 소개보다 대학생의 지금·과거·앞으로 | 최시준</title>
+      <link>https://choisijun.com/insights/career-class-for-teens</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/career-class-for-teens</guid>
+      <description>고등학생에게 전공을 설명할 때 학과 소개서를 읽어 주면 잘 남지 않습니다. 진로교육 메이저리그에서 쓴 순서, 학생이 먼저 자기를 말하고 대학생 멘토가 지금·과거·앞으로를 이야기하는 방식을 정리했습니다.</description>
+      <category>강연 · 교육</category>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -44,24 +73,10 @@
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
-      <link>https://choisijun.com/media</link>
-      <guid isPermaLink="true">https://choisijun.com/media</guid>
-      <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>미디어 키트 — 최시준 공식 프로필·사진·강연 주제 | 최시준</title>
       <link>https://choisijun.com/mediakit</link>
       <guid isPermaLink="true">https://choisijun.com/mediakit</guid>
       <description>기사와 행사 안내, 강연 포스터에 바로 쓸 수 있는 최시준(㈜블랭크 대표, 공간수익화·공실개발 전문가)의 공식 프로필, 사진, 강연·인터뷰 주제, 강의·출연 이력을 모았습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
-      <link>https://choisijun.com/insights</link>
-      <guid isPermaLink="true">https://choisijun.com/insights</guid>
-      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -107,13 +122,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/cau-hon-mentors</guid>
       <description>2014년 중앙대 경영경제대학과 졸업생 멘토단 CAU HON을 함께 만들었습니다. 첫 학기에 동문 멘토 176명이 모였고, 직무별 테이블에 둘러앉아 묻고 답하는 형식이 멘토단의 대표 프로그램이 됐습니다.</description>
       <category>사업 이야기</category>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -293,14 +301,6 @@
       <description>파티룸 시장은 2017년 이후 &#x27;어떻게 꾸민 방인가&#x27;에서 &#x27;누가 무엇을 하러 오는가&#x27;로 바뀌었습니다. 테마 파티룸부터 게임파티룸, 객실형까지 직접 운영하며 본 변화와 2025 국민여가활동조사의 숫자를 함께 정리했습니다.</description>
       <category>시장 · 산업</category>
       <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>청춘문화연구소 초대 소장으로 일한 일곱 달 — 2014년, 대학생 46명과 | 최시준</title>
-      <link>https://choisijun.com/insights/youth-culture-lab-2014</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/youth-culture-lab-2014</guid>
-      <description>2014년 2월부터 9월까지 (사)청년we함 직속 청춘문화연구소의 초대 소장을 맡았습니다. 전국 대학생 46명과 매주 토요일에 모여 기획안을 쓰고 행사를 열며, 사람이 스스로 움직이게 하는 구조를 배웠습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
