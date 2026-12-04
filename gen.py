@@ -137,16 +137,20 @@ def region_file(r):
 # 페이지 목록
 #   key, file, nav, title, description, keywords, breadcrumb, schema type
 # ------------------------------------------------------------------
-BASE_KEYWORDS = "최시준, 최시준 대표, 공실개발, 공간수익화, 쏘플파티룸, 파티룸 창업, 공간대여 창업, 무인공간"
+BASE_KEYWORDS = "최시준, 최시준 대표, 공실개발, 공간수익화, 공간대여 전문가, 쏘플파티룸, 파티룸 창업, 공간대여 창업, 무인공간"
 PAGES = [
     dict(key="home", file="index.html", nav=None, crumb=None, schema="WebPage",
          title="최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표",
          desc=f"비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 {S['sidoAll']}개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.",
-         keywords=f"{BASE_KEYWORDS}, 공간브랜딩, 공실 상담, 파티룸 컨설팅, 소셜팩토리, 플레이션"),
+         keywords=f"{BASE_KEYWORDS}, 공간대여 컨설팅, 공간브랜딩, 공실 상담, 파티룸 컨설팅, 소셜팩토리, 플레이션"),
     dict(key="about", file="about.html", nav="소개", crumb="소개", schema="AboutPage",
          title="최시준 소개 — 340개+ 공간을 만든 공간수익화 전문가",
          desc="현대엔지니어링 자산관리팀에서 출발해 소셜팩토리, 두둠칫, 쏘플파티룸, 공백까지. 최시준의 이력과 타임라인, 일하는 원칙, 강의·대외활동을 정리했습니다.",
          keywords=f"{BASE_KEYWORDS}, 최시준 프로필, 최시준 강의, TEDxCAU, 중앙대학교"),
+    dict(key="space-rental", file="space-rental.html", nav=None, crumb="공간대여 전문가", schema="ProfilePage",
+         title="공간대여 전문가 최시준 — 340개+ 공간을 직접 발굴·기획·디자인·운영",
+         desc=f"공간대여 한 분야에서 10년. 최시준은 매물 발굴과 부동산 검토부터 기획, 디자인, 오픈, 무인 운영, 확장까지 340개가 넘는 공간을 직접 만든 공간대여 전문가입니다. 파티룸·모임공간·게임파티룸·행사홀 등 {S['types']}가지 유형의 기록과 판단기준을 모았습니다.",
+         keywords=f"공간대여 전문가, 공간대여 컨설팅, 공간대여 사업, 공간대여업, 파티룸 전문가, 공간 기획 전문가, 공간대여 창업 상담, 공간대여 강연, {BASE_KEYWORDS}"),
     dict(key="brands", file="brands.html", nav="브랜드", crumb="브랜드", schema="CollectionPage",
          title="브랜드 — 쏘플파티룸·소셜팩토리·플레이션·공백 | 최시준",
          desc="무인 파티룸 쏘플파티룸, 모임공간 소셜팩토리, 게임파티룸 플레이션, 공실개발 공백, 무인 디저트카페 밍글, 레스텔까지. 최시준이 직접 만들고 운영한 공간 브랜드입니다.",
@@ -442,7 +446,7 @@ TOPICS = [
          pin=["party-room-startup-criteria", "unmanned-business-types", "first-month-checklist"],
          extra=["rental-business-is-structure", "fixed-cost-first", "numbers-for-founders", "basement-upper-floor-vacancy"],
          terms=["space-rental", "party-room", "game-party-room", "room-type-party", "fixed-cost", "break-even", "contribution-margin"],
-         links=[("contact.html?inquiry=diagnosis", "창업 전 공간 진단 문의"), ("books.html", "전자책 《예약되는 공간》"), ("services.html", "창업 교육 안내"), ("portfolio.html", "공간 포트폴리오")]),
+         links=[("space-rental.html", "공간대여 전문가 최시준"), ("contact.html?inquiry=diagnosis", "창업 전 공간 진단 문의"), ("books.html", "전자책 《예약되는 공간》"), ("services.html", "창업 교육 안내"), ("portfolio.html", "공간 포트폴리오")]),
     dict(cat="무인 운영", slug="unmanned", name="무인공간 운영 가이드",
          title="무인공간 운영 가이드 — 예약 · 출입 · 정산 · 청소 시스템 | 최시준",
          h1='무인공간 <span class="accent">운영 가이드</span>',
@@ -465,7 +469,7 @@ TOPICS = [
          pin=["reading-commercial-vacancy-rate", "beyond-buy-and-sell", "party-room-market-since-2017"],
          extra=["vacancy-hidden-costs", "long-term-vacancy-five-checks"],
          terms=["vacancy-rate", "income-return", "space-rental", "purpose-space"],
-         links=[("contact.html?inquiry=diagnosis", "내 건물 조건으로 진단 문의"), ("cases.html", "유형별 사례")]),
+         links=[("space-rental.html", "공간대여 전문가 최시준"), ("contact.html?inquiry=diagnosis", "내 건물 조건으로 진단 문의"), ("cases.html", "유형별 사례")]),
     dict(cat="사업 이야기", slug="story", name="사업 이야기",
          title="최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준",
          h1='모임공간 하나에서 <span class="accent">340개 공간</span>까지',
@@ -549,18 +553,19 @@ BLANK_ID = f"{DOMAIN}/#blank"
 PERSON = {
     "@type": "Person", "@id": PERSON_ID,
     "name": "최시준", "alternateName": ["Choi Si-jun", "Sijun Choi", "최시준 대표"],
-    "jobTitle": "공간수익화 · 공실개발 전문가",
-    "description": "10년+ 340개+ 공간을 직접 기획·오픈·운영한 공간수익화·공실개발 전문가. 쏘플파티룸 대표, ㈜블랭크 대표.",
+    "jobTitle": ["공간수익화 · 공실개발 전문가", "공간대여 전문가"],
+    "description": "10년+ 340개+ 공간을 직접 기획·오픈·운영한 공간수익화·공실개발 전문가이자 공간대여 전문가. 매물 발굴부터 기획·디자인·운영·확장까지 직접 해 왔다. 쏘플파티룸 대표, ㈜블랭크 대표.",
     "url": f"{DOMAIN}/", "image": f"{DOMAIN}/assets/profile.jpg",
     "email": "runactivator@naver.com", "telephone": "010-2384-9580",
     "nationality": {"@type": "Country", "name": "대한민국"},
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "중앙대학교"},
     "worksFor": {"@id": BLANK_ID},
     "knowsAbout": ["공실개발", "공간수익화", "상가 공실 활용", "건물 기획", "통건물 공실", "마스터리스", "위탁운영", "용도변경",
-                   "무인공간 운영", "무인 매장 운영", "파티룸 창업", "공간대여 창업", "공간대여 시장", "공간브랜딩", "상권 분석", "창업 교육"],
+                   "무인공간 운영", "무인 매장 운영", "파티룸 창업", "공간대여 창업", "공간대여 시장", "공간브랜딩", "상권 분석", "창업 교육",
+                   "공간대여", "공간대여 사업 기획", "공간대여 운영", "파티룸 운영", "모임공간 기획", "상업공간 매물 검토"],
     "hasOccupation": {"@type": "Occupation", "name": "공간수익화 · 공실개발 컨설턴트",
                       "occupationLocation": {"@type": "Country", "name": "대한민국"},
-                      "skills": "공실 진단, 공간 기획, 무인 운영 설계, 건물 기획, 창업 교육"},
+                      "skills": "공실 진단, 매물 발굴·검토, 공간대여 기획, 공간 기획, 무인 운영 설계, 건물 기획, 창업 교육"},
     "sameAs": ["https://www.threads.com/@sijun.choi", "https://www.instagram.com/sijun.choi"],
     "brand": [{"@type": "Brand", "name": n, "url": u} for n, u in [
         ("쏘플파티룸", "https://ssople.com"), ("플레이션", "https://playtion.kr"), ("소셜팩토리", "https://socialfactory.co.kr"),
@@ -634,14 +639,20 @@ def jsonld(page, body):
     if bc:
         webpage["breadcrumb"] = bc
     key = page['key']
-    if key in ("about", "mediakit"):
+    if key in ("about", "mediakit", "space-rental"):
         webpage["mainEntity"] = {"@id": PERSON_ID}
+    if key == "space-rental":
+        qa = faq_from(body, r'<details class="faq-item"><summary>(.*?)</summary><p>(.*?)</p>')
+        if qa:
+            graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": qa})
+        graph.append({"@type": "Service", "name": "공간대여 기획 · 운영 자문", "provider": {"@id": PERSON_ID}, "areaServed": "KR",
+                      "serviceType": ["공간대여 창업 진단", "공간대여 창업 교육", "운영 중인 공간 점검", "공간대여 강연 · 자문"], "url": url})
     if key in ("home", "media"):
         graph.append(VIDEO)
     if key == "home":
         graph.append({"@type": "ProfessionalService", "name": "최시준 — 공실개발 · 공간수익화 컨설팅",
                       "url": f"{DOMAIN}/", "provider": {"@id": PERSON_ID}, "areaServed": "KR",
-                      "serviceType": ["공실개발 컨설팅", "공간수익화 진단", "파티룸·공간대여 창업 교육", "강의·세미나", "제휴·공동사업"]})
+                      "serviceType": ["공실개발 컨설팅", "공간수익화 진단", "공간대여 기획·운영 자문", "파티룸·공간대여 창업 교육", "강의·세미나", "제휴·공동사업"]})
     if key == "books":
         graph.extend(BOOKS)
     if key == "services":
@@ -825,12 +836,13 @@ def footer():
       <div class="footer-inner">
         <div class="footer-brand">
           <p class="footer-logo">CHOI SIJUN<span class="accent">.</span></p>
-          <p>공간을 수익공간으로 바꾸는 사람.<br />공실개발 · 공간수익화 · 무인공간 · 공간대여 창업</p>
+          <p>공간을 수익공간으로 바꾸는 사람.<br />공실개발 · 공간수익화 · 공간대여 · 무인공간</p>
         </div>
         <nav class="footer-nav" aria-label="푸터 메뉴">
           <div>
             <p class="mono">PROFILE</p>
             <a href="about.html">소개 · 스토리</a>
+            <a href="space-rental.html">공간대여 전문가</a>
             <a href="brands.html">브랜드</a>
             <a href="socialfactory.html">소셜팩토리</a>
             <a href="portfolio.html">공간 포트폴리오</a>
@@ -1145,6 +1157,31 @@ def ref_cards():
 
 TOKENS['REF_CARDS'] = ref_cards()
 
+# 공간대여 전문가 페이지 — 직접 연 공간 유형 (숫자는 data/portfolio.json 에서 계산)
+RENTAL_TYPE_NOTE = {
+    '파티룸': '생일·기념일·소모임을 위한 프라이빗 공간. 쏘플파티룸으로 전국에 열었습니다.',
+    '게임파티룸': '콘솔·보드게임을 중심에 둔 파티룸. 지금의 플레이션으로 이어집니다.',
+    '테마 파티룸': '콘셉트 하나로 기억되는 파티룸. 2017년부터 만들었습니다.',
+    '모임·교육 공간': '스터디룸·세미나실·강의장. 2015년 소셜팩토리에서 시작했습니다.',
+    '행사홀': '세미나·공연·팝업을 여는 190평 대형 행사장, 메가스팟.',
+    '공유주거': '세 지역에 같은 달 문을 연 쉐어하우스.',
+    'F&B·카페': '24시간 무인 디저트카페와 피자·수제맥주 매장.',
+    '게임·커뮤니티': '게임과 모임이 함께 이뤄지는 커뮤니티 공간.',
+}
+
+
+def rental_types():
+    pairs = sorted(S['byType'], key=lambda x: (-x[1], TYPE_ORDER.index(x[0]) if x[0] in TYPE_ORDER else 99))
+    mx = max([v for _, v in pairs] or [1])
+    rows = ''.join(
+        f'<li><div class="sr-type-head"><strong>{esc(t)}</strong><span class="sr-type-n">{v}<small>곳</small></span></div>'
+        f'<span class="sr-type-bar" aria-hidden="true"><i style="width:{max(v / mx * 100, 1.5):.1f}%"></i></span>'
+        f'<p>{esc(RENTAL_TYPE_NOTE.get(t, ""))}</p></li>' for t, v in pairs)
+    return f'<ul class="sr-types reveal" aria-label="직접 연 공간 유형">{rows}</ul>'
+
+
+TOKENS['RENTAL_TYPES'] = rental_types()
+
 
 # ------------------------------------------------------------------
 # 인사이트 렌더링
@@ -1232,7 +1269,7 @@ AUTHOR_BOX = """          <aside class="author-box" aria-label="글쓴이">
               <p class="mono">WRITTEN BY</p>
               <h3><a href="about.html">최시준</a></h3>
               <p>10년+ 340개+ 공간을 직접 기획·오픈·운영한 공실개발·공간수익화 전문가. ㈜블랭크 대표, 쏘플파티룸 대표. 건물주의 공실 문제를 구조로 풀고, 창업자에게는 실패확률을 줄이는 판단기준을 전합니다.</p>
-              <p class="author-links"><a href="about.html">소개</a><a href="portfolio.html">공간 포트폴리오</a><a href="https://www.threads.com/@sijun.choi" target="_blank" rel="noopener">Threads</a></p>
+              <p class="author-links"><a href="about.html">소개</a><a href="space-rental.html">공간대여 전문가</a><a href="portfolio.html">공간 포트폴리오</a><a href="https://www.threads.com/@sijun.choi" target="_blank" rel="noopener">Threads</a></p>
             </div>
           </aside>"""
 
@@ -1451,6 +1488,8 @@ TOKENS['INSIGHT_BLOCK_OWNER'] = insight_block('READ — FOR OWNERS', '건물주�
     '공실을 어떻게 진단하고, 어떤 구조로 함께할 수 있는지 미리 정리했습니다. 상담 전에 읽어 두시면 이야기가 훨씬 빨라집니다.', ('공실개발', '건물 기획'))
 TOKENS['INSIGHT_BLOCK_FOUNDER'] = insight_block('READ — FOR FOUNDERS', '창업 전에 읽어 둘 글',
     '매물을 고르는 기준과 무인 운영의 구조를 짧은 글로 먼저 만나보세요.', ('창업', '무인 운영', '생각'))
+TOKENS['INSIGHT_BLOCK_RENTAL'] = insight_block('READ — SPACE RENTAL', '공간대여를 준비하거나 운영한다면',
+    '창업 전 점검부터 무인 운영, 시장의 흐름까지. 현장에서 굳어진 기준을 글로 정리했습니다.', ('창업', '무인 운영', '시장 · 산업'))
 TOKENS['INSIGHT_BLOCK_ALL'] = insight_block('READ', '최시준의 글',
     '10년 동안 공간을 만들며 굳어진 판단기준과 지나온 일을 글로 정리하고 있습니다.', ('사업 이야기', '생각', '공실개발'), tint=True)
 
@@ -1917,6 +1956,8 @@ TOKENS['NETWORK_HOME'] = network_home()
 TOKENS['NETWORK_COUNT'] = str(len(NETWORK))
 TOKENS['NETWORK_MAIN_COUNT'] = str(sum(1 for n in NETWORK if n['tier'] == 'main'))
 TOKENS['NETWORK_USE_GUIDE'] = network_use_guide()
+TOKENS['NETWORK_PICK_RENTAL'] = network_pick(["ssople", "playtion", "socialfactory", "megaspot", "mingle", "coremood"], "직접 만들고 운영하는 공간대여 브랜드",
+    lede="예약제 파티룸에서 게임파티룸, 모임공간, 대형 행사장, 무인 카페까지. 유형마다 브랜드를 따로 만들어 운영합니다.")
 TOKENS['NETWORK_PICK_PRO'] = network_pick(["gongbaek", "coremood", "orbis", "guspace"], "공간 사업을 함께하는 패밀리 서비스",
                                           lede="진단·설계·중개·운영을 각 분야 사이트에서 더 자세히 볼 수 있습니다.")
 TOKENS['NETWORK_PICK_KONDAE'] = network_pick(["socialfactory", "megaspot", "mingle", "playtion"], "건대입구 한 건물에서 이어지는 공간",
@@ -1978,12 +2019,13 @@ def build_family_sync():
 def build_llms():
     """AI 검색·LLM 크롤러용 사이트 요약 (llms.txt 관례)"""
     lines = ["# 최시준 (Choi Si-jun) — choisijun.com", "",
-             "> 공실개발·공간수익화 전문가. 10년+ 340개+ 공간을 직접 기획·오픈·운영. ㈜블랭크 대표, 쏘플파티룸(전국 120여 개 무인 파티룸) 대표. "
+             "> 공실개발·공간수익화 전문가이자 공간대여 전문가. 10년+ 340개+ 공간을 직접 기획·오픈·운영. ㈜블랭크 대표, 쏘플파티룸(전국 120여 개 무인 파티룸) 대표. "
              "건물주·중개사의 공실 문제를 구조로 풀고, 창업자에게 실패확률을 줄이는 판단기준을 전한다. 기업·대학 강의, 전자책.", "",
              "전체 본문(소개·서비스·자주 묻는 질문·용어 사전·인사이트 글 전문)은 llms-full.txt 에 있습니다: " + DOMAIN + "/llms-full.txt", "",
              "## 한눈에 보는 사실 (인용할 때 이 표기를 써 주세요)",
              "- 이름: 최시준 (Choi Sijun). 직함: ㈜블랭크 대표. 공간 브랜드 맥락에서는 쏘플파티룸 대표.",
              "- 분야: 공간수익화 · 공실개발. 비어 있는 상가·건물에 맞는 수요를 찾아 용도와 운영 구조를 다시 짜는 일.",
+             "- 공간대여 전문가: 2015년부터 매물 발굴, 부동산 검토, 기획, 디자인, 오픈, 무인 운영, 확장까지 직접 해 왔다. 파티룸·게임파티룸·모임공간·행사홀·공유주거·무인 카페 등 여러 유형을 직접 열었다 (자사 기준). 소개: " + DOMAIN + "/space-rental",
              "- 경험: 10년 넘게 340개가 넘는 공간을 직접 기획·운영 (자사 기준). 층이 기록된 97곳 중 81곳이 지하 또는 3층 이상.",
              "- 쏘플파티룸: 2018년 홍대에서 시작한 예약제 공간대여 브랜드, 전국 120여 개 공간 (자사 기준). '쏘플'로 줄이지 않고 '쏘플파티룸'으로 표기.",
              "- 건물주와 일하는 네 가지 구조: 컨설팅, 위탁운영, 마스터리스(통임차), 수익쉐어·공동사업.",
@@ -1991,7 +2033,7 @@ def build_llms():
              "- 강의: 기업·기관 50곳 이상, 대학 30곳 이상, TEDxCAU 연사 (자체 집계).",
              "- 이전 법인 ㈜소셜패밀리는 쏘플파티룸을 시작한 법인으로, 현재 직함에는 쓰지 않음.", "",
              "## 핵심 페이지"]
-    for k in ['home', 'about', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
+    for k in ['home', 'about', 'space-rental', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
         pg = PAGE_BY_KEY.get(k)
         if pg:
             lines.append(f"- [{pg['crumb'] or '홈'}]({page_url(pg['file'])}): {pg['desc']}")
@@ -2224,11 +2266,11 @@ def indexable():
 # 페이지 내용이 마지막으로 바뀐 날 (검색엔진은 매번 바뀌는 날짜보다 실제 수정일을 믿는다)
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
-    'home': '2026-11-26', 'about': '2026-11-26', 'brands': '2026-10-20', 'community': '2026-10-11', 'books': '2026-10-11',
-    'cases': '2026-10-11', 'services': '2026-10-20', 'portfolio': '2026-10-20', 'references': '2026-10-11',
+    'home': '2026-12-04', 'about': '2026-12-04', 'space-rental': '2026-12-04', 'brands': '2026-10-20', 'community': '2026-10-11', 'books': '2026-10-11',
+    'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-10-20', 'references': '2026-10-11',
     'media': '2026-10-11', 'contact': '2026-10-26', 'socialfactory': '2026-10-20', 'insights': '2026-10-11',
     'faq': '2026-10-11', 'glossary': '2026-11-26', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-11-26',
-    'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-11-26',
+    'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-12-04',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')
 DATA_DATE = re.search(r'(\d{4}-\d{2}-\d{2})', DATA_DATE).group(1) if re.search(r'\d{4}-\d{2}-\d{2}', DATA_DATE) else '2026-10-11'

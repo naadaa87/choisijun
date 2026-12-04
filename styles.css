@@ -3409,3 +3409,82 @@ a.mk-req:hover em { color: var(--signal); }
 .in-guides .mono { font-size: 0.72rem; font-weight: 400; color: var(--concrete); margin-right: 4px; }
 .in-guides a { color: var(--ink); border-bottom: 1px solid var(--line); }
 .in-guides a:hover { color: var(--signal); border-color: var(--signal); }
+
+/* ---------- 공간대여 전문가 (space-rental · 홈 · 소개) ---------- */
+.sr-badge { display: inline-flex; align-items: center; gap: 10px; margin: 20px 0 26px; padding: 9px 16px 9px 12px; background: #fff; border: 1px solid #FFC7B2; border-left: 3px solid var(--signal); border-radius: 0 6px 6px 0; font-size: 0.95rem; font-weight: 700; letter-spacing: -0.01em; }
+.sr-badge .mono { font-size: 0.68rem; color: #C2380C; font-weight: 600; }
+.sr-badge sup { color: var(--signal); margin-left: 2px; }
+.sr-hero .stat-num small { font-size: 0.42em; font-weight: 700; margin-left: 2px; }
+
+.sr-define, .sr-about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px 56px; align-items: start; }
+.sr-define .section-head, .sr-about .section-head { margin-bottom: 0; }
+.sr-define-copy { display: flex; flex-direction: column; gap: 16px; }
+.sr-define-copy p { color: var(--concrete); font-size: 1.02rem; line-height: 1.85; }
+.sr-define-copy p strong { color: var(--ink); }
+
+.sr-cycle { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.sr-cycle li { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--ink); border-radius: 0 0 8px 8px; padding: 22px 20px 18px; display: flex; flex-direction: column; gap: 9px; transition: border-color 0.2s ease, transform 0.2s ease; }
+.sr-cycle li:hover { border-top-color: var(--signal); transform: translateY(-3px); }
+.sr-cycle li:last-child { background: var(--ink); border-color: var(--ink); color: #fff; grid-column: span 2; }
+.sr-cycle li:last-child p { color: var(--concrete-soft); }
+.sr-cycle li:last-child a { color: #FF8A63; }
+.sr-step { color: #C2380C; font-size: 0.74rem; font-weight: 600; }
+.sr-cycle li:last-child .sr-step { color: #FF8A63; }
+.sr-cycle h3 { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.4; }
+.sr-cycle p { font-size: 0.92rem; line-height: 1.7; color: var(--concrete); flex: 1; }
+.sr-cycle a { font-size: 0.84rem; font-weight: 700; color: var(--signal-deep); }
+.sr-cycle a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.sr-types-wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 40px; align-items: start; }
+.sr-types { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.sr-types li { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 9px; }
+.sr-type-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.sr-type-head strong { font-size: 1.02rem; font-weight: 800; letter-spacing: -0.02em; }
+.sr-type-n { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.sr-type-n small { font-size: 0.74rem; font-weight: 600; color: var(--concrete); margin-left: 2px; }
+.sr-type-bar { display: block; height: 6px; }
+.sr-type-bar i { display: block; height: 100%; background: var(--signal); border-radius: 0 3px 3px 0; }
+.sr-types p { font-size: 0.86rem; line-height: 1.6; color: var(--concrete); }
+.sr-side { background: var(--paper-tint); border-radius: 8px; padding: 26px 24px; display: flex; flex-direction: column; gap: 16px; position: sticky; top: calc(var(--header-h) + 20px); }
+.sr-side h3 { font-size: 1.1rem; font-weight: 800; letter-spacing: -0.02em; }
+.sr-facts-list { display: flex; flex-direction: column; }
+.sr-facts-list > div { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; padding: 13px 0; border-top: 1px solid var(--line); }
+.sr-facts-list > div:first-child { border-top: 0; padding-top: 0; }
+.sr-facts-list dt { font-family: var(--font-mono); font-size: 0.74rem; color: #C2380C; padding-top: 3px; }
+.sr-facts-list dd { font-size: 0.92rem; line-height: 1.7; color: var(--concrete); }
+.sr-facts-list dd strong { color: var(--ink); }
+.sr-side .btn { align-self: flex-start; }
+
+.sr-home { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.sr-home-inner { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px 60px; align-items: center; }
+.sr-home-copy h2 { font-size: clamp(1.7rem, 3.3vw, 2.5rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.3; margin: 12px 0 16px; }
+.sr-home-copy .lede { color: var(--concrete); font-size: 1.03rem; line-height: 1.85; max-width: 34em; }
+.sr-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0 24px; }
+.sr-chips li { font-size: 0.82rem; font-weight: 600; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
+.sr-home .hero-cta { margin-bottom: 12px; }
+.sr-mini { list-style: none; display: flex; flex-direction: column; border-top: 2px solid var(--ink); }
+.sr-mini li { display: grid; grid-template-columns: 30px 118px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 13px 4px; border-bottom: 1px solid var(--line); transition: background 0.15s ease; }
+.sr-mini li:hover { background: var(--paper); }
+.sr-mini .mono { font-size: 0.74rem; color: #C2380C; }
+.sr-mini strong { font-size: 1rem; font-weight: 800; letter-spacing: -0.02em; }
+.sr-mini em { font-style: normal; font-size: 0.9rem; color: var(--concrete); }
+.sr-mini li:last-child strong { color: var(--signal-deep); }
+.dir-card .dir-num { min-width: 1.2em; }
+
+@media (max-width: 1100px) {
+  .sr-cycle { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sr-define, .sr-about, .sr-types-wrap, .sr-home-inner { grid-template-columns: 1fr; }
+  .sr-side { position: static; }
+}
+@media (max-width: 600px) {
+  .sr-cycle, .sr-types { grid-template-columns: 1fr; }
+  .sr-cycle li:last-child { grid-column: auto; }
+  .sr-mini li { grid-template-columns: 26px 96px minmax(0, 1fr); gap: 8px; }
+  .sr-badge { font-size: 0.86rem; flex-wrap: wrap; }
+  .sr-define-copy p { font-size: 0.98rem; }
+}
+.sr-home-copy .eyebrow::before {
+  content: ''; display: block; width: 64px; height: 15px; margin-bottom: 16px;
+  background-image: linear-gradient(var(--signal), var(--signal)), linear-gradient(var(--signal), var(--signal));
+  background-size: 64px 6px, 42px 6px; background-position: 0 0, 0 9px; background-repeat: no-repeat; border-radius: 3px;
+}
