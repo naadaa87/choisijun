@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:49:26 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:49:09 +0900</lastBuildDate>
     <item>
-      <title>대학가 건물 공실, 학기와 방학을 같이 계산해야 합니다 | 최시준</title>
-      <link>https://choisijun.com/insights/campus-area-buildings</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/campus-area-buildings</guid>
-      <description>대학가 건물의 공실은 학기 수요만 보고 채우면 방학마다 다시 비어 보입니다. 학생 수요와 학생이 아닌 수요를 따로 적고, 시간대와 계절을 함께 따져 용도를 고르는 순서를 정리했습니다.</description>
-      <category>건물 기획</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <title>대학생 연합동아리 서른 곳을 한 테이블에 — 아웃테이블 | 최시준</title>
+      <link>https://choisijun.com/insights/outable-network</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/outable-network</guid>
+      <description>2014년부터 2016년까지 대학생 동아리·대외활동 단체 약 30곳을 잇는 연합 네트워크 아웃테이블을 이끌었습니다. 단체를 모으는 일보다 서로 일을 나누게 하는 일이 어려웠고, 마지막에는 동아리와 공간을 잇는 일로 끝났습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-story</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
+      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>대학가 건물 공실, 학기와 방학을 같이 계산해야 합니다 | 최시준</title>
+      <link>https://choisijun.com/insights/campus-area-buildings</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/campus-area-buildings</guid>
+      <description>대학가 건물의 공실은 학기 수요만 보고 채우면 방학마다 다시 비어 보입니다. 학생 수요와 학생이 아닌 수요를 따로 적고, 시간대와 계절을 함께 따져 용도를 고르는 순서를 정리했습니다.</description>
+      <category>건물 기획</category>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -64,13 +79,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/what-a-space-rental-expert-does</guid>
       <description>공간대여 전문가는 인테리어를 잘하는 사람이 아니라 매물 발굴부터 운영과 개선까지 전 과정을 여러 번 겪어 본 사람입니다. 10년 동안 340개+ 공간을 만들며 반복한 일곱 단계를 순서대로 정리했습니다.</description>
       <category>사업 이야기</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -294,13 +302,6 @@
       <link>https://choisijun.com/portfolio-jeolla</link>
       <guid isPermaLink="true">https://choisijun.com/portfolio-jeolla</guid>
       <description>최시준이 전라권에서 기획·오픈·운영한 공간 3개. 광주 2, 전주 1 등 2개 지역의 파티룸 기록과 공실개발 프로젝트 2건을 모았습니다.</description>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-vacancy</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
-      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
