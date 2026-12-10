@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:48:46 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:51:26 +0900</lastBuildDate>
     <item>
-      <title>공간대여 매물, 부동산을 돌 때 보는 순서 — 층에서 전대 동의까지 | 최시준</title>
-      <link>https://choisijun.com/insights/site-hunting-order</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/site-hunting-order</guid>
-      <description>공간대여 매물은 인테리어가 될 자리보다 예약 사업을 해도 되는 자리인지가 먼저입니다. 부동산을 돌 때 층과 출입 동선, 화장실, 소음, 간판, 건축물 용도, 전대 동의를 어떤 순서로 보는지 정리했습니다.</description>
-      <category>창업</category>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <title>트렌드 분석 방법 — 2015년 특강을 연애 이야기로 시작한 이유 | 최시준</title>
+      <link>https://choisijun.com/insights/trend-analysis-lecture-2015</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/trend-analysis-lecture-2015</guid>
+      <description>트렌드 분석은 유행어를 모으는 일이 아니라 오래된 욕구가 지금 어떤 모양으로 드러나는지 찾는 일입니다. 2015년 ASE Project 트렌드 분석 특강의 순서와, 지금 공간을 기획할 때 그 순서를 쓰는 방법을 정리했습니다.</description>
+      <category>강연 · 교육</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준 강연 · 교육 — 공간 사업 강의, 대학 특강, 창업 교육 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-lecture</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-lecture</guid>
+      <description>공실개발·공간대여 창업·무인 운영을 주제로 한 기업·대학 강의 구성과, 2014년부터 이어 온 대학 순회강연·실행력 강의의 기록. 강연 섭외 전에 읽어 보세요.</description>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간대여 매물, 부동산을 돌 때 보는 순서 — 층에서 전대 동의까지 | 최시준</title>
+      <link>https://choisijun.com/insights/site-hunting-order</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/site-hunting-order</guid>
+      <description>공간대여 매물은 인테리어가 될 자리보다 예약 사업을 해도 되는 자리인지가 먼저입니다. 부동산을 돌 때 층과 출입 동선, 화장실, 소음, 간판, 건축물 용도, 전대 동의를 어떤 순서로 보는지 정리했습니다.</description>
+      <category>창업</category>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -145,13 +160,6 @@
       <link>https://choisijun.com/mediakit</link>
       <guid isPermaLink="true">https://choisijun.com/mediakit</guid>
       <description>기사와 행사 안내, 강연 포스터에 바로 쓸 수 있는 최시준(㈜블랭크 대표, 공간수익화·공실개발 전문가)의 공식 프로필, 사진, 강연·인터뷰 주제, 강의·출연 이력을 모았습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준 강연 · 교육 — 공간 사업 강의, 대학 특강, 창업 교육 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-lecture</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-lecture</guid>
-      <description>공실개발·공간대여 창업·무인 운영을 주제로 한 기업·대학 강의 구성과, 2014년부터 이어 온 대학 순회강연·실행력 강의의 기록. 강연 섭외 전에 읽어 보세요.</description>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -297,13 +305,6 @@
       <link>https://choisijun.com/portfolio-incheon</link>
       <guid isPermaLink="true">https://choisijun.com/portfolio-incheon</guid>
       <description>최시준이 인천에서 기획·오픈·운영한 공간 13개. 인천 6, 강화도 5, 부평 1, 월미도 1 등 4개 지역의 파티룸, 모임·교육 공간 기록을 모았습니다.</description>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>충청권 파티룸·모임공간 포트폴리오 19곳 — 천안·대전·청주 | 최시준</title>
-      <link>https://choisijun.com/portfolio-chungcheong</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-chungcheong</guid>
-      <description>최시준이 충청권에서 기획·오픈·운영한 공간 19개. 천안 12, 대전 6, 청주 1 등 3개 지역의 파티룸 기록을 모았습니다.</description>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
