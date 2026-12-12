@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:51:26 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:51:35 +0900</lastBuildDate>
     <item>
-      <title>트렌드 분석 방법 — 2015년 특강을 연애 이야기로 시작한 이유 | 최시준</title>
-      <link>https://choisijun.com/insights/trend-analysis-lecture-2015</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/trend-analysis-lecture-2015</guid>
-      <description>트렌드 분석은 유행어를 모으는 일이 아니라 오래된 욕구가 지금 어떤 모양으로 드러나는지 찾는 일입니다. 2015년 ASE Project 트렌드 분석 특강의 순서와, 지금 공간을 기획할 때 그 순서를 쓰는 방법을 정리했습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <title>격물치지 — 공간을 끝까지 들여다봐야 보이는 것 | 최시준</title>
+      <link>https://choisijun.com/insights/gyeokmul-chiji</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/gyeokmul-chiji</guid>
+      <description>제 좌우명은 격물치지입니다. 공실 하나를 볼 때도 층과 면적, 수요, 서류를 끝까지 따져야 그 공간에 맞는 답이 보였고, 340개가 넘는 공간을 처음부터 끝까지 다루며 그 습관이 판단기준이 됐습니다.</description>
+      <category>생각</category>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간 사업의 원칙 — 최시준의 생각과 판단 기준 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-thinking</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-thinking</guid>
+      <description>수익모델보다 비용구조, 지나간 일보다 지금 할 일, 오래 사랑받는 브랜드. 10년 동안 공간을 만들고 운영하며 정리한 판단 기준과 생각을 모았습니다.</description>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>트렌드 분석 방법 — 2015년 특강을 연애 이야기로 시작한 이유 | 최시준</title>
+      <link>https://choisijun.com/insights/trend-analysis-lecture-2015</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/trend-analysis-lecture-2015</guid>
+      <description>트렌드 분석은 유행어를 모으는 일이 아니라 오래된 욕구가 지금 어떤 모양으로 드러나는지 찾는 일입니다. 2015년 ASE Project 트렌드 분석 특강의 순서와, 지금 공간을 기획할 때 그 순서를 쓰는 방법을 정리했습니다.</description>
+      <category>강연 · 교육</category>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -109,13 +124,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/becoming-a-connector</guid>
       <description>사람과 기회가 모이는 자리는 사람을 많이 모은다고 생기지 않습니다. 강연 단체와 멘토단, 그리고 공간 사업을 거치며 배운 것은 잇는 형식과 신뢰가 먼저라는 점이었습니다.</description>
       <category>생각</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간 사업의 원칙 — 최시준의 생각과 판단 기준 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-thinking</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-thinking</guid>
-      <description>수익모델보다 비용구조, 지나간 일보다 지금 할 일, 오래 사랑받는 브랜드. 10년 동안 공간을 만들고 운영하며 정리한 판단 기준과 생각을 모았습니다.</description>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -298,13 +306,6 @@
       <link>https://choisijun.com/portfolio-gyeonggi</link>
       <guid isPermaLink="true">https://choisijun.com/portfolio-gyeonggi</guid>
       <description>최시준이 경기에서 기획·오픈·운영한 공간 48개. 수원 17, 부천 5, 평택 4, 안양 3, 미사 2, 분당 2 등 19개 지역의 파티룸, 게임파티룸, 게임·커뮤니티 기록과 공실개발 프로젝트 10건을 모았습니다.</description>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인천 파티룸·모임공간 포트폴리오 13곳 — 인천·강화도·부평·월미도 | 최시준</title>
-      <link>https://choisijun.com/portfolio-incheon</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-incheon</guid>
-      <description>최시준이 인천에서 기획·오픈·운영한 공간 13개. 인천 6, 강화도 5, 부평 1, 월미도 1 등 4개 지역의 파티룸, 모임·교육 공간 기록을 모았습니다.</description>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
