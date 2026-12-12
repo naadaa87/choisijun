@@ -50,3 +50,28 @@ GitHub 는 로그인 없이 공개 저장소만 읽습니다. 조회 한도에 �
 
 Worker 주소(`https://choisijun-notify.<계정>.workers.dev/`)를 열면 마지막 확인 결과(확인한 문의 수·보낸 메일 수)와 일일 리포트·준비·접속 점검의 마지막 실행 결과(숫자만)가 보입니다. 문의 내용은 나오지 않습니다.
 관리자 '전체 문의' 위쪽 안내 줄에도 마지막 확인 시각과 보낸 메일 수가 나옵니다.
+
+## 본부 회신 동기화 (sync@choisijun.com)
+
+본부(claude.ai 종합 관리 화면)에서 문의에 회신을 마치면, 관리자 '전체 문의'에도 '회신함'으로 보이게 하는 연결입니다. 코드는 `src/sync.js`.
+
+- 본부는 외부 주소로 직접 요청을 보낼 수 없어서, Gmail 로 `sync@choisijun.com` 에 짧은 메일을 한 통 보냅니다.
+- Email Routing 이 그 메일을 이 Worker 의 `email()` 로 넘기면, 줄마다 읽어 choisijun-db `lead_marks` 에 남깁니다. 관리자 화면과 일일 리포트는 이미 이 표를 읽습니다.
+- 각 사이트 DB 는 여전히 읽기만 합니다.
+- `SYNC_FROM` 에 적힌 주소에서 온 메일만 받고, 상태 표시(확인함·회신함·처리 완료·보류·스팸)만 바꿀 수 있습니다. 이미 '처리 완료'인 문의를 '회신함'으로 되돌리지는 않습니다.
+
+메일 본문 형식 (한 줄에 문의 하나)
+
+```
+BONBU-SYNC v1
+메가스팟 | MS-2612-VUTS | 2026-12-02 18:00 | replied | 문자 회신 12/12
+공백 | 6 | 2026-12-02 15:00 | replied | 메일 회신(spaceblank0100) 12/12
+```
+
+칸 순서: 프로젝트 · 접수번호 · 본부가 받은 시각(한국) · 상태 · 메모. 접수번호가 '6'처럼 짧으면 `lead_notified` 에서 접수 시각이 가장 가까운 문의(3일 안)를 고릅니다.
+
+처음 한 번만 할 일
+
+1. 이 Worker 배포 (`npx wrangler deploy`, 이 폴더에서)
+2. Cloudflare → choisijun.com → Email → Email Routing → Routing rules → Create address: `sync` → 동작 'Send to a Worker' → `choisijun-notify`
+3. Worker 주소를 열어 `bonbuSync` 에 마지막 처리 결과(줄 수·반영·못 찾음)가 나오는지 확인

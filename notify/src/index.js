@@ -12,6 +12,7 @@ import { LEAD_SOURCES, KV_SOURCES, readSource, readKv, toMs, extraText, leadKey,
 import { buildMime } from './mime.js';
 import { runHealth, runPrep, runDigest, digestFlag } from './digest.js';
 import { runIndexNow, indexNowStatus } from './indexnow.js';
+import { handleSyncMail } from './sync.js';
 
 const PER_SOURCE = 30;          // 출처마다 최근 몇 건까지 볼지 (일일 리포트 때는 60)
 const MAX_MAILS = 15;           // 한 번에 낱개로 보낼 최대 통수 (넘으면 나머지는 한 통으로 묶음)
@@ -190,6 +191,13 @@ export default {
     ctx.waitUntil(tick(env, event.scheduledTime || Date.now()));
   },
 
+  /* 본부 회신 동기화: sync@choisijun.com 으로 온 메일 (./sync.js). 다른 주소로 온 메일은 받지 않는다 */
+  async email(message, env) {
+    if (!env.SYNC_TO || String(message.to).toLowerCase() !== String(env.SYNC_TO).toLowerCase()) { message.setReject('Unknown address'); return; }
+    await ensureTables(env.DB);
+    try { await handleSyncMail(message, env); } catch (e) { log('sync')(e); }
+  },
+
   /* 상태 보기: 마지막 확인 결과만 보여 준다 (문의 내용·연락처는 내보내지 않음) */
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -234,12 +242,14 @@ export default {
     const prep = await digestFlag(env.DB, 'digest_prep');
     const health = await digestFlag(env.DB, 'health_last');
     const dh = Number(env.DIGEST_HOUR || 8);
+    const sync = await digestFlag(env.DB, 'bonbu_sync_last');
     return json({
       ok: true, service: 'choisijun-notify', schedule: `새 문의 알림 매시 정각 · 일일 리포트 매일 ${dh}시 (접속 점검 ${(dh + 22) % 24}시, 준비 ${(dh + 23) % 24}시)`,
       to: env.NOTIFY_TO.replace(/^(.{3}).*(@.*)$/, '$1***$2'), last: report,
       digest: dl ? { day: dl.day, at: dl.at, ok: dl.ok, reason: dl.reason, visitors: dl.visitors, leads: dl.leads, alerts: dl.alerts, error: dl.error || '' } : null,
       prep: prep ? { day: prep.day, at: prep.at, github: prep.gh ? { ok: prep.gh.ok, via: prep.gh.via, repos: (prep.gh.repos || []).length, error: prep.gh.error || '' } : null } : null,
-      health: health ? { at: health.at, checked: health.n, bad: (health.bad || []).length } : null
+      health: health ? { at: health.at, checked: health.n, bad: (health.bad || []).length } : null,
+      bonbuSync: sync ? { at: sync.at, lines: sync.lines, ok: sync.ok, kept: sync.kept, missing: (sync.missing || []).length } : null
     });
   }
 };

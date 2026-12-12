@@ -23,6 +23,9 @@ DIGEST_HOUR = "8"
 ADMIN_BASE = "https://choisijun.com/admin"
 RSS_URL = "https://choisijun.com/rss.xml"
 GITHUB_OWNER = "naadaa87"
+# 본부 회신 동기화 (src/sync.js): 이 주소로 온 메일만 읽고, 아래 보내는 주소만 받는다
+SYNC_TO = "sync@choisijun.com"
+SYNC_FROM = "naadaa87@gmail.com,spaceblank0100@gmail.com,naadaa_@naver.com,runactivator@naver.com"
 
 [[send_email]]
 name = "MAIL"
