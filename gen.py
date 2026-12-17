@@ -639,7 +639,14 @@ def jsonld(page, body):
     if bc:
         webpage["breadcrumb"] = bc
     key = page['key']
-    if key in ("about", "mediakit", "space-rental"):
+    if page['schema'] == "ProfilePage":
+        # 구글 프로필 페이지: mainEntity 에 인물 정보를 그대로 넣는다(참조만 두면 '누락'으로 보는 경우가 있음)
+        webpage["mainEntity"] = PERSON
+        graph = [webpage, WEBSITE, BLANK]
+        d = page_date(page)
+        if d:
+            webpage["dateModified"] = d
+    elif key == "about":
         webpage["mainEntity"] = {"@id": PERSON_ID}
     if key == "space-rental":
         qa = faq_from(body, r'<details class="faq-item"><summary>(.*?)</summary><p>(.*?)</p>')
