@@ -1,20 +1,25 @@
 /* =========================================================
    choisijun-notify — 일일 리포트 (매일 아침 8시, 받는 주소는 wrangler.toml 의 NOTIFY_TO)
-   - 전날 사이트별 KPI · 전날 들어온 문의 · 확인할 것(특이사항) · 진행·변동 사항을 한 통에 정리한다
-   - 무료 요금제 한도(호출 1번에 CPU 10ms · 외부 요청 50개)를 넘지 않도록 일을 세 번에 나눈다
-       06시  접속 점검   — 주력 사이트 첫 화면을 열어 보고 '운영 현황'의 접속 상태를 새로 고친다
-       07시  준비       — GitHub 변경 내역, 이번 달 문의 수를 미리 모아 둔다 (admin_flags 'digest_prep')
-       08시  보내기     — 방문 통계·문의·할 일을 읽어 메일을 만들고 보낸다
-   - 시각은 wrangler.toml 의 DIGEST_HOUR(한국 시각)로 바꾼다. 나머지 둘은 그 1·2시간 전에 돈다
+   - 관리 목록(sites)에 있는 홈페이지·플랫폼 전체를 대상으로
+     전날 사이트별 KPI · 전날 들어온 문의 · 확인할 것(특이사항) · 진행·변동 사항을 한 통에 정리한다
+   - 무료 요금제 한도(호출 1번에 CPU 10ms · 외부 요청 50개)를 넘지 않도록 밤사이 매시 정각에 나눠서 모은다
+       00~04시  GitHub   — 저장소마다 공개 커밋 피드를 읽어 어제 반영된 변경을 모은다 (admin_flags 'digest_gh')
+       05~07시  접속 점검 — 사이트 첫 화면을 한 번씩 열어 '운영 현황'의 접속 상태를 새로 고친다 (세 번에 나눠서)
+       07시     준비     — 이번 달 문의 수를 미리 센다 (admin_flags 'digest_prep')
+       08시     보내기   — 방문 통계·문의·할 일을 읽어 메일을 만들고 보낸다
+   - 시각은 wrangler.toml 의 DIGEST_HOUR(한국 시각)로 바꾼다. 나머지는 그 앞 시간에 맞춰 돈다
    - 모든 숫자는 D1·KV 에서 그 자리에서 읽는다. 메일에 쓴 내용은 따로 남기지 않는다
    ========================================================= */
 import { LEAD_SOURCES, KV_SOURCES, readKv, toMs, NEW, MARK_STATES } from '../../functions/_lib/leads.js';
 import { SELF_ID } from '../../functions/_lib/sites-seed.js';
+import { ensureSeed } from '../../functions/_lib/sites.js';
 
 const DAY = 86400 * 1000;
 const UA = 'choisijun-notify/1.0 (+https://choisijun.com)';
 const NO_GAP_ALERT = new Set([SELF_ID, 'gusystem']);        // 방문 0명 경고에서 뺄 곳 (자체 집계 · 내부용)
 const QUIET_OPS = new Set(['보류', '종료 검토']);
+const NO_TRACK = new Set(['내부용', '미배포', '보관']);       // 방문 집계 대상에서 빼는 단계 (목록·접속 점검만)
+const LIVE_STAGE = new Set(['운영 중', '서비스 공개', '베타']); // 접속이 안 되면 먼저 알려야 하는 단계
 const OPEN_MARK = { seen: true, hold: true };                // 확인만 했거나 보류 = 아직 회신 전
 
 /* ---------------- 날짜 ---------------- */
@@ -63,12 +68,19 @@ async function timed(url, ms, init = {}) {
 }
 
 /* =========================================================
-   06시 — 접속 점검
-   주력 사이트 첫 화면을 한 번씩 연다. 이동(3xx)도 정상으로 본다 (외부 요청 수를 사이트당 1개로 묶으려고)
+   05~07시 — 접속 점검 (관리 목록 전체를 세 번에 나눠서)
+   사이트 첫 화면을 한 번씩 연다. 이동(3xx)도 정상으로 본다 (외부 요청 수를 사이트당 1개로 묶으려고)
    ========================================================= */
-export async function runHealth(env) {
+/** 접속 점검 대상: 숨기지 않았고 주소가 있는 곳 전부. 주력 먼저 */
+async function healthList(DB) {
+  await ensureSeed(DB).catch(() => null);
+  return q(DB, "SELECT id, url FROM sites WHERE archived = 0 AND url != '' ORDER BY CASE WHEN tier = '주력' THEN 0 ELSE 1 END, sort, id");
+}
+const slicePart = (list, part, parts) => { const n = Math.ceil(list.length / parts); return list.slice(part * n, part * n + n); };
+
+export async function runHealth(env, part = 0, parts = 1) {
   const DB = env.DB;
-  const list = (await q(DB, "SELECT id, url FROM sites WHERE archived = 0 AND tier = '주력' AND url != '' ORDER BY sort")).slice(0, 44);
+  const list = slicePart(await healthList(DB), part, parts).slice(0, 44);
   const out = [];
   let i = 0;
   const one = async () => {
@@ -94,23 +106,20 @@ export async function runHealth(env) {
   const stmts = out.map((r) => DB.prepare('UPDATE sites SET chk_at = ?, chk_code = ?, chk_ms = ?, chk_note = ? WHERE id = ?').bind(at, r.code, r.ms, r.note, r.id));
   for (let k = 0; k < stmts.length; k += 40) await DB.batch(stmts.slice(k, k + 40));
   const bad = out.filter((r) => !(r.code >= 200 && r.code < 400)).map((r) => ({ id: r.id, code: r.code, note: r.note }));
-  const res = { at, n: out.length, bad };
+  const res = { at, part, parts, n: out.length, bad };
   await setFlag(DB, 'health_last', res);
   return res;
 }
 
 /* =========================================================
-   07시 — 준비: GitHub 변경 내역 · 이번 달 문의 수
+   07시 — 준비: 이번 달 문의 수
    ========================================================= */
 export async function runPrep(env, now = Date.now()) {
   const D = daysOf(now);
-  const [gh, leads] = await Promise.all([
-    github(env, D).catch((e) => ({ ok: false, error: msg(e) })),
-    leadMonth(env, D).catch(() => null)
-  ]);
-  const prep = { day: D.y, at: new Date().toISOString(), gh, leads };
+  const leads = await leadMonth(env, D).catch(() => null);
+  const prep = { day: D.y, at: new Date().toISOString(), leads };
   await setFlag(env.DB, 'digest_prep', prep);
-  return { day: D.y, at: prep.at, gh: { ok: gh.ok, via: gh.via, repos: (gh.repos || []).length, error: gh.error || '' }, leads: Boolean(leads) };
+  return { day: D.y, at: prep.at, leads: Boolean(leads) };
 }
 
 const decode = (s) => String(s || '')
@@ -118,6 +127,23 @@ const decode = (s) => String(s || '')
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;|&apos;/g, "'")
   .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&#x([0-9a-f]+);/gi, (_, x) => String.fromCodePoint(parseInt(x, 16)))
   .replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+
+/** 최신 글부터 읽다가 since 보다 오래된 글이 나오면 멈춘다 (커밋 피드는 최신순) — CPU 를 아끼려고 */
+export function atomSince(xml, since) {
+  const out = [];
+  const src = String(xml);
+  let i = src.indexOf('<entry>');
+  while (i >= 0) {
+    const j = src.indexOf('</entry>', i);
+    if (j < 0) break;
+    const b = src.slice(i, j);
+    const at = Date.parse((b.match(/<updated>([^<]+)<\/updated>/) || [])[1] || '') || 0;
+    if (at && at < since) break;
+    out.push({ title: decode((b.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]), at });
+    i = src.indexOf('<entry>', j);
+  }
+  return out;
+}
 
 export function atomEntries(xml) {
   const out = [];
@@ -131,52 +157,71 @@ export function atomEntries(xml) {
   return out;
 }
 
-async function github(env, D) {
-  const owner = env.GITHUB_OWNER || 'naadaa87';
-  const api = { Accept: 'application/vnd.github+json', 'User-Agent': UA, 'X-GitHub-Api-Version': '2022-11-28' };
-  if (env.GITHUB_TOKEN) api.Authorization = `Bearer ${env.GITHUB_TOKEN}`;
-  const web = { 'User-Agent': UA, Accept: 'application/atom+xml' };
-  let repos = null;
-  let via = 'api';
-  let note = '';
-  try {
-    const res = await timed(`https://api.github.com/users/${owner}/repos?per_page=40&sort=pushed&type=owner`, 9000, { headers: api });
-    if (res.ok) {
-      repos = (await res.json()).map((r) => ({ name: r.name, branch: r.default_branch || 'main', pushed: Date.parse(r.pushed_at) || 0, created: Date.parse(r.created_at) || 0 }));
-    } else { note = `저장소 목록 ${res.status}`; try { await res.body.cancel(); } catch (_) { /* ignore */ } }
-  } catch (e) { note = '저장소 목록 연결 실패'; }
-  if (!repos) {
-    /* GitHub API 한도에 걸리면 공개 활동 피드로 대신 찾는다 */
-    via = 'feed';
-    const res = await timed(`https://github.com/${owner}.atom`, 9000, { headers: web });
-    if (!res.ok) return { ok: false, via, error: `${note} · 활동 피드 ${res.status}` };
-    const map = new Map();
-    for (const e of atomEntries(await res.text())) {
-      let m = e.title.match(/pushed to (\S+) in [\w.-]+\/([\w.-]+)/);
-      if (m) { const c = map.get(m[2]) || { name: m[2], branch: m[1], pushed: 0, created: 0 }; c.pushed = Math.max(c.pushed, e.at); map.set(m[2], c); continue; }
-      m = e.title.match(/created a repository [\w.-]+\/([\w.-]+)/);
-      if (m) { const c = map.get(m[1]) || { name: m[1], branch: 'main', pushed: e.at, created: 0 }; c.created = e.at; map.set(m[1], c); }
-    }
-    repos = [...map.values()];
+/* =========================================================
+   00~04시 — GitHub: 관리 목록의 공개 저장소마다 커밋 피드(commits.atom)를 읽는다
+   - GitHub API 는 로그인 없이 쓰면 Cloudflare 쪽 주소가 한도에 자주 걸려(11~12월 'feed · 0곳') 쓰지 않는다
+   - GITHUB_TOKEN(선택)이 있으면 API 로 읽는다 (비공개 저장소 포함)
+   - 다섯 번에 나눠 읽고 결과를 admin_flags 'digest_gh' 에 쌓는다 (그날 것만)
+   ========================================================= */
+async function repoList(DB) {
+  await ensureSeed(DB).catch(() => null);
+  const rows = await q(DB, "SELECT id, name, repo, priv FROM sites WHERE repo LIKE '%/%' ORDER BY sort, id");
+  const seen = new Set();
+  return rows.filter((r) => { const k = String(r.repo).toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+}
+
+async function commitsOf(env, repo, D) {
+  if (env.GITHUB_TOKEN) {
+    const url = `https://api.github.com/repos/${repo}/commits?since=${new Date(D.ys).toISOString()}&until=${new Date(D.ye).toISOString()}&per_page=50`;
+    const res = await timed(url, 9000, { headers: { Accept: 'application/vnd.github+json', 'User-Agent': UA, 'X-GitHub-Api-Version': '2022-11-28', Authorization: `Bearer ${env.GITHUB_TOKEN}` } });
+    if (res.status === 409) return [];                       // 빈 저장소
+    if (!res.ok) { try { await res.body.cancel(); } catch (_) { /* ignore */ } throw new Error(`API ${res.status}`); }
+    return (await res.json()).map((c) => ({ t: String((c.commit && c.commit.message) || '').split('\n')[0], at: Date.parse((c.commit && c.commit.committer && c.commit.committer.date) || '') || 0 }));
   }
-  const touched = repos.filter((r) => r.pushed >= D.ys).sort((a, b) => b.pushed - a.pushed);
-  const pick = touched.slice(0, 18);
-  const list = [];
-  const failed = [];
-  await Promise.all(pick.map(async (r) => {
-    let commits = null;
-    try {
-      const res = await timed(`https://github.com/${owner}/${r.name}/commits/${encodeURIComponent(r.branch)}.atom`, 9000, { headers: web });
-      if (res.ok) commits = atomEntries(await res.text()).map((c) => ({ t: c.title, at: c.at }));
-      else try { await res.body.cancel(); } catch (_) { /* ignore */ }
-    } catch (_) { commits = null; }
-    if (!commits) { failed.push(r.name); return; }
-    const inDay = commits.filter((c) => c.at >= D.ys && c.at < D.ye).sort((a, b) => a.at - b.at);
-    if (inDay.length) list.push({ name: r.name, total: inDay.length, commits: inDay.slice(-8).map((c) => ({ t: c.t.slice(0, 120), at: c.at })) });
-  }));
-  list.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-  const created = repos.filter((r) => r.created >= D.ys && r.created < D.ye).map((r) => r.name);
-  return { ok: true, via, repos: list, created, more: Math.max(0, touched.length - pick.length), failed, note };
+  const res = await timed(`https://github.com/${repo}/commits.atom`, 9000, { headers: { 'User-Agent': UA, Accept: 'application/atom+xml' } });
+  const body = res.ok ? await res.text() : '';
+  if (!res.ok) { try { await res.body.cancel(); } catch (_) { /* ignore */ } }
+  if (!res.ok || !/<feed[\s>]/.test(body)) throw new Error(`피드 ${res.status}`);
+  return atomSince(body, D.ys).map((c) => ({ t: c.title, at: c.at }));
+}
+
+export async function runGithub(env, part = 0, parts = 1, now = Date.now()) {
+  const DB = env.DB;
+  const D = daysOf(now);
+  const all = (await repoList(DB)).filter((r) => env.GITHUB_TOKEN || !r.priv);
+  const list = slicePart(all, part, parts).slice(0, 40);
+  const prev = await flag(DB, 'digest_gh');
+  const gh = prev && prev.day === D.y ? prev : { day: D.y, via: env.GITHUB_TOKEN ? 'api' : 'feed', parts: [], done: [], repos: [], failed: [] };
+  gh.total = all.length;
+  gh.skippedPrivate = env.GITHUB_TOKEN ? 0 : (await repoList(DB)).filter((r) => r.priv).length;
+  gh.done = gh.done || [];
+  const out = [];
+  let i = 0;
+  const one = async () => {
+    while (i < list.length) {
+      const r = list[i++];
+      try {
+        const commits = (await commitsOf(env, r.repo, D)).filter((c) => c.at >= D.ys && c.at < D.ye).sort((a, b) => a.at - b.at);
+        out.push({ r, commits });
+      } catch (e) { out.push({ r, error: msg(e) }); }
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, one));
+  const names = new Set(list.map((r) => r.repo.split('/')[1]));
+  gh.repos = gh.repos.filter((x) => !names.has(x.name));
+  gh.failed = gh.failed.filter((x) => !names.has(x));
+  out.forEach(({ r, commits, error }) => {
+    const name = r.repo.split('/')[1];
+    if (error) { gh.failed.push(name); return; }
+    if (commits.length) gh.repos.push({ name, site: r.name, total: commits.length, commits: commits.slice(-8).map((c) => ({ t: String(c.t).slice(0, 120), at: c.at })) });
+  });
+  if (!gh.parts.includes(part)) gh.parts.push(part);
+  list.forEach((r) => { const name = r.repo.split('/')[1]; if (!gh.done.includes(name)) gh.done.push(name); });
+  gh.checked = gh.done.length;
+  gh.at = new Date().toISOString();
+  gh.repos.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+  await setFlag(DB, 'digest_gh', gh);
+  return { day: D.y, part, parts, checked: list.length, withCommits: out.filter((o) => o.commits && o.commits.length).length, failed: out.filter((o) => o.error).length };
 }
 
 /** 이번 달 1일~어제, 지난달 같은 기간의 사이트별 문의 수 (날짜 칸만 읽는다) */
@@ -237,7 +282,8 @@ export async function gather(env, D, got) {
   const DB = env.DB;
   const ysIso = new Date(D.ys).toISOString();
   const yeIso = new Date(D.ye).toISOString();
-  const [sites, pvRows, evRows, srcRows, selfPv, selfEv, selfSrc, mtdRows, pmtdRows, selfMtd, selfPmtd, signups, posts, comments, tasks, marks, seoRows, rss, prep, snap, notifyLast] = await Promise.all([
+  await ensureSeed(DB).catch(() => null);           // 기본 목록에 새로 더한 사이트를 바로 넣는다
+  const [sites, pvRows, evRows, srcRows, selfPv, selfEv, selfSrc, mtdRows, pmtdRows, selfMtd, selfPmtd, signups, posts, comments, tasks, marks, seoRows, rss, prep, snap, notifyLast, ghFlag] = await Promise.all([
     q(DB, 'SELECT id, sort, tier, cluster, name, url, repo, ops, stage, chk_at, chk_code, chk_note, created_at, archived FROM sites ORDER BY sort, name'),
     q(DB, `SELECT site, day, COUNT(*) AS pv, COUNT(DISTINCT vid) AS v, COUNT(DISTINCT CASE WHEN new_v = 1 THEN vid END) AS nv,
         CAST(AVG(CASE WHEN dur > 0 THEN dur END) AS INTEGER) AS ad FROM xpv WHERE day BETWEEN ? AND ? GROUP BY site, day`, D.w0, D.y),
@@ -258,7 +304,7 @@ export async function gather(env, D, got) {
     q(DB, 'SELECT k, state FROM lead_marks'),
     q(DB, 'SELECT site, at, summary FROM site_seo WHERE done = 1 AND at >= ? AND at < ?', ysIso, yeIso),
     insights(env, D),
-    flag(DB, 'digest_prep'), flag(DB, 'digest_snap'), flag(DB, 'notify_last')
+    flag(DB, 'digest_prep'), flag(DB, 'digest_snap'), flag(DB, 'notify_last'), flag(DB, 'digest_gh')
   ]);
 
   const live = sites.filter((s) => !s.archived);
@@ -300,7 +346,8 @@ export async function gather(env, D, got) {
   const rows = [];
   const zero = [];
   const seen = new Set();
-  live.filter((s) => s.tier === '주력' || daily[s.id] || inqBySite[s.id]).forEach((s) => {
+  const trackable = (s) => !NO_TRACK.has(s.stage) && Boolean(s.url);
+  live.filter((s) => trackable(s) || daily[s.id] || inqBySite[s.id]).forEach((s) => {
     seen.add(s.id);
     const d = daily[s.id] || {};
     const y = d[D.y] || {};
@@ -310,18 +357,30 @@ export async function gather(env, D, got) {
     const st = (srcs[s.id] || []).filter((r) => r.src !== '내부 이동');
     const stTotal = st.reduce((a, r) => a + r.n, 0);
     const top = st.sort((a, b) => b.n - a.n).slice(0, 2).map((r) => ({ k: LABEL_SRC[r.src] || r.src || '직접', p: stTotal ? Math.round((r.n / stTotal) * 100) : 0 }));
+    let seen8 = 0;
+    for (let day = D.w0; day <= D.y; day = addDay(day, 1)) seen8 += (d[day] || {}).pv || 0;
     const row = {
-      id: s.id, name: s.name, tier: s.tier, ops: s.ops || '', v: y.v || 0, pv: y.pv || 0, nv: y.nv || 0, ad: y.ad || 0,
+      id: s.id, name: s.name, tier: s.tier, ops: s.ops || '', stage: s.stage || '', seen8, v: y.v || 0, pv: y.pv || 0, nv: y.nv || 0, ad: y.ad || 0,
       prev: (d[D.y1] || {}).v || 0, avg7: sum7 / 7, clicks: c.book + c.contact + c.form, c, inq: inqBySite[s.id] || 0, top
     };
     if (row.v || row.pv || row.inq || row.clicks) rows.push(row);
-    else if (s.tier === '주력') zero.push(row);
+    else if (trackable(s)) zero.push(row);
   });
   /* 목록에 없는 사이트 이름으로 들어온 문의도 놓치지 않게 */
   Object.keys(inqBySite).forEach((id) => {
-    if (!seen.has(id)) rows.push({ id, name: nameOf[id] || id, tier: '', ops: '', v: 0, pv: 0, nv: 0, ad: 0, prev: 0, avg7: 0, clicks: 0, c: { book: 0, contact: 0, form: 0 }, inq: inqBySite[id], top: [] });
+    if (!seen.has(id)) rows.push({ id, name: nameOf[id] || id, tier: '', ops: '', stage: '', seen8: 0, v: 0, pv: 0, nv: 0, ad: 0, prev: 0, avg7: 0, clicks: 0, c: { book: 0, contact: 0, form: 0 }, inq: inqBySite[id], top: [] });
   });
   rows.sort((a, b) => b.v - a.v || b.inq - a.inq || b.pv - a.pv);
+  /* 관리 목록 전체 기준 수집 현황 */
+  const listOnly = live.filter((s) => !trackable(s));
+  const cover = {
+    total: live.length,
+    tracked: live.filter(trackable).length,
+    activeY: rows.filter((r) => r.v || r.pv).length,
+    quietY: zero.filter((r) => r.seen8 > 0),               // 어제만 0 (최근 8일 안에는 기록 있음)
+    none8: zero.filter((r) => !r.seen8 && r.id !== SELF_ID), // 8일 동안 방문 기록 없음 → 수집 코드가 없거나 방문이 없음
+    listOnly: listOnly.map((s) => s.name)
+  };
   const tot = rows.reduce((a, r) => ({ v: a.v + r.v, pv: a.pv + r.pv, prev: a.prev + r.prev, clicks: a.clicks + r.clicks, inq: a.inq + r.inq }), { v: 0, pv: 0, prev: 0, clicks: 0, inq: 0 });
   zero.forEach((r) => { tot.prev += r.prev; });
 
@@ -344,13 +403,21 @@ export async function gather(env, D, got) {
   const alerts = [];
   const add = (level, tag, text) => alerts.push({ level, tag, text });
   const focus = live.filter((s) => s.tier === '주력');
-  const fresh = focus.filter((s) => s.chk_at && Date.parse(s.chk_at) > D.now - 8 * 3600 * 1000);
+  const withUrl = live.filter((s) => s.url);
+  const fresh = withUrl.filter((s) => s.chk_at && Date.parse(s.chk_at) > D.now - 10 * 3600 * 1000);
   if (!fresh.length) add('info', '접속', '오늘 아침 접속 점검 결과가 없습니다. 관리자 \'운영 현황\'에서 접속 점검을 한 번 눌러 주세요.');
-  fresh.filter((s) => !(s.chk_code >= 200 && s.chk_code < 400)).forEach((s) => {
-    add('high', '접속', `${s.name} 첫 화면이 열리지 않습니다 — ${s.chk_note || '응답 ' + s.chk_code} (${hm(Date.parse(s.chk_at))} 점검)`);
+  else if (fresh.length < withUrl.length) add('info', '접속', `오늘 아침 접속 점검은 ${withUrl.length}곳 중 ${fresh.length}곳만 끝났습니다.`);
+  const down = fresh.filter((s) => !(s.chk_code >= 200 && s.chk_code < 400));
+  const downQuiet = [];
+  down.forEach((s) => {
+    const line = `${s.name} 첫 화면이 열리지 않습니다 — ${s.chk_note || '응답 ' + s.chk_code} (${hm(Date.parse(s.chk_at))} 점검)`;
+    if (s.tier === '주력') add('high', '접속', line);
+    else if (LIVE_STAGE.has(s.stage) || (!NO_TRACK.has(s.stage) && s.stage !== '미분류')) add('mid', '접속', line);
+    else downQuiet.push(`${s.name}(${s.chk_note || s.chk_code})`);
   });
+  if (downQuiet.length) add('info', '접속', `단계가 미분류·내부용·보관인 곳 중 열리지 않는 곳 ${downQuiet.length}곳 — ${downQuiet.join(', ')}`);
   [...rows, ...zero].forEach((r) => {
-    if (NO_GAP_ALERT.has(r.id) || QUIET_OPS.has(r.ops) || r.tier !== '주력') return;
+    if (NO_GAP_ALERT.has(r.id) || QUIET_OPS.has(r.ops) || NO_TRACK.has(r.stage)) return;
     const avg = r.avg7;
     if (r.v === 0 && avg >= 3) add('mid', '방문', `${r.name} 어제 방문 기록이 없습니다 (7일 평균 ${dec(avg)}명). 방문 수집 코드나 사이트 상태를 확인해 주세요.`);
     else if (r.v >= 20 && avg > 0 && r.v >= avg * 2) add('info', '방문', `${r.name} 방문자가 평소보다 크게 늘었습니다 — ${num(r.v)}명 (7일 평균 ${dec(avg)}명)${r.top[0] ? `, 주로 ${r.top[0].k}` : ''}`);
@@ -371,41 +438,47 @@ export async function gather(env, D, got) {
     if (!rss.y.length) add('info', '글', '어제는 choisijun.com 인사이트 글이 올라가지 않았습니다.');
     if (!rss.today.length && kstHour(D.now) >= 8) add('info', '글', '오늘 아침 인사이트 글이 아직 올라오지 않았습니다. 매일 글 발행 예약 작업을 확인해 주세요.');
   }
-  const check = focus.filter((s) => s.ops === '점검 필요');
+  const check = live.filter((s) => s.ops === '점검 필요');
   if (check.length) add('info', '운영', `운영 현황에서 '점검 필요'로 둔 곳 ${check.length}곳 — ${check.map((s) => s.name).join(', ')}`);
-  if (!prep || prep.day !== D.y) add('info', '시스템', 'GitHub 변경 내역을 미리 모아 두지 못해 이번 메일에서는 빠졌습니다.');
-  else if (prep.gh && !prep.gh.ok) add('info', '시스템', `GitHub 변경 내역을 읽지 못했습니다 (${prep.gh.error || '연결 실패'}).`);
+  const gh = ghFlag && ghFlag.day === D.y ? ghFlag : null;
+  if (!gh) add('info', '시스템', 'GitHub 변경 내역을 밤사이 모으지 못해 이번 메일에서는 빠졌습니다.');
+  else if (gh.failed.length && gh.failed.length >= (gh.checked || 0) / 2) add('mid', '시스템', `GitHub 커밋 기록을 ${gh.checked}곳 중 ${gh.failed.length}곳에서 읽지 못했습니다. 계속 이러면 GITHUB_TOKEN 을 넣어 주세요 (notify/README.md).`);
+  if (cover.none8.length) add('info', '수집', `최근 8일 동안 방문 기록이 한 번도 없는 곳이 ${cover.none8.length}곳 있습니다. 방문 수집 코드(k1.js)가 빠졌거나 실제 방문이 없는 곳입니다 (이름은 01 표 아래).`);
   const rank = { high: 0, mid: 1, info: 2 };
   alerts.sort((a, b) => rank[a.level] - rank[b.level]);
 
   /* ---- 진행 · 변동 ---- */
   const repoSite = {};
-  live.forEach((s) => { if (s.repo && s.repo.includes('/')) repoSite[String(s.repo).split('/')[1].toLowerCase()] = s.name; });
-  const gh = prep && prep.day === D.y && prep.gh && prep.gh.ok ? prep.gh : null;
-  const commits = gh ? gh.repos.map((r) => ({ ...r, site: repoSite[r.name.toLowerCase()] || '' })) : null;
+  sites.forEach((s) => { if (s.repo && s.repo.includes('/')) repoSite[String(s.repo).split('/')[1].toLowerCase()] = s.name; });
+  const commits = gh ? gh.repos.map((r) => ({ ...r, site: repoSite[r.name.toLowerCase()] || r.site || '' })) : null;
   const tIn = (iso) => Boolean(iso) && iso >= ysIso && iso < yeIso;
   const tDone = tasks.filter((t) => tIn(t.done_at));
   const tNew = tasks.filter((t) => tIn(t.created_at) && !tIn(t.done_at));
   const tMoved = tasks.filter((t) => tIn(t.updated_at) && !tIn(t.created_at) && !tIn(t.done_at));
   const owners = {};
   open.forEach((t) => { owners[t.owner] = (owners[t.owner] || 0) + 1; });
-  const snapNext = { at: new Date(D.now).toISOString(), sites: Object.fromEntries(focus.map((s) => [s.id, [s.ops || '', s.stage || '']])) };
+  /* 운영 현황·단계·주력 여부를 전날 메일 때와 비교 (관리 목록 전체) */
+  const snapNext = { at: new Date(D.now).toISOString(), scope: 'all', sites: Object.fromEntries(live.map((s) => [s.id, [s.ops || '', s.stage || '', s.tier || '']])) };
   const changes = [];
+  const newSites = [];
   if (snap && snap.sites) {
-    Object.entries(snapNext.sites).forEach(([id, [ops, stage]]) => {
+    const wasAll = snap.scope === 'all';
+    Object.entries(snapNext.sites).forEach(([id, [ops, stage, tier]]) => {
       const was = snap.sites[id];
-      if (!was) { changes.push(`${nameOf[id] || id} — 주력 목록에 새로 들어옴`); return; }
+      if (!was) { if (wasAll) newSites.push(nameOf[id] || id); return; }
       if (was[0] !== ops) changes.push(`${nameOf[id] || id} — 운영 현황 ${was[0] || '미정'} → ${ops || '미정'}`);
       if (was[1] !== stage) changes.push(`${nameOf[id] || id} — 단계 ${was[1] || '미정'} → ${stage || '미정'}`);
+      if (was[2] && tier && was[2] !== tier) changes.push(`${nameOf[id] || id} — ${tier === '주력' ? '주력으로 올림' : '주력에서 내림'}`);
     });
-    Object.keys(snap.sites).forEach((id) => { if (!snapNext.sites[id]) changes.push(`${nameOf[id] || id} — 주력 목록에서 빠짐`); });
+    Object.keys(snap.sites).forEach((id) => { if (!snapNext.sites[id]) changes.push(`${nameOf[id] || id} — 관리 목록에서 숨김`); });
+    if (!wasAll) live.filter((s) => tIn(s.created_at) && !snap.sites[s.id]).forEach((s) => newSites.push(s.name));
   }
-  const newSites = live.filter((s) => tIn(s.created_at) && !(snap && snap.sites && snap.sites[s.id])).map((s) => s.name);
   const seo = seoRows.map((r) => { let s = {}; try { s = JSON.parse(r.summary) || {}; } catch (_) { s = {}; } return { name: nameOf[r.site] || r.site, flags: (s.flags || []).length, minor: (s.minor || []).length, first: (s.flags || [])[0] || '' }; });
 
   return {
     rows, zero, tot, month, self, yLeads, todayLeads, waiting, alerts,
-    progress: { commits, created: gh ? gh.created || [] : [], ghMore: gh ? gh.more || 0 : 0, ghFailed: gh ? gh.failed || [] : [], tDone, tNew, tMoved, open: open.length, owners, changes, newSites, seo, rss, nameOf },
+    cover,
+    progress: { commits, gh: gh ? { checked: gh.checked || 0, total: gh.total || 0, privateSkipped: gh.skippedPrivate || 0, via: gh.via } : null, created: [], ghMore: 0, ghFailed: gh ? gh.failed || [] : [], tDone, tNew, tMoved, open: open.length, owners, changes, newSites, seo, rss, nameOf },
     snapNext
   };
 }
@@ -492,7 +565,8 @@ export function compose(env, D, x) {
   const mv = pct(m.v, m.v0);
   const mParts = [`방문자 ${num(m.v)}명${m.v0 ? ` (지난달 같은 기간 ${num(m.v0)}명${mv != null && mv !== 0 ? `, ${mv > 0 ? mv + '% 증가' : Math.abs(mv) + '% 감소'}` : ''})` : ''}`];
   if (m.inq != null) mParts.push(`문의 ${num(m.inq)}건${m.inq0 ? ` (지난달 같은 기간 ${num(m.inq0)}건)` : ''}`);
-  h.push(`<tr><td>${p(`<b style="color:${C.ink}">${esc(m.label)} 누적</b> · ${mParts.map(esc).join(' · ')}`)}</td></tr>`);
+  h.push(`<tr><td>${p(`<b style="color:${C.ink}">관리 중인 홈페이지·플랫폼 ${num(x.cover.total)}곳</b> · 방문 집계 대상 ${num(x.cover.tracked)}곳 · 어제 방문 기록 ${num(x.cover.activeY)}곳`)}</td></tr>`);
+  h.push(`<tr><td>${p(`<b style="color:${C.ink}">${esc(m.label)} 누적</b> · ${mParts.map(esc).join(' · ')}`, 'margin-top:6px')}</td></tr>`);
   if (x.rows.length) {
     const th = (t, align = 'right') => `<td style="padding:10px 6px;font-size:11.5px;color:${C.faint};font-weight:600;text-align:${align};border-bottom:1px solid ${C.line};white-space:nowrap">${t}</td>`;
     const td = (v, strong) => `<td style="padding:11px 6px;font-size:14px;text-align:right;vertical-align:top;white-space:nowrap;color:${strong ? C.ink : C.sub};${strong ? 'font-weight:700;' : ''}border-bottom:1px solid ${C.line}">${v}</td>`;
@@ -516,7 +590,10 @@ export function compose(env, D, x) {
   } else {
     h.push(`<tr><td>${p('어제는 방문 기록이 잡힌 사이트가 없습니다. 방문 수집이 멈췄을 수 있으니 관리자 \'전체 KPI\'를 한 번 확인해 주세요.')}</td></tr>`);
   }
-  if (x.zero.length) h.push(`<tr><td>${small(`어제 방문 기록이 없는 주력 사이트 ${x.zero.length}곳 · ${esc(x.zero.map((r) => r.name).join(', '))}`)}</td></tr>`);
+  const cv = x.cover;
+  if (cv.quietY.length) h.push(`<tr><td>${small(`어제만 방문이 없었던 곳 ${cv.quietY.length}곳 (최근 8일 안에는 기록 있음) · ${esc(cv.quietY.map((r) => r.name).join(', '))}`)}</td></tr>`);
+  if (cv.none8.length) h.push(`<tr><td>${small(`최근 8일 방문 기록이 없는 곳 ${cv.none8.length}곳 (수집 코드 없음 또는 방문 없음) · ${esc(cv.none8.map((r) => r.name).join(', '))}`)}</td></tr>`);
+  if (cv.listOnly.length) h.push(`<tr><td>${small(`내부용·보관·미배포 ${cv.listOnly.length}곳은 방문 집계에서 빼고 접속 점검·GitHub 변경만 봅니다 · ${esc(cv.listOnly.join(', '))}`)}</td></tr>`);
   const selfBits = [x.self.signups && `신규 회원 ${x.self.signups}명`, x.self.posts && `커뮤니티 글 ${x.self.posts}건`, x.self.comments && `댓글 ${x.self.comments}건`].filter(Boolean);
   if (selfBits.length) h.push(`<tr><td>${small(`choisijun.com · ${esc(selfBits.join(' · '))}`)}</td></tr>`);
   h.push(`<tr><td>${small('방문자는 사이트마다 따로 센 사람 수를 더한 값입니다. 클릭은 예약·전화·카톡·메일·신청 버튼을 누른 횟수, 문의는 각 사이트 문의 저장소에 실제로 들어온 건수입니다.')}</td></tr>`);
@@ -577,9 +654,10 @@ export function compose(env, D, x) {
       blocks.push(sub4(`GitHub 반영 · 저장소 ${P.commits.length}곳, ${total}건`) + P.commits.map((r) => `
         <div style="margin-top:10px;font-size:13px;color:${C.ink}"><b>${esc(r.site || r.name)}</b>${r.site ? `<span style="color:${C.faint}"> · ${esc(r.name)}</span>` : ''} <span style="color:${C.point};font-weight:700">${r.total}건</span></div>
         ${ul(r.commits.map((c) => `${esc(c.t)} <span style="color:${C.faint}">${hm(c.at)}</span>`).concat(r.total > r.commits.length ? [`<span style="color:${C.faint}">그 전 ${r.total - r.commits.length}건은 생략</span>`] : []))}`).join(''));
-    } else if (!P.ghFailed.length) blocks.push(sub4('GitHub 반영') + p('어제는 공개 저장소에 올라간 변경이 없습니다.', 'margin-top:4px'));
+    } else if (!P.ghFailed.length) blocks.push(sub4('GitHub 반영') + p('어제는 저장소에 올라간 변경이 없습니다.', 'margin-top:4px'));
     else blocks.push(sub4('GitHub 반영'));
-    if (P.ghFailed.length) blocks.push(small(`변경이 있었던 저장소 중 ${P.ghFailed.length}곳은 커밋 내역을 읽지 못했습니다 · ${esc(P.ghFailed.join(', '))}`));
+    if (P.gh) blocks.push(small(`관리 목록의 저장소 ${P.gh.total}곳 중 ${P.gh.checked}곳 확인${P.gh.privateSkipped ? ` (비공개 ${P.gh.privateSkipped}곳은 GITHUB_TOKEN 이 있어야 볼 수 있어 뺐습니다)` : ''}`));
+    if (P.ghFailed.length) blocks.push(small(`커밋 기록을 읽지 못한 저장소 ${P.ghFailed.length}곳 · ${esc(P.ghFailed.join(', '))}`));
     if (P.created.length) blocks.push(small(`새로 만든 저장소 · ${esc(P.created.join(', '))}`));
     if (P.ghMore) blocks.push(small(`이 밖에 저장소 ${P.ghMore}곳에도 변경이 있었습니다.`));
   }
@@ -604,7 +682,7 @@ export function compose(env, D, x) {
   /* 바닥 */
   const btn = (label, hash) => `<a href="${adminBase}#${hash}" style="display:inline-block;margin:4px 6px 0 0;padding:9px 14px;border:1px solid ${C.line};border-radius:8px;font-size:12.5px;font-weight:700;color:${C.ink};text-decoration:none">${label}</a>`;
   h.push(`<tr><td style="padding-top:36px"><div style="border-top:1px solid ${C.line};padding-top:18px">${btn('운영 현황', 'ops')}${btn('전체 KPI', 'skpi')}${btn('전체 문의', 'leads')}</div>
-    ${small(`매일 아침 ${esc(String(env.DIGEST_HOUR || 8))}시에 choisijun-notify 가 보내는 메일입니다. 숫자는 각 사이트 방문 수집(k1.js)과 문의 저장소, 관리자 운영 현황에서 그 자리에서 읽은 값입니다. 받는 주소나 시각은 저장소 notify/wrangler.toml 에서 바꿀 수 있습니다.`)}
+    ${small(`매일 아침 ${esc(String(env.DIGEST_HOUR || 8))}시에 choisijun-notify 가 보내는 메일입니다. 관리자 '전체 사이트'에 있는 홈페이지·플랫폼 전체가 대상이고, 숫자는 각 사이트 방문 수집(k1.js)과 문의 저장소, 관리자 운영 현황에서 그 자리에서 읽은 값입니다. 받는 주소나 시각은 저장소 notify/wrangler.toml 에서 바꿀 수 있습니다.`)}
   </td></tr>`);
 
   const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(subject)}</title></head>
@@ -623,7 +701,9 @@ ${h.join('\n')}
   t.push(`방문자 ${num(x.tot.v)}명 (${delta(x.tot.v, x.tot.prev, '명') || '-'}) · 페이지뷰 ${num(x.tot.pv)} · 문의 ${leadsMain.length}건 · 확인할 것 ${alertsN}건`, '');
   t.push('■ 01 사이트별 KPI', `${m.label} 누적 · ${mParts.join(' · ')}`);
   x.rows.forEach((r) => t.push(`- ${r.name}: 방문 ${num(r.v)} (전일 ${num(r.prev)}) · 페이지뷰 ${num(r.pv)} · 클릭 ${num(r.clicks)} · 문의 ${r.inq}`));
-  if (x.zero.length) t.push(`  방문 기록 없음: ${x.zero.map((r) => r.name).join(', ')}`);
+  t.push(`관리 중 ${x.cover.total}곳 · 방문 집계 대상 ${x.cover.tracked}곳 · 어제 방문 기록 ${x.cover.activeY}곳`);
+  if (x.cover.quietY.length) t.push(`  어제만 방문 없음: ${x.cover.quietY.map((r) => r.name).join(', ')}`);
+  if (x.cover.none8.length) t.push(`  최근 8일 기록 없음: ${x.cover.none8.map((r) => r.name).join(', ')}`);
   t.push('', `■ 02 어제 들어온 문의 ${leadsMain.length}건`);
   if (!leadsMain.length) t.push('어제는 새로 들어온 문의가 없었습니다.');
   leadsMain.forEach((it) => t.push(`- [${it.siteName}] ${it.label.replace('(최시준 접수)', '')}${it.kind ? ' · ' + it.kind : ''} · ${hm(it.at)} · ${it.name || '이름 없음'} · ${it.contact || '연락처 없음'}`, `  ${(it.text || '').replace(/\s+/g, ' ').slice(0, 200)}`));
@@ -635,7 +715,8 @@ ${h.join('\n')}
   t.push('', '■ 04 홈페이지 · 프로젝트 진행과 변동');
   if (P.commits) {
     if (!P.commits.length && !P.ghFailed.length) t.push('GitHub: 어제 변경 없음');
-    if (P.ghFailed.length) t.push(`GitHub: 커밋 내역을 읽지 못한 저장소 ${P.ghFailed.join(', ')}`);
+    if (P.ghFailed.length) t.push(`GitHub: 커밋 기록을 읽지 못한 저장소 ${P.ghFailed.join(', ')}`);
+    if (P.gh) t.push(`GitHub: 저장소 ${P.gh.total}곳 중 ${P.gh.checked}곳 확인`);
     P.commits.forEach((r) => { t.push(`- ${r.site || r.name} (${r.name}) ${r.total}건`); r.commits.forEach((c) => t.push(`  · ${c.t}`)); });
   }
   t.push(tItems.length

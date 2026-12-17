@@ -20,29 +20,27 @@
 | 03 특이사항 — 첫 화면 접속 안 됨, 방문 0명·급증·급감, 3일 넘은 회신 전 문의, 문의 저장소 읽기 실패, 기한 지난 할 일, 인사이트 글 미발행, '점검 필요' 사이트 | `sites` 접속 점검 결과, 방문 통계, `site_tasks`, choisijun.com RSS |
 | 04 진행·변동 — 어제 GitHub 커밋(저장소별), 새 저장소, 할 일 완료·추가·상태 변경, 운영 현황·단계 변화, 발행 글, 검색 점검 | GitHub 공개 API·커밋 피드, `site_tasks`, `sites`(전날과 비교), `site_seo` |
 
-무료 요금제 한도(호출 한 번에 CPU 10ms·외부 요청 50개) 안에서 돌도록 일을 나눕니다.
+대상은 관리자 '전체 사이트'(D1 `sites`)에 있는 홈페이지·플랫폼 전체입니다. 기본 목록은 `functions/_lib/sites-seed.js` 이고, 새 저장소가 생기면 여기에 한 줄 더하면 다음 리포트부터 들어갑니다(리포트가 돌 때 빠진 사이트를 D1에 넣음). 단계가 내부용·보관·미배포인 곳은 방문 집계에서 빼고 접속 점검·GitHub 변경만 봅니다. 도메인을 새로 연결했으면 `SEED_FIXES` 에도 한 줄 더해야 방문 수집이 새 주소를 알아봅니다.
 
-- 06시 접속 점검: 주력 사이트 첫 화면을 열어 보고 '운영 현황'의 접속 상태(`sites.chk_*`)를 새로 고칩니다.
-- 07시 준비: GitHub 변경 내역과 이번 달 문의 수를 모아 `admin_flags` 의 `digest_prep` 에 둡니다.
+무료 요금제 한도(호출 한 번에 CPU 10ms·외부 요청 50개) 안에서 돌도록 밤사이 매시 정각에 나눠 모읍니다 (DIGEST_HOUR 8시 기준).
+
+- 00~04시 GitHub: 관리 목록의 저장소마다 커밋 피드(`github.com/<저장소>/commits.atom`)를 읽어 어제 변경을 `admin_flags` 의 `digest_gh` 에 쌓습니다. 다섯 번에 나눠 읽습니다.
+- 05~07시 접속 점검: 사이트 첫 화면을 한 번씩 열어 '운영 현황'의 접속 상태(`sites.chk_*`)를 새로 고칩니다. 세 번에 나눠 엽니다.
+- 07시 준비: 이번 달 문의 수를 세어 `digest_prep` 에 둡니다.
 - 08시 보내기: 나머지를 읽어 메일을 만들고 보냅니다. 실패하면 9시·10시에 한 번씩 다시 보냅니다. 같은 날 두 번 가지 않습니다.
 
 손으로 돌려 보기 (POST, 하루 횟수 제한 있음 — 정기 발송에는 영향 없음)
 
-- `/digest/health` 접속 점검 · `/digest/prep` GitHub 등 준비 · `/digest/test` 지금 기준 '어제' 리포트를 한 통 보내기
+- `/digest/github?part=0~4` GitHub · `/digest/health?part=0~2` 접속 점검 · `/digest/prep` 준비 · `/digest/test` 지금 기준 '어제' 리포트를 한 통 보내기
 
-```
-curl -X POST https://choisijun-notify.naadaa87.workers.dev/digest/prep
-curl -X POST https://choisijun-notify.naadaa87.workers.dev/digest/test
-```
-
-GitHub 는 로그인 없이 공개 저장소만 읽습니다. 조회 한도에 걸리면 공개 활동 피드로 대신 찾고, 그래도 안 되면 그날 메일에 '빠졌다'고 적습니다. 비공개 저장소까지 넣거나 한도를 넉넉하게 하려면 Cloudflare → Workers → choisijun-notify → Settings → Variables and secrets 에 `GITHUB_TOKEN`(Secret, 읽기 권한) 을 넣으면 됩니다.
+GitHub 는 로그인 없이 공개 저장소의 커밋 피드만 읽습니다(GitHub API 는 로그인 없이 쓰면 Cloudflare 쪽에서 한도에 자주 걸려 쓰지 않음). 비공개 저장소까지 넣으려면 Cloudflare → Workers → choisijun-notify → Settings → Variables and secrets 에 `GITHUB_TOKEN`(Secret, 저장소 읽기 권한) 을 넣으면 API 로 읽습니다.
 
 ## 바꾸고 싶을 때
 
 | 바꿀 것 | 고칠 곳 |
 |---|---|
 | 받는 주소 | `wrangler.toml` 의 `NOTIFY_TO` 와 `[[send_email]] destination_address` (새 주소는 Cloudflare → Email Routing → Destination addresses 에서 먼저 확인) |
-| 리포트 시각 | `wrangler.toml` 의 `DIGEST_HOUR` (한국 시각, 0~23). 접속 점검·준비는 그 2시간·1시간 전에 자동으로 맞춰집니다 |
+| 리포트 시각 | `wrangler.toml` 의 `DIGEST_HOUR` (한국 시각, 8~23 권장). GitHub·접속 점검·준비는 그 8~1시간 전에 자동으로 맞춰집니다 |
 | 확인 주기 | `wrangler.toml` 의 `crons`. 일일 리포트가 정시에 맞춰 돌기 때문에 `"0 * * * *"`(매시 정각)은 그대로 두는 것이 좋습니다 |
 | 연결 사이트 | 홈페이지 `../wrangler.toml` 과 이 폴더 `wrangler.toml` 의 `[[d1_databases]]` 를 같이 고치고, `leads.js` 의 LEAD_SOURCES 에 추가 |
 

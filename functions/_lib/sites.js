@@ -6,7 +6,7 @@
    - 다른 사이트의 방문 기록은 /api/c 가 xpv · xev 표에 쌓는다
    ========================================================= */
 import { json, fail, readJson, clean, nowIso, kst } from './core.js';
-import { SITE_SEED, METRICS, STAGES, SELF_ID } from './sites-seed.js';
+import { SITE_SEED, SEED_FIXES, METRICS, STAGES, SELF_ID } from './sites-seed.js';
 import { OPS_STATES } from './ops-seed.js';
 import { leadCounts } from './leads.js';
 
@@ -33,6 +33,16 @@ export async function ensureSeed(DB) {
     for (let i = 0; i < miss.length; i += 20) {
       await DB.batch(miss.slice(i, i + 20).map((s) => DB.prepare(sql).bind(s.id, ...SEED_COLS.map((c) => s[c]), JSON.stringify(s.kpis || []), now, now)));
     }
+  }
+  /* 주소가 바뀐 사이트 — 예전 값이 그대로일 때만 고친다 (관리자에서 고친 값은 건드리지 않음) */
+  const fixes = (SEED_FIXES || []).filter((f) => have.has(f.id));
+  if (fixes.length) {
+    await DB.batch(fixes.map((f) => {
+      const sets = Object.keys(f.set).filter((c) => SEED_COLS.includes(c));
+      const whens = Object.keys(f.when).filter((c) => SEED_COLS.includes(c));
+      return DB.prepare(`UPDATE sites SET ${sets.map((c) => `${c} = ?`).join(', ')}, updated_at = ? WHERE id = ? ${whens.map((c) => `AND ${c} = ?`).join(' ')}`)
+        .bind(...sets.map((c) => f.set[c]), nowIso(), f.id, ...whens.map((c) => f.when[c]));
+    }));
   }
   seedDone = true;
 }

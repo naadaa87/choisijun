@@ -10,7 +10,7 @@
 import { EmailMessage } from 'cloudflare:email';
 import { LEAD_SOURCES, KV_SOURCES, readSource, readKv, toMs, extraText, leadKey, STATUS_KO } from '../../functions/_lib/leads.js';
 import { buildMime } from './mime.js';
-import { runHealth, runPrep, runDigest, digestFlag } from './digest.js';
+import { runHealth, runPrep, runGithub, runDigest, digestFlag } from './digest.js';
 import { runIndexNow, indexNowStatus } from './indexnow.js';
 import { handleSyncMail } from './sync.js';
 
@@ -159,6 +159,9 @@ async function run(env, reason, per = PER_SOURCE) {
    - DIGEST_HOUR-2시: 접속 점검 / DIGEST_HOUR-1시: 리포트 준비 / DIGEST_HOUR시: 일일 리포트 보내기
    - 리포트 발송이 실패했으면 다음 두 시간 동안 한 번씩 다시 보낸다 */
 const kstHourOf = (ms) => new Date(ms + 9 * 3600 * 1000).getUTCHours();
+const off = (h, start) => (h - start + 48) % 24;      // start 시부터 몇 시간째인지
+const GH_PARTS = 5;                                    // GitHub 커밋 피드 — 다섯 번에 나눠 읽기
+const HEALTH_PARTS = 3;                                // 접속 점검 — 세 번에 나눠 열기
 const log = (what) => (e) => console.error(`[${what}]`, (e && e.stack) || e);
 
 async function tick(env, at) {
@@ -167,7 +170,11 @@ async function tick(env, at) {
   const isDigest = h === dh;
   let got = null;
   try { got = (await run(env, 'cron', isDigest ? 60 : PER_SOURCE)).got; } catch (e) { log('notify')(e); }
-  if (h === (dh + 22) % 24) await runHealth(env).catch(log('health'));
+  /* 밤사이 나눠서 모으기 — 한 번에 외부 요청 50개를 넘지 않게 (DIGEST_HOUR 8시 기준: GitHub 0~4시, 접속 점검 5~7시) */
+  const gh = off(h, dh - 8);
+  const hs = off(h, dh - 3);
+  if (gh < GH_PARTS) await runGithub(env, gh, GH_PARTS).catch(log('github'));
+  if (hs < HEALTH_PARTS) await runHealth(env, hs, HEALTH_PARTS).catch(log('health'));
   if (h === (dh + 23) % 24) await runPrep(env).catch(log('prep'));
   if (isDigest || h === (dh + 1) % 24 || h === (dh + 2) % 24) {
     await runDigest(env, { collect, collected: got, send: sendDigest(env), reason: isDigest ? 'cron' : 'retry' }).catch(log('digest'));
@@ -223,10 +230,17 @@ export default {
       return json({ ok: true, sent: 1 });
     }
     /* 일일 리포트 손으로 돌려 보기 — 준비(GitHub 등)와 보내기를 따로 부른다 (무료 요금제 CPU 한도 때문) */
+    const part = Math.max(0, Math.floor(Number(url.searchParams.get('part')) || 0));
     if (url.pathname === '/digest/health' && post) {
-      if (!(await allow(env.DB, 'digest_health_manual', 4))) return json({ ok: false, error: '오늘은 더 돌릴 수 없습니다.' }, 429);
-      const r = await runHealth(env);
-      return json({ ok: true, at: r.at, checked: r.n, bad: r.bad.length });
+      /* ?part=0~2 — 관리 목록을 세 번에 나눠 점검한다 */
+      if (!(await allow(env.DB, 'digest_health_manual', 12))) return json({ ok: false, error: '오늘은 더 돌릴 수 없습니다.' }, 429);
+      const r = await runHealth(env, Math.min(part, HEALTH_PARTS - 1), HEALTH_PARTS);
+      return json({ ok: true, at: r.at, part: r.part, parts: r.parts, checked: r.n, bad: r.bad.length });
+    }
+    if (url.pathname === '/digest/github' && post) {
+      /* ?part=0~4 — 어제 GitHub 변경을 다섯 번에 나눠 읽는다 */
+      if (!(await allow(env.DB, 'digest_github_manual', 15))) return json({ ok: false, error: '오늘은 더 돌릴 수 없습니다.' }, 429);
+      return json({ ok: true, github: await runGithub(env, Math.min(part, GH_PARTS - 1), GH_PARTS) });
     }
     if (url.pathname === '/digest/prep' && post) {
       if (!(await allow(env.DB, 'digest_prep_manual', 4))) return json({ ok: false, error: '오늘은 더 돌릴 수 없습니다.' }, 429);
@@ -240,15 +254,17 @@ export default {
     }
     const dl = await digestFlag(env.DB, 'digest_last');
     const prep = await digestFlag(env.DB, 'digest_prep');
+    const ghf = await digestFlag(env.DB, 'digest_gh');
     const health = await digestFlag(env.DB, 'health_last');
     const dh = Number(env.DIGEST_HOUR || 8);
     const sync = await digestFlag(env.DB, 'bonbu_sync_last');
     return json({
-      ok: true, service: 'choisijun-notify', schedule: `새 문의 알림 매시 정각 · 일일 리포트 매일 ${dh}시 (접속 점검 ${(dh + 22) % 24}시, 준비 ${(dh + 23) % 24}시)`,
+      ok: true, service: 'choisijun-notify', schedule: `새 문의 알림 매시 정각 · 일일 리포트 매일 ${dh}시 (GitHub ${(dh + 16) % 24}~${(dh + 20) % 24}시, 접속 점검 ${(dh + 21) % 24}~${(dh + 23) % 24}시, 준비 ${(dh + 23) % 24}시)`,
       to: env.NOTIFY_TO.replace(/^(.{3}).*(@.*)$/, '$1***$2'), last: report,
       digest: dl ? { day: dl.day, at: dl.at, ok: dl.ok, reason: dl.reason, visitors: dl.visitors, leads: dl.leads, alerts: dl.alerts, error: dl.error || '' } : null,
-      prep: prep ? { day: prep.day, at: prep.at, github: prep.gh ? { ok: prep.gh.ok, via: prep.gh.via, repos: (prep.gh.repos || []).length, error: prep.gh.error || '' } : null } : null,
-      health: health ? { at: health.at, checked: health.n, bad: (health.bad || []).length } : null,
+      prep: prep ? { day: prep.day, at: prep.at, leads: Boolean(prep.leads) } : null,
+      github: ghf ? { day: ghf.day, at: ghf.at, via: ghf.via, parts: (ghf.parts || []).length, checked: ghf.checked || 0, total: ghf.total || 0, withCommits: (ghf.repos || []).length, failed: (ghf.failed || []).length } : null,
+      health: health ? { at: health.at, part: health.part, parts: health.parts, checked: health.n, bad: (health.bad || []).length } : null,
       bonbuSync: sync ? { at: sync.at, lines: sync.lines, ok: sync.ok, kept: sync.kept, missing: (sync.missing || []).length } : null
     });
   }
