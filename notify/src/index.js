@@ -13,6 +13,7 @@ import { buildMime } from './mime.js';
 import { runHealth, runPrep, runGithub, runDigest, digestFlag } from './digest.js';
 import { runIndexNow, indexNowStatus } from './indexnow.js';
 import { handleSyncMail } from './sync.js';
+import { ensureStatusColumn, readMarks, stateOf, diffStatus, statusMail } from './status.js';
 
 const PER_SOURCE = 30;          // 출처마다 최근 몇 건까지 볼지 (일일 리포트 때는 60)
 const MAX_MAILS = 15;           // 한 번에 낱개로 보낼 최대 통수 (넘으면 나머지는 한 통으로 묶음)
@@ -25,6 +26,7 @@ async function ensureTables(DB) {
     DB.prepare('CREATE TABLE IF NOT EXISTS lead_notified (k TEXT PRIMARY KEY, site TEXT NOT NULL, at INTEGER, sent_at INTEGER NOT NULL, mailed INTEGER NOT NULL DEFAULT 0)'),
     DB.prepare("CREATE TABLE IF NOT EXISTS admin_flags (k TEXT PRIMARY KEY, v TEXT NOT NULL DEFAULT '', at TEXT)")
   ]);
+  await ensureStatusColumn(DB);
 }
 
 /** 모든 출처에서 최근 문의를 모은다 */
@@ -114,14 +116,16 @@ async function run(env, reason, per = PER_SOURCE) {
   const { items, errors } = got;
   const keys = items.map((i) => i.key);
   const known = new Set();
+  const prevSt = {};                                   // 이미 알린 문의의 지난 상태 (처리 현황 알림용)
   for (let i = 0; i < keys.length; i += 90) {
     const part = keys.slice(i, i + 90);
-    const rows = (await DB.prepare(`SELECT k FROM lead_notified WHERE k IN (${part.map(() => '?').join(',')})`).bind(...part).all()).results || [];
-    rows.forEach((r) => known.add(r.k));
+    const rows = (await DB.prepare(`SELECT k, st FROM lead_notified WHERE k IN (${part.map(() => '?').join(',')})`).bind(...part).all()).results || [];
+    rows.forEach((r) => { known.add(r.k); prevSt[r.k] = r.st == null ? null : r.st; });
   }
+  const marks = await readMarks(DB);
   const baseline = await DB.prepare("SELECT v FROM admin_flags WHERE k = 'notify_baseline'").first();
   const fresh = items.filter((i) => !known.has(i.key));
-  const mark = (list, mailed) => list.map((it) => DB.prepare('INSERT OR IGNORE INTO lead_notified (k, site, at, sent_at, mailed) VALUES (?, ?, ?, ?, ?)').bind(it.key, it.site, it.at || null, now, mailed ? 1 : 0));
+  const mark = (list, mailed) => list.map((it) => DB.prepare('INSERT OR IGNORE INTO lead_notified (k, site, at, sent_at, mailed, st) VALUES (?, ?, ?, ?, ?, ?)').bind(it.key, it.site, it.at || null, now, mailed ? 1 : 0, stateOf(it, marks).sig));
 
   let sent = 0;
   let skipped = 0;
@@ -148,7 +152,24 @@ async function run(env, reason, per = PER_SOURCE) {
     const stmts = [...mark(done, true), ...mark(old, false)];
     for (let i = 0; i < stmts.length; i += 50) await DB.batch(stmts.slice(i, i + 50));
   }
-  const report = { at: new Date(now).toISOString(), reason, checked: items.length, fresh: fresh.length, sent, skipped, failed, errors, baseline: !baseline };
+  /* 처리 현황: 이미 알린 문의 가운데 관리자에서 상태가 바뀐 것을 한 통으로 */
+  let statusSent = 0;
+  let statusChanged = 0;
+  try {
+    const { changed, updates } = diffStatus(items, prevSt, marks);
+    statusChanged = changed.length;
+    let hold = new Set();
+    if (changed.length) {
+      const m = statusMail(env, changed);
+      const shown = new Set(m.shown.map((c) => c.it.key));
+      hold = new Set(changed.filter((c) => !shown.has(c.it.key)).map((c) => c.it.key));   // 다음 알림으로 넘김
+      try { await send(env, { subject: m.subject, text: m.text, fromName: '최시준 문의 처리 현황' }); statusSent = m.shown.length; }
+      catch (e) { failed.push(`처리 현황: ${String((e && e.message) || e).slice(0, 120)}`); changed.forEach((c) => hold.add(c.it.key)); }
+    }
+    const st = updates.filter(([, k]) => !hold.has(k)).map(([sig, k]) => DB.prepare('UPDATE lead_notified SET st = ? WHERE k = ?').bind(sig, k));
+    for (let i = 0; i < st.length; i += 50) await DB.batch(st.slice(i, i + 50));
+  } catch (e) { failed.push(`처리 현황: ${String((e && e.message) || e).slice(0, 120)}`); }
+  const report = { at: new Date(now).toISOString(), reason, checked: items.length, fresh: fresh.length, sent, skipped, failed, errors, baseline: !baseline, statusChanged, statusSent };
   await DB.prepare("INSERT OR REPLACE INTO admin_flags (k, v, at) VALUES ('notify_last', ?, ?)").bind(JSON.stringify(report), report.at).run();
   return { report, got };
 }
