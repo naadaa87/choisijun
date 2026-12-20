@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:03:10 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:51:10 +0900</lastBuildDate>
     <item>
-      <title>공간 사업의 다음 10년, 소유보다 운영이 가치를 정합니다 | 최시준</title>
-      <link>https://choisijun.com/insights/next-ten-years-of-space</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/next-ten-years-of-space</guid>
-      <description>앞으로 10년, 공간의 가치는 누가 가졌느냐보다 누가 어떻게 채우고 운영하느냐에서 정해진다고 봅니다. 340개가 넘는 공간을 운영하며 본 흐름과, 시스템과 AI가 맡을 일, 사람이 끝까지 맡아야 할 일을 정리했습니다.</description>
-      <category>생각</category>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <title>공실 매물, 임대료보다 보여 주는 방법부터 바꾸기 — 사진·평면도·용도 제안 | 최시준</title>
+      <link>https://choisijun.com/insights/vacancy-photos-and-listing</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/vacancy-photos-and-listing</guid>
+      <description>오래 비어 있는 상가는 임대료를 내리기 전에 매물을 보여 주는 방법부터 바꿔 볼 만합니다. 빈 공간 사진, 평면도, 용도 제안을 함께 붙일 때 보는 사람의 질문이 어떻게 달라지는지 정리했습니다.</description>
+      <category>공실개발</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-vacancy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
+      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간 사업의 다음 10년, 소유보다 운영이 가치를 정합니다 | 최시준</title>
+      <link>https://choisijun.com/insights/next-ten-years-of-space</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/next-ten-years-of-space</guid>
+      <description>앞으로 10년, 공간의 가치는 누가 가졌느냐보다 누가 어떻게 채우고 운영하느냐에서 정해진다고 봅니다. 340개가 넘는 공간을 운영하며 본 흐름과, 시스템과 AI가 맡을 일, 사람이 끝까지 맡아야 할 일을 정리했습니다.</description>
+      <category>생각</category>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -295,22 +310,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/consultation-prep</guid>
       <description>공실개발·공간 창업 상담에서 첫 회신의 질은 처음 보내주시는 정보로 정해집니다. 위치·층·면적·현재 상태·원하는 결과 — 상담 전에 정리하면 좋은 다섯 가지와 보내는 방법.</description>
       <category>공실개발</category>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실은 문제가 아니라, 아직 설계되지 않은 자산이다 | 최시준</title>
-      <link>https://choisijun.com/insights/vacancy-is-inventory</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/vacancy-is-inventory</guid>
-      <description>임대인은 공실을 손실이라 부르고 저는 재고라 부릅니다. 팔리지 않는 재고의 원인은 상품이 아니라 진열에 있습니다. 비선호층의 낮은 임대료가 목적형 공간에게는 원가 경쟁력이 되는 이유.</description>
-      <category>생각</category>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>무인공간은 사람이 없는 사업이 아니라 프로세스가 있는 사업이다 | 최시준</title>
-      <link>https://choisijun.com/insights/unmanned-is-process</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/unmanned-is-process</guid>
-      <description>&quot;무인이면 편하겠네요&quot;는 가장 많이 듣고 가장 위험한 말입니다. 사람이 하던 일은 사라지지 않고 프로세스로 옮겨질 뿐입니다. 전국 120여 개 공간을 최소 인력으로 운영하는 이유.</description>
-      <category>생각</category>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
