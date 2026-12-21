@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:51:10 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:51:37 +0900</lastBuildDate>
     <item>
-      <title>공실 매물, 임대료보다 보여 주는 방법부터 바꾸기 — 사진·평면도·용도 제안 | 최시준</title>
-      <link>https://choisijun.com/insights/vacancy-photos-and-listing</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/vacancy-photos-and-listing</guid>
-      <description>오래 비어 있는 상가는 임대료를 내리기 전에 매물을 보여 주는 방법부터 바꿔 볼 만합니다. 빈 공간 사진, 평면도, 용도 제안을 함께 붙일 때 보는 사람의 질문이 어떻게 달라지는지 정리했습니다.</description>
-      <category>공실개발</category>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <title>회사에 다니며 교육 회사를 맡았던 시간 — ㈜디와이브 | 최시준</title>
+      <link>https://choisijun.com/insights/dwyv-education-company</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/dwyv-education-company</guid>
+      <description>2013년 하반기 일곱 명이 꾸린 교육 기획 팀이 2014년 ㈜디와이브가 됐고, 저는 그해 8월 회사에 다니면서 대표이사를 맡았습니다. 교육·마케팅·플랫폼 세 갈래로 벌인 일이 2015년 첫 모임공간 소셜팩토리로 이어진 과정을 정리했습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-story</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
+      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공실 매물, 임대료보다 보여 주는 방법부터 바꾸기 — 사진·평면도·용도 제안 | 최시준</title>
+      <link>https://choisijun.com/insights/vacancy-photos-and-listing</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/vacancy-photos-and-listing</guid>
+      <description>오래 비어 있는 상가는 임대료를 내리기 전에 매물을 보여 주는 방법부터 바꿔 볼 만합니다. 빈 공간 사진, 평면도, 용도 제안을 함께 붙일 때 보는 사람의 질문이 어떻게 달라지는지 정리했습니다.</description>
+      <category>공실개발</category>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -109,13 +124,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/major-league-career-class</guid>
       <description>2014년 7월 안산의 한 고등학교에서 한 번 연 전공설명회가 2016년 메이저리그 스쿨이라는 정규 과정이 됐습니다. 행사를 반복할 수 있는 사업으로 바꾼 것은 수요 조사, 멘토 선발, 운영 표준 세 가지였습니다.</description>
       <category>사업 이야기</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -302,14 +310,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/cleaning-quality-unmanned</guid>
       <description>무인 공간에서 손님이 처음 마주하는 것은 사람이 아니라 앞 손님이 떠난 뒤의 상태입니다. 청소 체크리스트, 같은 자리에서 찍는 사진, 소모품 기준, 입실 전 점검까지 청소를 품질 관리로 만드는 방법을 정리했습니다.</description>
       <category>무인 운영</category>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실 상담 전에 준비하면 답이 빨라지는 것들 | 최시준</title>
-      <link>https://choisijun.com/insights/consultation-prep</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/consultation-prep</guid>
-      <description>공실개발·공간 창업 상담에서 첫 회신의 질은 처음 보내주시는 정보로 정해집니다. 위치·층·면적·현재 상태·원하는 결과 — 상담 전에 정리하면 좋은 다섯 가지와 보내는 방법.</description>
-      <category>공실개발</category>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
