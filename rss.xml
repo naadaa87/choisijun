@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:51:37 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:52:06 +0900</lastBuildDate>
     <item>
-      <title>회사에 다니며 교육 회사를 맡았던 시간 — ㈜디와이브 | 최시준</title>
-      <link>https://choisijun.com/insights/dwyv-education-company</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/dwyv-education-company</guid>
-      <description>2013년 하반기 일곱 명이 꾸린 교육 기획 팀이 2014년 ㈜디와이브가 됐고, 저는 그해 8월 회사에 다니면서 대표이사를 맡았습니다. 교육·마케팅·플랫폼 세 갈래로 벌인 일이 2015년 첫 모임공간 소셜팩토리로 이어진 과정을 정리했습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <title>오피스 공실률 8.2%, 빈 사무실이 코워킹으로 바뀌는 조건 | 최시준</title>
+      <link>https://choisijun.com/insights/office-vacancy-coworking</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/office-vacancy-coworking</guid>
+      <description>한국부동산원 통계로 2026년 3분기 전국 오피스 공실률은 8.2%입니다. 서울 업무지구는 임대료가 오르고 지방과 비핵심 오피스는 비어 가는 흐름 속에서, 빈 사무실 층을 코워킹·소형 사무실로 나눌 때 먼저 볼 조건을 정리했습니다.</description>
+      <category>시장 · 산업</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간대여 · 상가 시장 분석 — 공실률, 파티룸 시장, 무인 매장 흐름 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-market</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-market</guid>
+      <description>상가 공실률과 투자수익률, 파티룸 시장의 변화, 무인 매장이 늘어나는 이유, 시간 단위로 쓰는 공간의 흐름. 공공 통계와 현장 경험으로 공간 시장을 읽습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>회사에 다니며 교육 회사를 맡았던 시간 — ㈜디와이브 | 최시준</title>
+      <link>https://choisijun.com/insights/dwyv-education-company</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/dwyv-education-company</guid>
+      <description>2013년 하반기 일곱 명이 꾸린 교육 기획 팀이 2014년 ㈜디와이브가 됐고, 저는 그해 8월 회사에 다니면서 대표이사를 맡았습니다. 교육·마케팅·플랫폼 세 갈래로 벌인 일이 2015년 첫 모임공간 소셜팩토리로 이어진 과정을 정리했습니다.</description>
+      <category>사업 이야기</category>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -109,13 +124,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/campus-commercial-change</guid>
       <description>한국부동산원 통계로 신촌·이대 소규모 상가 공실률은 2026년 3분기 22.4%, 2년 전의 2.4배입니다. 학령인구 감소와 함께 대학가 상권이 어떻게 바뀌고 있는지, 홍대·신촌·건대입구에서 공간을 열어 온 경험으로 건물주가 볼 것을 정리했습니다.</description>
       <category>시장 · 산업</category>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간대여 · 상가 시장 분석 — 공실률, 파티룸 시장, 무인 매장 흐름 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-market</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-market</guid>
-      <description>상가 공실률과 투자수익률, 파티룸 시장의 변화, 무인 매장이 늘어나는 이유, 시간 단위로 쓰는 공간의 흐름. 공공 통계와 현장 경험으로 공간 시장을 읽습니다.</description>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -303,14 +311,6 @@
       <description>공간대여 창업 강의가 끝나면 비슷한 질문이 되풀이됩니다. 지금 시작해도 되는지, 얼마가 드는지, 어떤 매물을 고를지, 본업과 병행할 수 있는지, 무인이면 손이 덜 가는지. 강의에서 하는 답을 그대로 적었습니다.</description>
       <category>강연 · 교육</category>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>무인 공간의 품질은 청소에서 정해집니다 — 체크리스트, 사진, 소모품 기준 | 최시준</title>
-      <link>https://choisijun.com/insights/cleaning-quality-unmanned</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/cleaning-quality-unmanned</guid>
-      <description>무인 공간에서 손님이 처음 마주하는 것은 사람이 아니라 앞 손님이 떠난 뒤의 상태입니다. 청소 체크리스트, 같은 자리에서 찍는 사진, 소모품 기준, 입실 전 점검까지 청소를 품질 관리로 만드는 방법을 정리했습니다.</description>
-      <category>무인 운영</category>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
