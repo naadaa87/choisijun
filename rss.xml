@@ -6,7 +6,43 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:13:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:51:23 +0900</lastBuildDate>
+    <item>
+      <title>파티룸 소음 민원 막는 법 — 계약 전 확인할 것 | 최시준</title>
+      <link>https://choisijun.com/insights/noise-and-neighbors</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/noise-and-neighbors</guid>
+      <description>파티룸 소음 민원은 오픈한 뒤에 규칙으로 줄이는 것보다 계약 전에 자리를 고르는 단계에서 대부분 정해집니다. 위아래층 업종, 벽과 바닥, 출입 동선, 이용 규칙과 퇴실 안내를 어떤 순서로 보는지 정리했습니다.</description>
+      <category>창업</category>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
+      <link>https://choisijun.com/</link>
+      <guid isPermaLink="true">https://choisijun.com/</guid>
+      <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
+      <link>https://choisijun.com/media</link>
+      <guid isPermaLink="true">https://choisijun.com/media</guid>
+      <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
+      <link>https://choisijun.com/insights</link>
+      <guid isPermaLink="true">https://choisijun.com/insights</guid>
+      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>파티룸 · 공간대여 창업 가이드 — 계약 전 점검부터 첫 달까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-startup</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-startup</guid>
+      <description>파티룸·공간대여 창업은 인테리어보다 매물, 고정비, 수요, 운영 방식이 먼저입니다. 계약 전 점검표, 무인으로 하기 쉬운 업종, 오픈 첫 달에 챙길 일까지 정리했습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>무인 매장·파티룸 사고 대응법 — 파손·소음·누수·안전사고 기준 | 최시준</title>
       <link>https://choisijun.com/insights/unmanned-incident-response</link>
@@ -96,31 +132,10 @@
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
-      <link>https://choisijun.com/</link>
-      <guid isPermaLink="true">https://choisijun.com/</guid>
-      <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>커뮤니티 — 건물주·중개사·창업자 제휴 라운지 | 최시준</title>
       <link>https://choisijun.com/community</link>
       <guid isPermaLink="true">https://choisijun.com/community</guid>
       <description>건물주, 부동산 중개사, 브랜드, 예비 창업자가 제휴를 제안하고 질문을 나누는 게시판입니다. 공실·공간사업 이야기를 남겨주세요.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
-      <link>https://choisijun.com/media</link>
-      <guid isPermaLink="true">https://choisijun.com/media</guid>
-      <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
-      <link>https://choisijun.com/insights</link>
-      <guid isPermaLink="true">https://choisijun.com/insights</guid>
-      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -149,13 +164,6 @@
       <link>https://choisijun.com/insights/topic-building</link>
       <guid isPermaLink="true">https://choisijun.com/insights/topic-building</guid>
       <description>통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 · 공간대여 창업 가이드 — 계약 전 점검부터 첫 달까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-startup</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-startup</guid>
-      <description>파티룸·공간대여 창업은 인테리어보다 매물, 고정비, 수요, 운영 방식이 먼저입니다. 계약 전 점검표, 무인으로 하기 쉬운 업종, 오픈 첫 달에 챙길 일까지 정리했습니다.</description>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -304,14 +312,6 @@
       <description>대학가 건물의 공실은 학기 수요만 보고 채우면 방학마다 다시 비어 보입니다. 학생 수요와 학생이 아닌 수요를 따로 적고, 시간대와 계절을 함께 따져 용도를 고르는 순서를 정리했습니다.</description>
       <category>건물 기획</category>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>사람과 기회가 모이는 자리가 되려면 — 모으는 일과 잇는 일은 다릅니다 | 최시준</title>
-      <link>https://choisijun.com/insights/becoming-a-connector</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/becoming-a-connector</guid>
-      <description>사람과 기회가 모이는 자리는 사람을 많이 모은다고 생기지 않습니다. 강연 단체와 멘토단, 그리고 공간 사업을 거치며 배운 것은 잇는 형식과 신뢰가 먼저라는 점이었습니다.</description>
-      <category>생각</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
