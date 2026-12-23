@@ -13,4 +13,4 @@ Disallow: /cdn-cgi/
 Sitemap: https://choisijun.com/sitemap.xml
 Sitemap: https://choisijun.com/rss.xml
 
-# 다음 웹마스터도구 인증 줄(#DaumWebMasterTool:...)은 이 아래 맨 끝에 붙여넣으세요.
+#DaumWebMasterTool:dfd20d193959687be89d973cdd1bf7174e2494e4d65274eb128005c4c90ff51a:+ycxTMckyLE/oPolAslP4Q==
