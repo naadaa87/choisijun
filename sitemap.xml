@@ -9,7 +9,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/space-rental.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/brands</loc><lastmod>2026-10-20</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/brands.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/community</loc><lastmod>2026-10-11</lastmod><priority>0.6</priority>
+  <url><loc>https://choisijun.com/community</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/community.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/books</loc><lastmod>2026-10-11</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/books.jpg</image:loc></image:image></url>
@@ -39,10 +39,12 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insights.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/faq</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/faq.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/glossary</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority>
+  <url><loc>https://choisijun.com/glossary</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/glossary.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/network</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/network.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/en</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/en.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/privacy</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/privacy.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/terms</loc><lastmod>2026-10-11</lastmod><priority>0.6</priority>
@@ -59,8 +61,18 @@
     <image:image><image:loc>https://choisijun.com/assets/og/region-gyeongsang.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/portfolio-jeolla</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/region-jeolla.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/insights/unmanned-incident-response</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/insight-unmanned-incident-response.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/insights/space-rental-types-compared</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/insight-space-rental-types-compared.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/insights/restoration-scope</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/insight-restoration-scope.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/insights/party-room-cost-structure</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/insight-party-room-cost-structure.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/office-vacancy-coworking</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-office-vacancy-coworking.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/insights/landlord-vacancy-plan</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/insight-landlord-vacancy-plan.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/dwyv-education-company</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-dwyv-education-company.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/vacancy-photos-and-listing</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
@@ -105,7 +117,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-revenue-share-lease.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/structure-not-space</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-structure-not-space.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/megaspot-190</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/megaspot-190</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-megaspot-190.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/questions-from-lectures</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-questions-from-lectures.jpg</image:loc></image:image></url>
@@ -157,7 +169,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-beyond-buy-and-sell.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/campus-ceo-and-my-burger</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-campus-ceo-and-my-burger.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/master-lease-basics</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/master-lease-basics</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-master-lease-basics.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/sunk-cost-what-now</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-sunk-cost-what-now.jpg</image:loc></image:image></url>
@@ -183,11 +195,11 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-vacancy-development-guide.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/unmanned-operations-four-processes</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-unmanned-operations-four-processes.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/party-room-startup-criteria</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/party-room-startup-criteria</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-party-room-startup-criteria.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/long-term-vacancy-five-checks</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/long-term-vacancy-five-checks</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-long-term-vacancy-five-checks.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/landlord-four-structures</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/landlord-four-structures</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-landlord-four-structures.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/consultation-prep</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-consultation-prep.jpg</image:loc></image:image></url>
@@ -201,17 +213,17 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-unmanned-is-process.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/rental-business-is-structure</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-rental-business-is-structure.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-vacancy</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-vacancy</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-vacancy.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-building</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-building</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-building.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-startup</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-startup</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-startup.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-unmanned</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-unmanned</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-unmanned.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/topic-market</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-market.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-story</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-story</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-story.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/topic-lecture</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-lecture.jpg</image:loc></image:image></url>

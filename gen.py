@@ -220,6 +220,10 @@ PAGES = [
          title="패밀리 사이트 — 쏘플파티룸·플레이션·소셜팩토리·메가스팟·밍글·공백·코어무드 | 최시준",
          desc="최시준이 만들고 운영하는 공간과 서비스를 한곳에 모았습니다. 파티룸·게임파티룸·모임공간·대형 행사장·무인 디저트카페부터 공실개발·공간 브랜딩·상업용 부동산 중개까지, 필요한 곳을 바로 찾아가세요.",
          keywords="최시준 브랜드, 쏘플파티룸, 플레이션, 소셜팩토리, 메가스팟, 밍글, 공백, 코어무드, 오르비스중개법인, 여덟글자, 건대 대관, 건대 모임공간, 파티룸 예약, 공실개발, 상업공간 인테리어"),
+    dict(key="en", file="en.html", nav=None, crumb="English", schema="ProfilePage", lang="en",
+         title="Choi Sijun — Vacant Space Developer in Korea",
+         desc="Korean space developer and CEO of Blank. Over ten years Choi Sijun has planned and run 340+ spaces, turning vacant floors into venues people book.",
+         keywords="Choi Sijun, Sijun Choi, 최시준, vacant commercial space Korea, vacancy development, space rental Korea, party room Korea, master lease Korea, unmanned venue operation, SSOPLE"),
     dict(key="login", file="login.html", nav=None, crumb="로그인 · 회원가입", schema="WebPage", noindex=True,
          title="로그인 · 회원가입 | 최시준", desc="최시준 홈페이지 회원 로그인과 회원가입. 회원이 되면 문의 진행 상황을 확인하고 커뮤니티에 글을 남길 수 있습니다.", keywords=""),
     dict(key="account", file="account.html", nav=None, crumb="마이페이지", schema="WebPage", noindex=True,
@@ -338,6 +342,21 @@ def md_to_html(md):
                 q.append(lines[i].strip()[1:].strip()); i += 1
             out.append('<blockquote class="art-quote">' + md_inline(" ".join(q)) + "</blockquote>")
             continue
+        # 표: | 칸 | 칸 | 두 번째 줄이 |---|---| 이면 비교표로 만든다
+        if st.startswith("|") and i + 1 < len(lines) and re.fullmatch(r"\|[\s:|-]+\|", lines[i + 1].strip()):
+            flush()
+            cells = lambda r: [c.strip() for c in r.strip().strip("|").split("|")]
+            th = cells(st)
+            i += 2
+            trs = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                trs.append(cells(lines[i])); i += 1
+            out.append('<div class="art-table" role="region" tabindex="0" aria-label="비교표"><table><thead><tr>'
+                       + "".join(f'<th scope="col">{md_inline(c)}</th>' for c in th) + "</tr></thead><tbody>"
+                       + "".join("<tr>" + "".join((f'<th scope="row">{md_inline(c)}</th>' if k == 0 else f"<td>{md_inline(c)}</td>")
+                                                  for k, c in enumerate(r)) + "</tr>" for r in trs)
+                       + "</tbody></table></div>")
+            continue
         m = re.match(r"^(-|\d+\.)\s+", st)
         if m:
             flush()
@@ -382,7 +401,7 @@ def load_insights():
         html_body, faq = md_to_html(body_md.strip())
         text = strip_tags(html_body)
         arts.append(dict(
-            slug=slug, title=meta["title"], desc=meta["description"], date=meta["date"],
+            slug=slug, title=meta["title"], seotitle=meta.get("seotitle") or meta["title"], desc=meta["description"], date=meta["date"],
             updated=meta.get("updated") or meta["date"], category=meta.get("category", "생각"),
             keywords=meta.get("keywords", ""), summary=meta.get("summary") or meta["description"],
             related=[x.strip() for x in meta.get("related", "").split(",") if x.strip()],
@@ -402,7 +421,7 @@ for _a in INSIGHTS:
     PAGES.insert(-1, dict(
         key=f"insight-{_a['slug']}", file=_a["file"], nav=None, crumb=_a["title"], schema="WebPage",
         parent=("insights", "인사이트"), article=_a,
-        title=f"{_a['title']} | 최시준", desc=_a["desc"],
+        title=f"{_a['seotitle']} | 최시준", desc=_a["desc"],   # seotitle: 검색 결과에 보일 제목(없으면 글 제목)
         keywords=(_a["keywords"] + ", " if _a["keywords"] else "") + "최시준, 공실개발, 공간수익화"))
 
 # ------------------------------------------------------------------
@@ -419,7 +438,7 @@ TOPICS = [
          intro=["공실개발은 비어 있는 공간에 맞는 수요를 찾아 용도와 운영 구조를 다시 짜는 일입니다. 임대료를 내리고 아무 임차인이나 기다리는 것과는 출발점이 다릅니다. 이 공간을 일부러 찾아올 사람이 누구인지, 그 사람을 위해 무엇을 채울지부터 봅니다.",
                 "제가 기획하고 운영한 공간 가운데 층이 기록된 97곳 중 81곳이 지하이거나 3층 이상이었습니다. 1층이 아니어도, 오래 비어 있어도 목적형 수요가 맞으면 수익공간이 됩니다. 반대로 진단 단계에서 멈추는 것이 맞는 자리도 있습니다.",
                 "아래 글은 공실을 보는 순서대로 묶었습니다. 공실개발이 무엇인지부터 장기 공실에서 먼저 볼 것, 지하·고층 활용, 용도를 바꾸기 전 확인할 것, 상담 전에 준비할 것까지 이어서 읽을 수 있습니다."],
-         pin=["vacancy-development-guide", "long-term-vacancy-five-checks", "basement-upper-floor-vacancy", "before-change-of-use", "landlord-four-structures"],
+         pin=["vacancy-development-guide", "landlord-vacancy-plan", "long-term-vacancy-five-checks", "basement-upper-floor-vacancy", "before-change-of-use", "landlord-four-structures"],
          extra=["vacancy-is-inventory", "master-lease-basics", "reading-commercial-vacancy-rate"],
          terms=["vacancy-development", "long-term-vacancy", "non-preferred-floor", "purpose-space", "change-of-use", "building-register", "value-up"],
          links=[("vacancy.html", "공실 등록하기"), ("cases.html", "유형별 공실개발 사례"), ("services.html", "공실개발 컨설팅 안내"), ("portfolio.html", "공간 포트폴리오")]),
@@ -432,7 +451,7 @@ TOPICS = [
                 "건물주와 일할 때는 컨설팅, 위탁운영, 마스터리스, 수익쉐어 네 가지 구조 가운데 건물 상황에 맞는 방식을 고릅니다. 건물을 통째로 임차해 개발하고 운영하는 마스터리스는 TGRZ SPACE에서 하고 있습니다.",
                 "아래 글에서 통건물 공실을 포트폴리오로 보는 법, 마스터리스 계약에서 확인할 것, 1층 기획의 기준을 차례로 정리했습니다."],
          pin=["whole-building-portfolio", "master-lease-basics", "first-floor-sets-the-building"],
-         extra=["landlord-four-structures", "kondae-day-in-one-building", "ref-vacancy-projects-38"],
+         extra=["landlord-four-structures", "restoration-scope", "kondae-day-in-one-building", "ref-vacancy-projects-38"],
          terms=["whole-building", "master-lease", "whole-lease", "consignment", "revenue-share", "sublease-consent", "restoration"],
          links=[("vacancy.html", "건물 공실 등록하기"), ("portfolio.html", "공간 포트폴리오"), ("partnership.html", "건물 단위 협업 제안"), ("cases.html", "통임대 건물 사례")]),
     dict(cat="창업", slug="startup", name="파티룸 · 공간대여 창업 가이드",
@@ -443,7 +462,7 @@ TOPICS = [
          intro=["공간대여 창업에서 가장 많이 받는 질문은 비용입니다. 그런데 계약서에 도장을 찍기 전에 먼저 봐야 할 것은 그 자리에 수요가 있는지, 고정비를 버틸 수 있는 구조인지입니다. 인테리어는 그 다음입니다.",
                 "2015년 모임공간 하나로 시작해 쏘플파티룸을 전국 120여 개 공간으로 키우면서, 잘되는 공간과 문을 닫는 공간의 차이는 대부분 계약 전에 정해진다는 것을 배웠습니다.",
                 "아래 글은 창업 순서대로 읽을 수 있게 묶었습니다. 계약 전 점검표, 무인으로 운영하기 쉬운 업종과 어려운 업종, 오픈 첫 달에 할 일, 창업자가 알아야 할 숫자까지 이어집니다."],
-         pin=["party-room-startup-criteria", "unmanned-business-types", "first-month-checklist"],
+         pin=["party-room-startup-criteria", "party-room-cost-structure", "space-rental-types-compared", "unmanned-business-types", "first-month-checklist"],
          extra=["rental-business-is-structure", "fixed-cost-first", "numbers-for-founders", "basement-upper-floor-vacancy"],
          terms=["space-rental", "party-room", "game-party-room", "room-type-party", "fixed-cost", "break-even", "contribution-margin"],
          links=[("space-rental.html", "공간대여 전문가 최시준"), ("contact.html?inquiry=diagnosis", "창업 전 공간 진단 문의"), ("books.html", "전자책 《예약되는 공간》"), ("services.html", "창업 교육 안내"), ("portfolio.html", "공간 포트폴리오")]),
@@ -455,7 +474,7 @@ TOPICS = [
          intro=["무인공간은 사람이 없는 사업이 아니라 프로세스가 있는 사업입니다. 손님이 예약하고, 문을 열고, 결제하고, 다음 손님이 오기 전에 공간이 다시 준비되는 과정이 사람 대신 정해진 순서로 돌아가야 합니다.",
                 "공간이 20~30개일 때까지는 사람으로 늘릴 수 있지만, 그 이상은 관리 시스템이 있어야 합니다. 코로나 2년 반을 버티며 만든 예약·운영 관리 시스템 SPMS도 그 고민에서 나왔습니다.",
                 "아래 글에서 무인 운영의 네 가지 프로세스, 청소 품질을 지키는 기준, 리뷰가 다음 예약을 만드는 구조, 카페를 무인·예약제로 바꿀 때 볼 것을 정리했습니다."],
-         pin=["unmanned-operations-four-processes", "cleaning-quality-unmanned", "reviews-make-bookings", "beyond-thirty-spaces"],
+         pin=["unmanned-operations-four-processes", "unmanned-incident-response", "cleaning-quality-unmanned", "reviews-make-bookings", "beyond-thirty-spaces"],
          extra=["unmanned-is-process", "unmanned-business-types", "built-while-holding-on"],
          terms=["unmanned-space", "reservation-based", "spms", "turnover-cleaning", "occupancy-rate", "cs"],
          links=[("contact.html?inquiry=diagnosis", "운영 진단 문의"), ("services.html", "서비스 안내"), ("network.html", "직접 운영하는 공간 브랜드")]),
@@ -552,7 +571,7 @@ BLANK_ID = f"{DOMAIN}/#blank"
 
 PERSON = {
     "@type": "Person", "@id": PERSON_ID,
-    "name": "최시준", "alternateName": ["Choi Si-jun", "Sijun Choi", "최시준 대표"],
+    "name": "최시준", "alternateName": ["Choi Sijun", "Choi Si-jun", "Sijun Choi", "최시준 대표"],
     "jobTitle": ["공간수익화 · 공실개발 전문가", "공간대여 전문가"],
     "description": "10년+ 340개+ 공간을 직접 기획·오픈·운영한 공간수익화·공실개발 전문가이자 공간대여 전문가. 매물 발굴부터 기획·디자인·운영·확장까지 직접 해 왔다. 쏘플파티룸 대표, ㈜블랭크 대표.",
     "url": f"{DOMAIN}/", "image": f"{DOMAIN}/assets/profile.jpg",
@@ -566,7 +585,7 @@ PERSON = {
     "hasOccupation": {"@type": "Occupation", "name": "공간수익화 · 공실개발 컨설턴트",
                       "occupationLocation": {"@type": "Country", "name": "대한민국"},
                       "skills": "공실 진단, 매물 발굴·검토, 공간대여 기획, 공간 기획, 무인 운영 설계, 건물 기획, 창업 교육"},
-    "sameAs": ["https://www.threads.com/@sijun.choi", "https://www.instagram.com/sijun.choi"],
+    "sameAs": ["https://www.threads.com/@sijun.choi", "https://www.instagram.com/sijun.choi", "https://blog.naver.com/runactivator"],
     "brand": [{"@type": "Brand", "name": n, "url": u} for n, u in [
         ("쏘플파티룸", "https://ssople.com"), ("플레이션", "https://playtion.kr"), ("소셜팩토리", "https://socialfactory.co.kr"),
         ("메가스팟", "https://megaspot.kr"), ("밍글", "https://hellomingle.kr"), ("공백", "https://vacancy.co.kr"),
@@ -632,7 +651,7 @@ def jsonld(page, body):
         return ""
     url = page_url(page['file'])
     webpage = {"@type": page['schema'] or "WebPage", "@id": url + "#webpage", "url": url,
-               "name": page['title'], "description": page['desc'], "inLanguage": "ko-KR",
+               "name": page['title'], "description": page['desc'], "inLanguage": "en" if page.get('lang') == 'en' else "ko-KR",
                "isPartOf": {"@id": WEBSITE_ID}, "about": {"@id": PERSON_ID}}
     graph = [webpage, WEBSITE, PERSON, BLANK]
     bc = breadcrumb(page)
@@ -648,6 +667,10 @@ def jsonld(page, body):
             webpage["dateModified"] = d
     elif key == "about":
         webpage["mainEntity"] = {"@id": PERSON_ID}
+    if key == "en":
+        qa = faq_from(body, r'<details class="faq-item"><summary>(.*?)</summary><p>(.*?)</p>')
+        if qa:
+            graph.append({"@type": "FAQPage", "@id": url + "#faq", "inLanguage": "en", "mainEntity": qa})
     if key == "space-rental":
         qa = faq_from(body, r'<details class="faq-item"><summary>(.*?)</summary><p>(.*?)</p>')
         if qa:
@@ -760,9 +783,13 @@ def head(page, body):
     og_img = og_image(page)
     robots = "noindex, follow" if page.get('noindex') else "index, follow, max-image-preview:large, max-snippet:-1"
     verify = "".join(f'\n  <meta name="{VERIFY_META[k]}" content="{esc(v)}" />' for k, vals in VERIFY.items() for v in vals)
+    lang = page.get('lang', 'ko')
     canonical = "" if page.get('noindex') else f'\n  <link rel="canonical" href="{url}" />'
+    if page['key'] in ('en', 'about'):   # 영문 프로필 ↔ 소개
+        canonical += (f'\n  <link rel="alternate" hreflang="ko" href="{DOMAIN}/about" />'
+                      f'\n  <link rel="alternate" hreflang="en" href="{DOMAIN}/en" />')
     return f"""<!DOCTYPE html>
-<html lang="ko">
+<html lang="{lang}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -780,7 +807,7 @@ def head(page, body):
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="{esc(page['title'])}" />{article_meta(page)}
-  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale" content="{'en_US' if lang == 'en' else 'ko_KR'}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{title}" />
   <meta name="twitter:description" content="{desc}" />
@@ -856,6 +883,7 @@ def footer():
             <a href="references.html">레퍼런스</a>
             <a href="media.html">미디어 & 쇼릴</a>
             <a href="mediakit.html">미디어 키트</a>
+            <a href="en.html" lang="en" hreflang="en">English profile</a>
           </div>
           <div>
             <p class="mono">WORK WITH ME</p>
@@ -879,6 +907,7 @@ def footer():
             <p class="mono">PERSONAL</p>
             <a href="https://www.threads.com/@sijun.choi" target="_blank" rel="noopener">Threads @sijun.choi</a>
             <a href="https://www.instagram.com/sijun.choi" target="_blank" rel="noopener">Instagram @sijun.choi</a>
+            <a href="https://blog.naver.com/runactivator" target="_blank" rel="noopener">네이버 블로그 · 사업 노트</a>
             <a href="https://open.kakao.com/me/choisijun" target="_blank" rel="noopener">카카오톡 오픈프로필</a>
             <a href="https://m.search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%EC%A4%80&amp;sm=mtp_hty.top&amp;where=m" target="_blank" rel="noopener">NAVER에서 '최시준' 검색</a>
           </div>
@@ -2040,7 +2069,7 @@ def build_llms():
              "- 강의: 기업·기관 50곳 이상, 대학 30곳 이상, TEDxCAU 연사 (자체 집계).",
              "- 이전 법인 ㈜소셜패밀리는 쏘플파티룸을 시작한 법인으로, 현재 직함에는 쓰지 않음.", "",
              "## 핵심 페이지"]
-    for k in ['home', 'about', 'space-rental', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
+    for k in ['home', 'about', 'en', 'space-rental', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
         pg = PAGE_BY_KEY.get(k)
         if pg:
             lines.append(f"- [{pg['crumb'] or '홈'}]({page_url(pg['file'])}): {pg['desc']}")
@@ -2273,11 +2302,11 @@ def indexable():
 # 페이지 내용이 마지막으로 바뀐 날 (검색엔진은 매번 바뀌는 날짜보다 실제 수정일을 믿는다)
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
-    'home': '2026-12-04', 'about': '2026-12-04', 'space-rental': '2026-12-04', 'brands': '2026-10-20', 'community': '2026-10-11', 'books': '2026-10-11',
+    'home': '2026-12-04', 'about': '2026-12-04', 'space-rental': '2026-12-04', 'brands': '2026-10-20', 'community': '2026-12-23', 'books': '2026-10-11',
     'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-10-20', 'references': '2026-10-11',
     'media': '2026-10-11', 'contact': '2026-10-26', 'socialfactory': '2026-10-20', 'insights': '2026-10-11',
-    'faq': '2026-10-11', 'glossary': '2026-11-26', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-11-26',
-    'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-12-04',
+    'faq': '2026-10-11', 'glossary': '2026-12-23', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-11-26',
+    'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-12-04',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')
 DATA_DATE = re.search(r'(\d{4}-\d{2}-\d{2})', DATA_DATE).group(1) if re.search(r'\d{4}-\d{2}-\d{2}', DATA_DATE) else '2026-10-11'

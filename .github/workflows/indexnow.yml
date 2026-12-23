@@ -1,0 +1,18 @@
+name: 빙에 바뀐 페이지 알리기 (IndexNow)
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }
+      - name: 배포가 끝날 때까지 잠시 기다리기
+        run: sleep 150
+      - name: 바뀐 주소 보내기
+        run: python3 tools/indexnow_changed.py "${{ github.event.before }}"

@@ -6,7 +6,39 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:52:06 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:13:12 +0900</lastBuildDate>
+    <item>
+      <title>무인 매장·파티룸 사고 대응법 — 파손·소음·누수·안전사고 기준 | 최시준</title>
+      <link>https://choisijun.com/insights/unmanned-incident-response</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/unmanned-incident-response</guid>
+      <description>무인 공간의 사고는 안전, 시설, 이용 문제로 나눠 대응합니다. 119에 먼저 연락할 일, 원격으로 풀 수 있는 일, 사람이 가야 하는 일을 표로 정리하고, 사고 뒤 기록과 파손 정산 순서를 안내합니다.</description>
+      <category>무인 운영</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간대여 창업 업종 비교 — 파티룸·스터디룸·세미나실·게임파티룸 | 최시준</title>
+      <link>https://choisijun.com/insights/space-rental-types-compared</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/space-rental-types-compared</guid>
+      <description>공간대여는 업종마다 손님이 몰리는 시간, 맞는 층과 면적, 준비할 시설이 다릅니다. 파티룸, 게임파티룸, 스터디룸, 모임·세미나 공간, 행사장을 표로 비교하고 직접 운영한 공간의 면적 자료를 함께 실었습니다.</description>
+      <category>창업</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>상가 원상복구 범위 — 어디까지 해야 하나, 계약 전 정할 것 | 최시준</title>
+      <link>https://choisijun.com/insights/restoration-scope</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/restoration-scope</guid>
+      <description>상가 원상복구는 새것으로 만들어 주는 일이 아니라 빌릴 때의 상태로 돌려주는 일입니다. 민법 기준, 철거할 것과 남길 것 표, 계약할 때 적어 둘 다섯 가지, 퇴거 전 순서를 정리했습니다.</description>
+      <category>공실개발</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>파티룸 창업 비용 항목 총정리 — 처음 드는 돈과 매달 나가는 돈 | 최시준</title>
+      <link>https://choisijun.com/insights/party-room-cost-structure</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/party-room-cost-structure</guid>
+      <description>파티룸 창업 비용은 처음 한 번 드는 돈과 매달 나가는 돈으로 나눠 봐야 합니다. 두 비용의 항목표, 손익분기를 예약 횟수로 바꾸는 계산식, 비용을 줄여도 되는 곳과 줄이면 안 되는 곳을 정리했습니다.</description>
+      <category>창업</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>오피스 공실률 8.2%, 빈 사무실이 코워킹으로 바뀌는 조건 | 최시준</title>
       <link>https://choisijun.com/insights/office-vacancy-coworking</link>
@@ -16,10 +48,65 @@
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>상가 임대가 안 나갈 때 — 임대료 내리기 전에 할 일 7단계 | 최시준</title>
+      <link>https://choisijun.com/insights/landlord-vacancy-plan</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/landlord-vacancy-plan</guid>
+      <description>상가 임대가 안 나갈 때 임대료부터 내리면 같은 공실이 반복되기 쉽습니다. 문의 기록 확인, 매물 정보 정비, 용도 검토, 조건 조정, 운영 구조 비교까지 건물주가 밟을 일곱 단계를 순서대로 정리했습니다.</description>
+      <category>공실개발</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>메가스팟 건대 — 건대입구 190평·최대 200명 행사장을 연 이유 | 최시준</title>
+      <link>https://choisijun.com/insights/megaspot-190</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/megaspot-190</guid>
+      <description>메가스팟은 건대입구에 있는 190평, 최대 200명 규모의 단독 대관 행사장입니다. 큰 한 층을 나누지 않고 연 이유와, 세미나·네트워킹 파티·팝업을 여는 분들이 먼저 보는 것을 정리했습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>마스터리스 뜻과 계약 구조, 위탁운영과 비교표 | 최시준</title>
+      <link>https://choisijun.com/insights/master-lease-basics</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/master-lease-basics</guid>
+      <description>마스터리스(통임차)는 한 운영자가 층이나 건물 전체를 통째로 빌려 다시 여러 이용자에게 내놓는 계약입니다. 일반 임대·위탁운영과의 차이를 표로 비교하고, 건물주의 장단점과 계약 전 확인할 6가지를 정리했습니다.</description>
+      <category>건물 기획</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>파티룸 창업 전 점검표 — 매물·고정비·수요·규제 체크리스트 | 최시준</title>
+      <link>https://choisijun.com/insights/party-room-startup-criteria</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/party-room-startup-criteria</guid>
+      <description>파티룸 창업의 성패는 대개 임대차 계약을 할 때 정해집니다. 340개+ 공간을 만든 경험으로 창업 순서 7단계, 계약 전에 확인할 수요·고정비·운영·규제 체크리스트, 흔한 실수를 정리했습니다.</description>
+      <category>창업</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>상가 공실 6개월 넘었다면 — 임대료 내리기 전 확인할 5가지 | 최시준</title>
+      <link>https://choisijun.com/insights/long-term-vacancy-five-checks</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/long-term-vacancy-five-checks</guid>
+      <description>장기 공실은 가격 문제로 보이지만 대개 용도 문제입니다. 임대료를 더 내리기 전에 확인할 다섯 가지 — 이 자리에 올 업종, 반경 예약 수요, 층·설비 조건, 건물 전체 상황, 그리고 임대 외의 선택지.</description>
+      <category>공실개발</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공실 위탁운영·마스터리스·수익쉐어 비교표 | 최시준</title>
+      <link>https://choisijun.com/insights/landlord-four-structures</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/landlord-four-structures</guid>
+      <description>공실을 운영 전문가에게 맡기는 방법은 컨설팅, 위탁운영, 마스터리스, 수익쉐어 네 가지입니다. 투자, 운영, 위험, 수익을 표로 비교하고 임대인의 상황별로 어떤 구조가 맞는지 정리했습니다.</description>
+      <category>공실개발</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>커뮤니티 — 건물주·중개사·창업자 제휴 라운지 | 최시준</title>
+      <link>https://choisijun.com/community</link>
+      <guid isPermaLink="true">https://choisijun.com/community</guid>
+      <description>건물주, 부동산 중개사, 브랜드, 예비 창업자가 제휴를 제안하고 질문을 나누는 게시판입니다. 공실·공간사업 이야기를 남겨주세요.</description>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -37,10 +124,59 @@
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>공간사업 용어 사전 — 공실개발·마스터리스·무인공간·SPMS | 최시준</title>
+      <link>https://choisijun.com/glossary</link>
+      <guid isPermaLink="true">https://choisijun.com/glossary</guid>
+      <description>공실개발, 공간수익화, 비선호층, 마스터리스, 수익쉐어, 위탁운영, 목적형 공간, 무인공간, 예약제, SPMS, 가동률, 고정비 등 공간사업에서 쓰는 말을 최시준의 기준으로 풀었습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Choi Sijun — Vacant Space Developer in Korea</title>
+      <link>https://choisijun.com/en</link>
+      <guid isPermaLink="true">https://choisijun.com/en</guid>
+      <description>Korean space developer and CEO of Blank. Over ten years Choi Sijun has planned and run 340+ spaces, turning vacant floors into venues people book.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-vacancy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
+      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>건물 기획 가이드 — 통건물 공실, 마스터리스, 1층 기획 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-building</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-building</guid>
+      <description>통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>파티룸 · 공간대여 창업 가이드 — 계약 전 점검부터 첫 달까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-startup</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-startup</guid>
+      <description>파티룸·공간대여 창업은 인테리어보다 매물, 고정비, 수요, 운영 방식이 먼저입니다. 계약 전 점검표, 무인으로 하기 쉬운 업종, 오픈 첫 달에 챙길 일까지 정리했습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>무인공간 운영 가이드 — 예약 · 출입 · 정산 · 청소 시스템 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-unmanned</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-unmanned</guid>
+      <description>무인 파티룸과 무인 매장은 사람이 없는 사업이 아니라 프로세스가 있는 사업입니다. 예약·출입·정산·관리 네 가지 프로세스, 청소 기준, 리뷰 관리, 다점포 운영 시스템을 정리했습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>공간대여 · 상가 시장 분석 — 공실률, 파티룸 시장, 무인 매장 흐름 | 최시준</title>
       <link>https://choisijun.com/insights/topic-market</link>
       <guid isPermaLink="true">https://choisijun.com/insights/topic-market</guid>
       <description>상가 공실률과 투자수익률, 파티룸 시장의 변화, 무인 매장이 늘어나는 이유, 시간 단위로 쓰는 공간의 흐름. 공공 통계와 현장 경험으로 공간 시장을 읽습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-story</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
+      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -52,25 +188,11 @@
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>공실 매물, 임대료보다 보여 주는 방법부터 바꾸기 — 사진·평면도·용도 제안 | 최시준</title>
       <link>https://choisijun.com/insights/vacancy-photos-and-listing</link>
       <guid isPermaLink="true">https://choisijun.com/insights/vacancy-photos-and-listing</guid>
       <description>오래 비어 있는 상가는 임대료를 내리기 전에 매물을 보여 주는 방법부터 바꿔 볼 만합니다. 빈 공간 사진, 평면도, 용도 제안을 함께 붙일 때 보는 사람의 질문이 어떻게 달라지는지 정리했습니다.</description>
       <category>공실개발</category>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-vacancy</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
-      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -112,13 +234,6 @@
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>무인공간 운영 가이드 — 예약 · 출입 · 정산 · 청소 시스템 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-unmanned</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-unmanned</guid>
-      <description>무인 파티룸과 무인 매장은 사람이 없는 사업이 아니라 프로세스가 있는 사업입니다. 예약·출입·정산·관리 네 가지 프로세스, 청소 기준, 리뷰 관리, 다점포 운영 시스템을 정리했습니다.</description>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>대학가 상권은 어떻게 바뀌고 있나, 신촌 공실률 22.4%로 읽기 | 최시준</title>
       <link>https://choisijun.com/insights/campus-commercial-change</link>
       <guid isPermaLink="true">https://choisijun.com/insights/campus-commercial-change</guid>
@@ -143,13 +258,6 @@
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>건물 기획 가이드 — 통건물 공실, 마스터리스, 1층 기획 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-building</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-building</guid>
-      <description>통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.</description>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>격물치지 — 공간을 끝까지 들여다봐야 보이는 것 | 최시준</title>
       <link>https://choisijun.com/insights/gyeokmul-chiji</link>
       <guid isPermaLink="true">https://choisijun.com/insights/gyeokmul-chiji</guid>
@@ -171,13 +279,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/site-hunting-order</guid>
       <description>공간대여 매물은 인테리어가 될 자리보다 예약 사업을 해도 되는 자리인지가 먼저입니다. 부동산을 돌 때 층과 출입 동선, 화장실, 소음, 간판, 건축물 용도, 전대 동의를 어떤 순서로 보는지 정리했습니다.</description>
       <category>창업</category>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 · 공간대여 창업 가이드 — 계약 전 점검부터 첫 달까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-startup</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-startup</guid>
-      <description>파티룸·공간대여 창업은 인테리어보다 매물, 고정비, 수요, 운영 방식이 먼저입니다. 계약 전 점검표, 무인으로 하기 쉬운 업종, 오픈 첫 달에 챙길 일까지 정리했습니다.</description>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -211,106 +312,6 @@
       <description>사람과 기회가 모이는 자리는 사람을 많이 모은다고 생기지 않습니다. 강연 단체와 멘토단, 그리고 공간 사업을 거치며 배운 것은 잇는 형식과 신뢰가 먼저라는 점이었습니다.</description>
       <category>생각</category>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간대여 전문가는 무슨 일을 하나 — 발굴에서 발전까지 일곱 단계 | 최시준</title>
-      <link>https://choisijun.com/insights/what-a-space-rental-expert-does</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/what-a-space-rental-expert-does</guid>
-      <description>공간대여 전문가는 인테리어를 잘하는 사람이 아니라 매물 발굴부터 운영과 개선까지 전 과정을 여러 번 겪어 본 사람입니다. 10년 동안 340개+ 공간을 만들며 반복한 일곱 단계를 순서대로 정리했습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>고등학생에게 전공을 설명하는 법 — 학과 소개보다 대학생의 지금·과거·앞으로 | 최시준</title>
-      <link>https://choisijun.com/insights/career-class-for-teens</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/career-class-for-teens</guid>
-      <description>고등학생에게 전공을 설명할 때 학과 소개서를 읽어 주면 잘 남지 않습니다. 진로교육 메이저리그에서 쓴 순서, 학생이 먼저 자기를 말하고 대학생 멘토가 지금·과거·앞으로를 이야기하는 방식을 정리했습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준 소개 — 340개+ 공간을 만든 공간수익화 전문가</title>
-      <link>https://choisijun.com/about</link>
-      <guid isPermaLink="true">https://choisijun.com/about</guid>
-      <description>현대엔지니어링 자산관리팀에서 출발해 소셜팩토리, 두둠칫, 쏘플파티룸, 공백까지. 최시준의 이력과 타임라인, 일하는 원칙, 강의·대외활동을 정리했습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간대여 전문가 최시준 — 340개+ 공간을 직접 발굴·기획·디자인·운영</title>
-      <link>https://choisijun.com/space-rental</link>
-      <guid isPermaLink="true">https://choisijun.com/space-rental</guid>
-      <description>공간대여 한 분야에서 10년. 최시준은 매물 발굴과 부동산 검토부터 기획, 디자인, 오픈, 무인 운영, 확장까지 340개가 넘는 공간을 직접 만든 공간대여 전문가입니다. 파티룸·모임공간·게임파티룸·행사홀 등 8가지 유형의 기록과 판단기준을 모았습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실개발 컨설팅·파티룸 창업 교육·강의 | 최시준</title>
-      <link>https://choisijun.com/services</link>
-      <guid isPermaLink="true">https://choisijun.com/services</guid>
-      <description>공실개발 컨설팅, 공간수익화 진단, 파티룸·공간대여 창업 교육, 기업·대학 강의, 제휴·공동사업. 진행 방식과 협업 구조, 자주 묻는 질문을 안내합니다.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미디어 키트 — 최시준 공식 프로필·사진·강연 주제 | 최시준</title>
-      <link>https://choisijun.com/mediakit</link>
-      <guid isPermaLink="true">https://choisijun.com/mediakit</guid>
-      <description>기사와 행사 안내, 강연 포스터에 바로 쓸 수 있는 최시준(㈜블랭크 대표, 공간수익화·공실개발 전문가)의 공식 프로필, 사진, 강연·인터뷰 주제, 강의·출연 이력을 모았습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간대여 보증금과 환불 규정, 첫 예약 전에 정해 둘 것 | 최시준</title>
-      <link>https://choisijun.com/insights/deposit-and-refund-rules</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/deposit-and-refund-rules</guid>
-      <description>공간대여 보증금과 환불 규정은 손님을 막는 장치가 아니라 다툼을 줄이는 약속입니다. 보증금으로 무엇을 지킬지, 환불을 어떤 기준으로 나눌지, 언제 어떤 문장으로 알릴지 첫 예약 전에 정해 둘 것을 정리했습니다.</description>
-      <category>창업</category>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>1인 가구 824만 시대, 작은 모임이 늘수록 필요한 공간 | 최시준</title>
-      <link>https://choisijun.com/insights/small-gatherings-demand</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/small-gatherings-demand</guid>
-      <description>1인 가구가 일반가구의 36.6%로 역대 가장 많아졌습니다. 혼자 사는 사람이 늘수록 집 밖에서 15~40명이 모일 방이 왜 더 필요해지는지, 모임공간을 11년 운영하며 본 수요와 건물주·창업자가 볼 것을 정리했습니다.</description>
-      <category>시장 · 산업</category>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>졸업생 176명이 후배를 만난 방법 — 중앙대 CAU HON 멘토단 | 최시준</title>
-      <link>https://choisijun.com/insights/cau-hon-mentors</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/cau-hon-mentors</guid>
-      <description>2014년 중앙대 경영경제대학과 졸업생 멘토단 CAU HON을 함께 만들었습니다. 첫 학기에 동문 멘토 176명이 모였고, 직무별 테이블에 둘러앉아 묻고 답하는 형식이 멘토단의 대표 프로그램이 됐습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>렌트프리 대신 수익쉐어 — 수익을 나누는 임대가 맞는 건물, 안 맞는 건물 | 최시준</title>
-      <link>https://choisijun.com/insights/revenue-share-lease</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/revenue-share-lease</guid>
-      <description>렌트프리는 공실을 빨리 채우는 데 쓰이지만, 기간이 끝난 뒤의 위험은 그대로 남습니다. 수익을 나누는 임대(수익쉐어)가 건물주에게 맞는 경우와 맞지 않는 경우, 그리고 계약 전에 정해야 할 보고 체계를 정리했습니다.</description>
-      <category>건물 기획</category>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>사업을 접는 이유, 공간이 아니라 구조였습니다 — 시작 전에 보는 네 가지 | 최시준</title>
-      <link>https://choisijun.com/insights/structure-not-space</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/structure-not-space</guid>
-      <description>여러 브랜드를 실험하며 접은 사업도 있습니다. 돌아보면 공통점은 공간이 나빠서가 아니라 구조가 틀려서였습니다. 그 경험에서 나온, 시작하기 전에 확인하는 네 가지 구조를 적었습니다.</description>
-      <category>생각</category>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>190평 행사장 메가스팟을 연 이유 — 40명과 200명 사이의 빈칸 | 최시준</title>
-      <link>https://choisijun.com/insights/megaspot-190</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/megaspot-190</guid>
-      <description>건대입구 2층 190평을 나누지 않고 최대 200명이 모이는 행사장 메가스팟으로 열었습니다. 그동안 연 공간들이 비워 둔 규모가 어디였는지, 큰 한 층을 어떻게 채우려 했는지 정리했습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간 창업 강의에서 가장 많이 받는 질문 다섯 — 시기, 비용, 매물, 본업, 무인 | 최시준</title>
-      <link>https://choisijun.com/insights/questions-from-lectures</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/questions-from-lectures</guid>
-      <description>공간대여 창업 강의가 끝나면 비슷한 질문이 되풀이됩니다. 지금 시작해도 되는지, 얼마가 드는지, 어떤 매물을 고를지, 본업과 병행할 수 있는지, 무인이면 손이 덜 가는지. 강의에서 하는 답을 그대로 적었습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
