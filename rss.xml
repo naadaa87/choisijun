@@ -6,7 +6,43 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:58:40 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:51:51 +0900</lastBuildDate>
+    <item>
+      <title>자기소개서 쓰는 법, 관점부터 바꾸기 | 최시준</title>
+      <link>https://choisijun.com/insights/self-intro-strategy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/self-intro-strategy</guid>
+      <description>자기소개서는 내가 가진 것을 늘어놓는 글이 아니라 회사가 찾는 것을 내 경험으로 증명하는 글입니다. 2013년부터 취업 강의에서 늘 하던 이야기와 문항별로 쓰는 순서를 정리했습니다.</description>
+      <category>강연 · 교육</category>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
+      <link>https://choisijun.com/</link>
+      <guid isPermaLink="true">https://choisijun.com/</guid>
+      <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
+      <link>https://choisijun.com/media</link>
+      <guid isPermaLink="true">https://choisijun.com/media</guid>
+      <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
+      <link>https://choisijun.com/insights</link>
+      <guid isPermaLink="true">https://choisijun.com/insights</guid>
+      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준 강연 · 교육 — 공간 사업 강의, 대학 특강, 창업 교육 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-lecture</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-lecture</guid>
+      <description>공실개발·공간대여 창업·무인 운영을 주제로 한 기업·대학 강의 구성과, 2014년부터 이어 온 대학 순회강연·실행력 강의의 기록. 강연 섭외 전에 읽어 보세요.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>전대차와 전대 동의 — 공간대여·파티룸 계약 전 확인할 것 | 최시준</title>
       <link>https://choisijun.com/insights/sublease-consent-guide</link>
@@ -37,27 +73,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/noise-and-neighbors</guid>
       <description>파티룸 소음 민원은 오픈한 뒤에 규칙으로 줄이는 것보다 계약 전에 자리를 고르는 단계에서 대부분 정해집니다. 위아래층 업종, 벽과 바닥, 출입 동선, 이용 규칙과 퇴실 안내를 어떤 순서로 보는지 정리했습니다.</description>
       <category>창업</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
-      <link>https://choisijun.com/</link>
-      <guid isPermaLink="true">https://choisijun.com/</guid>
-      <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
-      <link>https://choisijun.com/media</link>
-      <guid isPermaLink="true">https://choisijun.com/media</guid>
-      <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
-      <link>https://choisijun.com/insights</link>
-      <guid isPermaLink="true">https://choisijun.com/insights</guid>
-      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -290,21 +305,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/topic-thinking</guid>
       <description>수익모델보다 비용구조, 지나간 일보다 지금 할 일, 오래 사랑받는 브랜드. 10년 동안 공간을 만들고 운영하며 정리한 판단 기준과 생각을 모았습니다.</description>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간 비즈니스의 탄생 — 2015년 모교 창업특강에서 한 이야기 | 최시준</title>
-      <link>https://choisijun.com/insights/birth-of-space-business-2015</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/birth-of-space-business-2015</guid>
-      <description>2015년 12월, 홍대에 첫 모임공간을 연 지 두 달 만에 모교에서 &#x27;공간 비즈니스의 탄생&#x27;이라는 창업특강을 했습니다. 그날 교안의 순서와, 11년이 지나 340개가 넘는 공간을 다뤄 본 지금 다시 보는 그 강의를 정리했습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준 강연 · 교육 — 공간 사업 강의, 대학 특강, 창업 교육 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-lecture</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-lecture</guid>
-      <description>공실개발·공간대여 창업·무인 운영을 주제로 한 기업·대학 강의 구성과, 2014년부터 이어 온 대학 순회강연·실행력 강의의 기록. 강연 섭외 전에 읽어 보세요.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
