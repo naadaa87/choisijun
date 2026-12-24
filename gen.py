@@ -210,7 +210,7 @@ PAGES = [
          keywords=f"{BASE_KEYWORDS}, 공실 활용 방법, 상가 공실 해결, 파티룸 창업 비용, 무인 파티룸 운영, 공간사업 칼럼"),
     dict(key="faq", file="faq.html", nav=None, crumb="자주 묻는 질문", schema="FAQPage",
          title="자주 묻는 질문 — 공실개발·파티룸 창업·상담·강의 | 최시준",
-         desc="건물주와 중개사가 공실개발에 대해, 예비창업자가 파티룸·공간대여 창업에 대해, 담당자가 강의와 제휴에 대해 자주 묻는 질문 30가지에 최시준이 답합니다.",
+         desc="건물주와 중개사가 공실개발에 대해, 예비창업자가 파티룸·공간대여 창업에 대해, 담당자가 강의와 제휴에 대해 자주 묻는 질문 39가지에 최시준이 답합니다.",
          keywords=f"{BASE_KEYWORDS}, 공실 상담, 파티룸 창업 비용, 마스터리스 뜻, 무인 파티룸 관리, 강의 섭외"),
     dict(key="glossary", file="glossary.html", nav=None, crumb="용어 사전", schema="DefinedTermSet",
          title="공간사업 용어 사전 — 공실개발·마스터리스·무인공간·SPMS | 최시준",
@@ -439,7 +439,7 @@ TOPICS = [
                 "제가 기획하고 운영한 공간 가운데 층이 기록된 97곳 중 81곳이 지하이거나 3층 이상이었습니다. 1층이 아니어도, 오래 비어 있어도 목적형 수요가 맞으면 수익공간이 됩니다. 반대로 진단 단계에서 멈추는 것이 맞는 자리도 있습니다.",
                 "아래 글은 공실을 보는 순서대로 묶었습니다. 공실개발이 무엇인지부터 장기 공실에서 먼저 볼 것, 지하·고층 활용, 용도를 바꾸기 전 확인할 것, 상담 전에 준비할 것까지 이어서 읽을 수 있습니다."],
          pin=["vacancy-development-guide", "landlord-vacancy-plan", "long-term-vacancy-five-checks", "basement-upper-floor-vacancy", "before-change-of-use", "landlord-four-structures"],
-         extra=["vacancy-is-inventory", "master-lease-basics", "reading-commercial-vacancy-rate"],
+         extra=["rent-free-basics", "vacancy-is-inventory", "master-lease-basics", "reading-commercial-vacancy-rate"],
          terms=["vacancy-development", "long-term-vacancy", "non-preferred-floor", "purpose-space", "change-of-use", "building-register", "value-up"],
          links=[("vacancy.html", "공실 등록하기"), ("cases.html", "유형별 공실개발 사례"), ("services.html", "공실개발 컨설팅 안내"), ("portfolio.html", "공간 포트폴리오")]),
     dict(cat="건물 기획", slug="building", name="건물 기획 가이드",
@@ -463,7 +463,7 @@ TOPICS = [
                 "2015년 모임공간 하나로 시작해 쏘플파티룸을 전국 120여 개 공간으로 키우면서, 잘되는 공간과 문을 닫는 공간의 차이는 대부분 계약 전에 정해진다는 것을 배웠습니다.",
                 "아래 글은 창업 순서대로 읽을 수 있게 묶었습니다. 계약 전 점검표, 무인으로 운영하기 쉬운 업종과 어려운 업종, 오픈 첫 달에 할 일, 창업자가 알아야 할 숫자까지 이어집니다."],
          pin=["party-room-startup-criteria", "party-room-cost-structure", "space-rental-types-compared", "unmanned-business-types", "first-month-checklist"],
-         extra=["rental-business-is-structure", "fixed-cost-first", "numbers-for-founders", "basement-upper-floor-vacancy"],
+         extra=["party-room-revenue-structure", "sublease-consent-guide", "rental-business-is-structure", "fixed-cost-first", "numbers-for-founders", "basement-upper-floor-vacancy"],
          terms=["space-rental", "party-room", "game-party-room", "room-type-party", "fixed-cost", "break-even", "contribution-margin"],
          links=[("space-rental.html", "공간대여 전문가 최시준"), ("contact.html?inquiry=diagnosis", "창업 전 공간 진단 문의"), ("books.html", "전자책 《예약되는 공간》"), ("services.html", "창업 교육 안내"), ("portfolio.html", "공간 포트폴리오")]),
     dict(cat="무인 운영", slug="unmanned", name="무인공간 운영 가이드",
@@ -2248,6 +2248,25 @@ def region_body(page):
 {proj_html}
 {region_faq(r, spaces, areas, types, projects)}
     <section class="section">
+      <div class="container container-narrow">
+        <header class="section-head reveal">
+          <p class="eyebrow mono">GUIDES</p>
+          <h2>{esc(r)}에서 공간을 준비한다면</h2>
+          <p class="lede">건물주와 창업자가 계약 전에 가장 많이 찾는 글입니다. 지역이 달라도 보는 순서는 같습니다.</p>
+        </header>
+        <div class="guide-picks">
+          <ul>
+            <li><a href="insights/landlord-vacancy-plan.html"><strong>상가 임대가 안 나갈 때</strong><span>건물주가 임대료를 내리기 전에 할 일</span></a></li>
+            <li><a href="insights/basement-upper-floor-vacancy.html"><strong>지하와 고층 상가</strong><span>예약제 공간이 1층이 아니어도 되는 이유</span></a></li>
+            <li><a href="insights/landlord-four-structures.html"><strong>공실을 맡기는 네 가지 구조</strong><span>컨설팅, 위탁운영, 마스터리스, 수익쉐어</span></a></li>
+            <li><a href="insights/party-room-startup-criteria.html"><strong>파티룸 창업 전 점검표</strong><span>매물, 고정비, 수요, 규제</span></a></li>
+            <li><a href="insights/site-hunting-order.html"><strong>부동산을 돌 때 보는 순서</strong><span>층, 출입, 화장실, 소음, 서류</span></a></li>
+            <li><a href="insights/space-rental-types-compared.html"><strong>공간대여 업종 비교</strong><span>내 매물에 맞는 업종 고르기</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section section-tint">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow mono">OTHER REGIONS</p>
@@ -2302,10 +2321,10 @@ def indexable():
 # 페이지 내용이 마지막으로 바뀐 날 (검색엔진은 매번 바뀌는 날짜보다 실제 수정일을 믿는다)
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
-    'home': '2026-12-04', 'about': '2026-12-04', 'space-rental': '2026-12-04', 'brands': '2026-10-20', 'community': '2026-12-23', 'books': '2026-10-11',
+    'home': '2026-12-24', 'about': '2026-12-04', 'space-rental': '2026-12-04', 'brands': '2026-10-20', 'community': '2026-12-23', 'books': '2026-10-11',
     'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-10-20', 'references': '2026-10-11',
     'media': '2026-10-11', 'contact': '2026-10-26', 'socialfactory': '2026-10-20', 'insights': '2026-10-11',
-    'faq': '2026-10-11', 'glossary': '2026-12-23', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-11-26',
+    'faq': '2026-12-24', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-11-26',
     'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-12-04',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')
@@ -2316,7 +2335,7 @@ def page_date(p):
     if p.get('article'):
         return p['article']['updated']
     if p['key'].startswith('region-'):
-        return max(DATA_DATE, '2026-11-26')
+        return max(DATA_DATE, '2026-12-24')
     if p.get('topic'):
         arts = [a for a in INSIGHTS if a['category'] == p['topic']['cat']]
         return max(['2026-11-26'] + [a['updated'] for a in arts] + [a['date'] for a in arts])

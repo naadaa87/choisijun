@@ -38,6 +38,13 @@
   각도: 검색어 '상가 임대 안 나갈 때', '건물주 공실 대책'. 순서(진단→수요→구조→결정), 4가지 구조로 연결. 근거: GUIDE 6장, 장기 공실·네 가지 구조 글
 - [x] 2026-12-23 `restoration-scope` [SEO] 원상복구 범위, 계약할 때 정해 두면 덜 다툽니다 · 공실개발
   각도: 검색어 '원상복구 범위', '상가 원상복구'. 입주 기록·계약 문구·퇴거 순서. 패밀리 사이트 원상태로(공식 주소) 연결. 법률 판단은 전문가 확인으로 맺기
+- [x] 2026-12-24 `rent-free-basics` [SEO] 렌트프리란 — 기간을 정하는 기준과 계약서에 적을 것 · 공실개발
+- [ ] `officetel-vacancy-use` [SEO] 오피스텔·지식산업센터 호실 공실, 임대 말고 쓸 수 있는 방법 · 공실개발
+  각도: 건축물 용도와 관리규약이 먼저, 가능한 용도와 안 되는 용도. 근거: /insights/room-type-from-office-units, /insights/before-change-of-use. 법령 세부는 전문가 확인으로 맺기
+- [ ] `vacancy-cost-calculation` [SEO] 공실 손실 계산법 — 한 달 비어 있을 때 실제로 나가는 돈 · 공실개발
+  각도: 항목과 계산 순서만(금액 예시는 쓰지 않음). 근거: /insights/vacancy-hidden-costs, 용어 사전 실질임대료
+- [ ] `regional-vacancy` [SEO] 지방 상가 공실, 서울과 다르게 봐야 하는 것 · 공실개발
+  근거: data/portfolio.json 충청·전라·경상 공간, 천안 객실형 11실. 지역 통계는 한국부동산원 원문·시점 표기
 ## TUE — 지나온 일 (경력·사업·성과, 시간 순서)
 
 - [x] 2026-10-27 `why-i-gave-up-cpa` 회계사 2차 시험을 보지 않기로 한 날 · 사업 이야기
@@ -125,6 +132,16 @@
   각도: 검색어 '파티룸 창업 비용', '파티룸 수익 구조'. 초기비용보다 고정비(월세·관리비·청소·소모품·플랫폼 수수료) 순서로. 금액 숫자는 쓰지 않음
 - [x] 2026-12-23 `unmanned-incident-response` [SEO] 무인 공간에서 사고가 났을 때 — 원격으로 풀 것과 사람이 갈 것 · 무인 운영
   각도: 검색어 '무인 매장 사고', '무인 파티룸 관리'. 출입·설비·소음·분실 유형별 대응 순서. 근거: 네 가지 프로세스·청소 글
+- [x] 2026-12-24 `party-room-revenue-structure` [SEO] 파티룸 수익 구조 — 매출이 생기는 세 가지와 남는 돈 · 창업
+- [x] 2026-12-24 `sublease-consent-guide` [SEO] 공간대여 창업 전에 받아 둘 전대 동의 · 창업
+- [ ] `party-room-pricing` [SEO] 파티룸 가격 정하는 법 — 요일·시즌·기준 인원 · 창업
+  각도: 금액 없이 정하는 순서. 근거: /insights/party-room-revenue-structure, /insights/day-night-time-slots
+- [ ] `platform-fees-structure` [SEO] 공간대여 플랫폼, 수수료보다 먼저 볼 것 — 자체 예약과 나눠 쓰는 법 · 무인 운영
+  각도: 수수료율 숫자는 쓰지 않음(플랫폼마다 다르고 바뀜). 플랫폼과 자체 채널의 역할 구분, SPMS로 한곳에서 관리
+- [ ] `study-room-startup` [SEO] 스터디룸 창업, 파티룸과 다른 계산 · 창업
+  근거: /insights/space-rental-types-compared 표, data/portfolio.json 모임·교육 공간
+- [ ] `seminar-venue-checklist` [SEO] 세미나·워크숍 장소를 빌릴 때 확인할 것 — 주최자 점검표 · 창업
+  근거: /insights/megaspot-190, 소셜팩토리 룸 구성(GUIDE 6장). 주최자 관점
 ## FRI — 강연과 교육
 
 - [x] 2026-10-30 `run-activator-2014` '실행하라' — 2014년 강의에서 지금까지 남은 세 문장

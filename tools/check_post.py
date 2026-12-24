@@ -147,7 +147,9 @@ def check(path, pages, cats, all_meta, drafts_meta=None):
     for u in internal:
         p = u.split("#")[0].split("?")[0].rstrip("/")
         if p.startswith("/insights/"):
-            if p[len("/insights/"):] not in all_meta:
+            slug = p[len("/insights/"):]
+            topics = {"topic-" + s for s in ("vacancy", "building", "startup", "unmanned", "market", "story", "lecture", "thinking")}
+            if slug not in all_meta and slug not in topics:   # 주제 가이드(GUIDE 2-1)는 글이 아니어도 있는 주소
                 fails.append(f"없는 글로 가는 링크: {u}")
         elif p and p != "/insights" and p.lstrip("/") not in pages:
             fails.append(f"없는 페이지로 가는 링크: {u}")

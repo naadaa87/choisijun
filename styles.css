@@ -3497,3 +3497,13 @@ a.mk-req:hover em { color: var(--signal); }
 .art-table tbody th { font-weight: 700; color: var(--ink); white-space: nowrap; }
 .art-table tbody tr:last-child th, .art-table tbody tr:last-child td { border-bottom: 0; }
 .art-table:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+
+/* ---------- 홈: 많이 찾는 가이드 ---------- */
+.guide-picks { margin: 0 0 34px; padding: 22px 24px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.guide-picks ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 28px; }
+.guide-picks li { border-top: 1px solid var(--line); }
+.guide-picks a { display: flex; flex-direction: column; gap: 2px; padding: 13px 0; color: var(--ink); text-decoration: none; }
+.guide-picks strong { font-size: 1rem; font-weight: 700; letter-spacing: -0.01em; }
+.guide-picks span { font-size: 0.86rem; color: var(--concrete); }
+.guide-picks a:hover strong { color: var(--signal); }
+@media (max-width: 720px) { .guide-picks { padding: 18px 18px 6px; } .guide-picks ul { grid-template-columns: 1fr; } }
