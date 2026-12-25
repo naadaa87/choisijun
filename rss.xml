@@ -6,7 +6,7 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:59:50 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:52:08 +0900</lastBuildDate>
     <item>
       <title>진로교육 프로그램 메이저리그, 행사 한 번이 사업이 되기까지 | 최시준</title>
       <link>https://choisijun.com/insights/major-league-career-class</link>
@@ -94,6 +94,14 @@
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>고층 상가 활용, 3층 이상 공간 60곳의 패턴 | 최시준</title>
+      <link>https://choisijun.com/insights/ref-upper-floors</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/ref-upper-floors</guid>
+      <description>포트폴리오에 3층 이상으로 기록된 공간 60곳을 층, 용도, 면적, 테라스로 다시 묶었습니다. 39곳이 3층과 4층이었고, 5층 이상으로 올라갈수록 테라스나 루프탑이 붙은 비율이 두 배로 늘었습니다.</description>
+      <category>공실개발</category>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>공간 포트폴리오 — 전국 245개 공간·공실개발 38건 | 최시준</title>
       <link>https://choisijun.com/portfolio</link>
       <guid isPermaLink="true">https://choisijun.com/portfolio</guid>
@@ -105,6 +113,13 @@
       <link>https://choisijun.com/socialfactory</link>
       <guid isPermaLink="true">https://choisijun.com/socialfactory</guid>
       <description>소셜팩토리는 최시준이 2015년 홍대에서 처음 만든 모임공간 브랜드입니다. 신촌·합정·인천을 거쳐 2026년 건대에서 모임룸 5개, 24시간 코워킹, 독립사무실로 이어집니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
+      <link>https://choisijun.com/insights</link>
+      <guid isPermaLink="true">https://choisijun.com/insights</guid>
+      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -157,18 +172,18 @@
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-vacancy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
+      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>자기소개서 쓰는 법, 관점부터 바꾸기 | 최시준</title>
       <link>https://choisijun.com/insights/self-intro-strategy</link>
       <guid isPermaLink="true">https://choisijun.com/insights/self-intro-strategy</guid>
       <description>자기소개서는 내가 가진 것을 늘어놓는 글이 아니라 회사가 찾는 것을 내 경험으로 증명하는 글입니다. 2013년부터 취업 강의에서 늘 하던 이야기와 문항별로 쓰는 순서를 정리했습니다.</description>
       <category>강연 · 교육</category>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
-      <link>https://choisijun.com/insights</link>
-      <guid isPermaLink="true">https://choisijun.com/insights</guid>
-      <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -215,13 +230,6 @@
       <link>https://choisijun.com/glossary</link>
       <guid isPermaLink="true">https://choisijun.com/glossary</guid>
       <description>공실개발, 공간수익화, 비선호층, 마스터리스, 수익쉐어, 위탁운영, 목적형 공간, 무인공간, 예약제, SPMS, 가동률, 고정비 등 공간사업에서 쓰는 말을 최시준의 기준으로 풀었습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-vacancy</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
-      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -293,14 +301,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/master-lease-basics</guid>
       <description>마스터리스(통임차)는 한 운영자가 층이나 건물 전체를 통째로 빌려 다시 여러 이용자에게 내놓는 계약입니다. 일반 임대·위탁운영과의 차이를 표로 비교하고, 건물주의 장단점과 계약 전 확인할 6가지를 정리했습니다.</description>
       <category>건물 기획</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 창업 전 점검표 — 매물·고정비·수요·규제 체크리스트 | 최시준</title>
-      <link>https://choisijun.com/insights/party-room-startup-criteria</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/party-room-startup-criteria</guid>
-      <description>파티룸 창업의 성패는 대개 임대차 계약을 할 때 정해집니다. 340개+ 공간을 만든 경험으로 창업 순서 7단계, 계약 전에 확인할 수요·고정비·운영·규제 체크리스트, 흔한 실수를 정리했습니다.</description>
-      <category>창업</category>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>

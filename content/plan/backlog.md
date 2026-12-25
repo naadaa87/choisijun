@@ -180,7 +180,7 @@
   근거: 2층 190평 한 층 단독, 최대 200명, 200인치 빔프로젝터·음향, 네트워킹 파티·행사 수요. https://megaspot.kr
 - [x] 2026-12-05 `what-a-space-rental-expert-does` 공간대여 전문가는 무슨 일을 하나 — 발굴에서 발전까지 일곱 단계
   각도: 검색어 '공간대여 전문가', '공간대여 컨설팅'. /space-rental 의 일곱 단계를 한 공간이 만들어지는 순서대로 풀어 쓰기. 단계마다 직접 겪은 장면 하나씩(GUIDE 6장 범위). 순위 단정 표현 없이 숫자와 과정으로. /space-rental 링크
-- [ ] `ref-upper-floors` 3층 이상 공간 60곳 — 엘리베이터 없는 층에도 예약이 차는 조건 · 공실개발 (레퍼런스)
+- [x] 2026-12-26 `ref-upper-floors` 3층 이상 공간 60곳에서 본 것, 위층에도 예약이 차는 조건
   근거: data/portfolio.json(floorClass upper 60곳, 층 분포 3F·4F·5F·6F·13F·14F 등)
 - [ ] `mingle-24h-cafe` 24시간 무인 디저트카페 밍글 · 사업 이야기
   근거: 1층 30평, 24시간·연중무휴, 모임·스터디·언어교환. /insights/cafe-to-unmanned 연결. https://hellomingle.kr
