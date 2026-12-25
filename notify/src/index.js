@@ -44,7 +44,7 @@ async function collect(env, per = PER_SOURCE) {
       const ref = String(r.ref == null ? '' : r.ref);
       const status = String(r.status == null ? '' : r.status).trim();
       items.push({
-        key: leadKey(site, label, ref), site, siteName: names[site] || site, label, ref, soft: Boolean(src.soft),
+        key: leadKey(site, label, ref), site, siteName: names[site] || site, label, ref, soft: Boolean(src.soft), admin: src.admin || '',
         at: toMs(r.at, src.tz), kind: clean(r.kind, 80), name: clean(r.name, 120), contact: clean(r.contact, 200),
         text: [clean(r.text, 3000), extraText(r.extra)].filter(Boolean).join('\n'), status: STATUS_KO[status.toLowerCase()] || status, raw: status, rank
       });
@@ -86,6 +86,7 @@ function oneMail(env, it) {
     it.text || '(내용 없음)',
     '',
     replyTo ? '이 메일에 바로 답장하면 고객 이메일로 갑니다.' : '',
+    it.admin ? `${it.siteName} 관리자에서 처리하기: ${it.admin}` : '',
     `전체 문의에서 보기: ${env.ADMIN_URL}`,
     '',
     '— 최시준 홈페이지 문의 알림 (매시간 확인)'

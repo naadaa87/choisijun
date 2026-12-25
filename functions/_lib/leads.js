@@ -14,6 +14,7 @@ const N = (c) => `COALESCE(${c}, '')`;
 const P = (prefix, c) => `COALESCE('${prefix}' || NULLIF(${c}, ''), '')`;      // 값이 있을 때만 '· 값'
 
 /* site: 전체 사이트의 id / bind: D1 변수 이름 / q: ref·at·kind·name·contact·text·status(·extra) 로 맞춘 조회 / by: 최신순 기준 칸
+   admin: 그 사이트에 따로 있는 관리자 주소 (새 문의 메일에 링크로 넣음)
    tz: 시간대 표시가 없는 날짜 글자를 어느 시간으로 볼지 (기본 UTC) */
 export const LEAD_SOURCES = [
   { site: SELF_ID, bind: 'DB', label: '문의', by: 'created_at',
@@ -79,8 +80,9 @@ export const LEAD_SOURCES = [
     q: `SELECT id AS ref, created_at AS at, ${J('who', 'topic')} AS kind, name, email AS contact, TRIM(booking_code || char(10) || body) AS text, status FROM inquiries` },
   { site: 'eightletters-web', bind: 'DB_YEODEOL', label: '문의', by: 'id',
     q: `SELECT id AS ref, created_at AS at, category AS kind, '' AS name, ${N('email')} AS contact, message AS text, status FROM inquiries` },
-  { site: 'passionstore', bind: 'DB_PASSIONSTORE', label: '신청', by: 'created_at',
-    q: `SELECT id AS ref, created_at AS at, type AS kind, ${N('name')} AS name, ${J(N('phone'), N('email'))} AS contact, '' AS text, status, data AS extra FROM applications` },
+  { site: 'passionstore', bind: 'DB_PASSIONSTORE', label: '신청', by: 'created_at', admin: 'https://passionstore.kr/admin/',
+    q: `SELECT id AS ref, created_at AS at, CASE WHEN type = 'join' THEN '가입 신청' WHEN type = 'jangnal' AND session = 'notify' THEN '장날 알림 신청'
+        WHEN type = 'jangnal' THEN '장날 참가 신청' ELSE type END AS kind, ${N('name')} AS name, ${J(N('phone'), N('email'))} AS contact, '' AS text, status, data AS extra FROM applications` },
   { site: 'writerchoi', bind: 'DB_WRITERCHOI', label: '문의', by: 'id',
     q: `SELECT id AS ref, created_at AS at, category AS kind, name, ${J(N('phone'), 'email')} AS contact, message AS text, status FROM choihee_inquiries` },
   { site: 'honplace', bind: 'DB_HONPLACE', label: '공간 제보', by: 'created_at', soft: true,
@@ -125,7 +127,7 @@ export function toMs(v, tz) {
 
 export const NEW = /^(new|open|pending|received|접수|문의 접수|신규|대기|미확인|unread|submitted)$/i;
 export const STATUS_KO = { new: '새 문의', open: '새 문의', pending: '대기', received: '접수', submitted: '접수', done: '완료', closed: '완료', resolved: '완료', replied: '답변함', answered: '답변함',
-  contacted: '연락함', in_progress: '진행 중', progress: '진행 중', working: '진행 중', approved: '승인', rejected: '반려', hold: '보류', spam: '스팸', archived: '보관', skip: '넘김', won: '계약', lost: '종료' };
+  contacted: '연락함', in_progress: '진행 중', progress: '진행 중', working: '진행 중', approved: '승인', rejected: '반려', hold: '보류', spam: '스팸', archived: '보관', skip: '넘김', won: '계약', lost: '종료', notify: '소식 대기' };
 
 /** JSON 으로 저장된 신청서에서 읽을 만한 내용만 뽑는다 (이름·연락처·동의·내부 값은 뺀다) */
 export function extraText(raw) {
