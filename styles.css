@@ -3584,3 +3584,17 @@ a.mk-req:hover em { color: var(--signal); }
   body[data-page="home"] #family .net-row:last-child { display: none; }
   .net-item-host { white-space: normal; }
 }
+
+/* ---------- 공간 사진 (2026.12) ---------- */
+.pf-photo { display: block; margin: -15px -15px 6px; overflow: hidden; border-radius: 5px 5px 0 0; background: var(--paper-tint); }
+.pf-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-strip { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 16px; margin: 0 0 44px; }
+.photo-strip a { display: block; }
+.photo-strip img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.photo-strip a > span { display: block; margin-top: 10px; font-size: 0.85rem; line-height: 1.5; color: var(--concrete); }
+.photo-strip strong { display: block; font-size: 1rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+.photo-strip a:hover strong { color: #C2380C; }
+@media (max-width: 768px) {
+  .pf-photo { margin: -13px -12px 6px; }
+  .photo-strip { grid-template-columns: 1fr 1fr; gap: 18px 12px; margin-bottom: 32px; }
+}

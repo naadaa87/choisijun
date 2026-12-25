@@ -609,8 +609,8 @@ WEBSITE = {
 VIDEO = {
     "@type": "VideoObject", "name": "최시준 쇼릴 2026",
     "description": "340개+ 공간, 쏘플파티룸, AI 에이전트 13종, 마이웍스, 강의와 전자책까지 15초로 담은 최시준 쇼릴.",
-    "thumbnailUrl": f"{DOMAIN}/assets/video/showreel-poster.jpg",
-    "contentUrl": f"{DOMAIN}/assets/video/showreel-2026-1080.mp4",
+    "thumbnailUrl": f"{DOMAIN}/assets/video/showreel-poster-b.jpg",
+    "contentUrl": f"{DOMAIN}/assets/video/showreel-2026b-1080.mp4",
     "uploadDate": "2026-10-10T09:00:00+09:00", "duration": "PT15S", "inLanguage": "ko",
     "author": {"@id": PERSON_ID},
 }
@@ -763,7 +763,7 @@ def og_image(page):
     if os.path.exists(cand):
         return f"{DOMAIN}/assets/og/{page['key']}.jpg"
     if page['key'] == "media":
-        return f"{DOMAIN}/assets/video/showreel-poster.jpg"
+        return f"{DOMAIN}/assets/video/showreel-poster-b.jpg"
     return f"{DOMAIN}/assets/og-image.jpg"
 
 
@@ -949,6 +949,32 @@ def place_text(it):
     return it['area'] if it['area'] == it['sido'] else f"{it['sido']} {it['area']}"
 
 
+def pf_photo(it, cls, sizes_lazy=True):
+    """공간 사진. data/portfolio.json 의 "photo"(파일 이름)와 "photoAlt"(설명)가 있을 때만 나온다.
+    사진은 assets/spaces/이름.webp · 이름.jpg (800×600). 실제로 촬영한 사진만 쓴다."""
+    slug = it.get('photo')
+    if not slug:
+        return ''
+    for ext in ('webp', 'jpg'):
+        if not os.path.exists(os.path.join('assets', 'spaces', f'{slug}.{ext}')):
+            raise SystemExit(f"[빌드 중단] {it['id']} 사진이 없습니다: assets/spaces/{slug}.{ext}")
+    alt = esc(it.get('photoAlt') or it['name'])
+    return (f'<picture class="{cls}"><source srcset="assets/spaces/{slug}.webp" type="image/webp" />'
+            f'<img src="assets/spaces/{slug}.jpg" width="800" height="600" alt="{alt}" loading="lazy" decoding="async" /></picture>')
+
+
+def photo_strip(ids):
+    """홈 포트폴리오 칸의 사진 줄: 누르면 지역별 포트폴리오로 간다."""
+    by_id = {i['id']: i for i in ITEMS}
+    out = []
+    for pid in ids:
+        it = by_id[pid]
+        href = f"{region_file(it['region'])}#area-{it['area']}" if it['region'] in REGION_PAGES else 'portfolio.html#pf-archive'
+        out.append(f'<li><a href="{esc(href)}">{pf_photo(it, "ps-photo")}'
+                   f'<span><strong>{esc(it["name"])}</strong>{esc(it.get("subtype") or it["type"])} · {esc(place_text(it))}</span></a></li>')
+    return '<ul class="photo-strip reveal" aria-label="직접 기획하고 연 공간 사진">' + ''.join(out) + '</ul>'
+
+
 def pf_card(it):
     specs = []
     if it.get('rooms'):
@@ -971,9 +997,11 @@ def pf_card(it):
         top.append(f'<span class="pf-net mono">{esc(it["network"])}</span>')
     badge = (f'<span class="pf-floor is-{floor_cls or "mixed"}" title="{esc(floor_text(it["floor"]))}">{esc(it["floor"])}</span>'
              if it.get('floor') else '')
-    out = [f'<article class="pf-card" data-group="{esc(it["group"])}" data-type="{esc(it["type"])}" '
+    photo = pf_photo(it, 'pf-photo')
+    out = [f'<article class="pf-card{" has-photo" if photo else ""}" data-group="{esc(it["group"])}" data-type="{esc(it["type"])}" '
            f'data-region="{esc(it["region"])}" data-sido="{esc(it["sido"])}" data-floor="{esc(floor_cls)}" data-size="{it.get("size") or 0}" '
            f'data-spaces="{it["spaces"]}" data-name="{esc(it["name"])}" data-ri="{region_rank(it["region"])}" data-area="{esc(it["area"])}" data-q="{esc(q)}">',
+           *([f'  {photo}'] if photo else []),
            f'  <div class="pf-card-top"><div class="pf-brands">{"".join(top)}</div>{badge}</div>',
            f'  <h3 class="pf-name">{esc(it["name"])}</h3>',
            f'  <p class="pf-meta">{esc(it.get("subtype") or it["type"])} · {esc(place_text(it))}</p>']
@@ -1004,8 +1032,8 @@ def bar_list(pairs, kind, total):
 
 
 def richness(it):
-    """추천순: 정보가 많은 카드부터, 같으면 권역·지역·이름순"""
-    score = (2 if it.get('desc') else 0) + (2 if it.get('size') else 0) + (2 if it.get('rooms') else 0) \
+    """추천순: 사진이 있는 카드, 정보가 많은 카드부터, 같으면 권역·지역·이름순"""
+    score = (20 if it.get('photo') else 0) + (2 if it.get('desc') else 0) + (2 if it.get('size') else 0) + (2 if it.get('rooms') else 0) \
         + (1 if it.get('capMax') else 0) + (1 if it.get('floor') else 0) + (1 if it.get('sizeDetail') else 0) \
         + (1 if it.get('tags') else 0) + (1 if it.get('year') else 0)
     return (-score, region_rank(it['region']), it['area'], it['name'])
@@ -1199,7 +1227,7 @@ RENTAL_TYPE_NOTE = {
     '게임파티룸': '콘솔·보드게임을 중심에 둔 파티룸. 지금의 플레이션으로 이어집니다.',
     '테마 파티룸': '콘셉트 하나로 기억되는 파티룸. 2017년부터 만들었습니다.',
     '모임·교육 공간': '스터디룸·세미나실·강의장. 2015년 소셜팩토리에서 시작했습니다.',
-    '행사홀': '세미나·공연·팝업을 여는 190평 대형 행사장, 메가스팟.',
+    '행사홀': '세미나·공연·팝업을 여는 대형 행사장, 메가스팟. 건대에 190평과 400평 두 홀이 있습니다.',
     '공유주거': '세 지역에 같은 달 문을 연 쉐어하우스.',
     'F&B·카페': '24시간 무인 디저트카페와 피자·수제맥주 매장.',
     '게임·커뮤니티': '게임과 모임이 함께 이뤄지는 커뮤니티 공간.',
@@ -1563,8 +1591,8 @@ NETWORK = [
          uses=["party", "group"], internal=("portfolio.html?brand=쏘플파티룸#pf-archive", "공간 기록 보기"),
          anchor="전국 파티룸 예약 쏘플파티룸"),
     dict(tier="main", key="megaspot", group="space", name="메가스팟", en="MEGASPOT", url="https://megaspot.kr", mark="MS", color="#0E8A6A",
-         kind="대형 행사장 대관", line="건대입구 190평 대형 행사 공간. 세미나·워크숍·네트워킹 파티·공연·팝업·촬영을 한 층 단독으로 진행합니다.",
-         facts=["190평 한 층 단독", "최대 200명", "200인치 빔프로젝터·음향"],
+         kind="대형 행사장 대관", line="건대입구 대형 행사장 두 곳. 세미나·워크숍·네트워킹 파티부터 연회와 총회까지 행사 규모에 맞춰 엽니다.",
+         facts=["1호점 190평 · 최대 200명", "2호점 400평 · 최대 500명", "200인치 빔프로젝터·음향"],
          uses=["event", "seminar"], internal=None,
          anchor="건대 대형 행사장 대관 메가스팟"),
     dict(tier="main", key="socialfactory", group="space", name="소셜팩토리", en="SOCIAL FACTORY", url="https://socialfactory.co.kr", mark="SF", color="#151515",
@@ -2355,9 +2383,9 @@ def build_sitemap():
         pr = prio.get(p['key'], '0.8' if p['key'].startswith(('insight-', 'topic-')) else ('0.7' if p['key'].startswith('region-') else '0.6'))
         extra = ''
         if p['key'] in ('home', 'media'):
-            extra = (f"\n    <video:video><video:thumbnail_loc>{DOMAIN}/assets/video/showreel-poster.jpg</video:thumbnail_loc>"
+            extra = (f"\n    <video:video><video:thumbnail_loc>{DOMAIN}/assets/video/showreel-poster-b.jpg</video:thumbnail_loc>"
                      f"<video:title>최시준 쇼릴 2026</video:title><video:description>{esc(VIDEO['description'])}</video:description>"
-                     f"<video:content_loc>{DOMAIN}/assets/video/showreel-2026-1080.mp4</video:content_loc>"
+                     f"<video:content_loc>{DOMAIN}/assets/video/showreel-2026b-1080.mp4</video:content_loc>"
                      f"<video:duration>15</video:duration><video:publication_date>2026-10-10T09:00:00+09:00</video:publication_date>"
                      f"<video:family_friendly>yes</video:family_friendly></video:video>")
         img = og_image(p)
