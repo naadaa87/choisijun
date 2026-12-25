@@ -1710,8 +1710,10 @@ async function fetchRemotePosts() {
   const list = $('#recentPosts');
   if (!list) return;
   const empty = $('#recentEmpty');
+  const section = $('#communityPreview');   // 운영자 안내글만 있을 때는 홈에서 숨기고, 방문자 글이 올라오면 저절로 보인다
 
   function paint(posts) {
+    if (section) section.hidden = !posts.some((p) => !p.is_staff && !String(p.id).startsWith('seed-'));
     const top = posts.slice(0, 3);
     if (!top.length) { if (empty) empty.hidden = false; return; }
     list.innerHTML = top.map((p) => `
