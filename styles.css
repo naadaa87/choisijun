@@ -1246,7 +1246,7 @@ body.nav-locked { overflow: hidden; }
   }
   .case-tabs::-webkit-scrollbar, .board-filters::-webkit-scrollbar { display: none; }
   .case-tabs > *, .board-filters > * { flex: 0 0 auto; scroll-snap-align: center; }
-  .board-toolbar { flex-direction: column; align-items: stretch; gap: 12px; }
+  .board-toolbar { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 12px; }
   .board-toolbar .btn { width: 100%; text-align: center; }
 }
 
@@ -3598,3 +3598,42 @@ a.mk-req:hover em { color: var(--signal); }
   .pf-photo { margin: -13px -12px 6px; }
   .photo-strip { grid-template-columns: 1fr 1fr; gap: 18px 12px; margin-bottom: 32px; }
 }
+
+/* =========================================================
+   소개 — 약력 · 강의 기록
+   ========================================================= */
+.cv { margin: 30px 0 64px; border-top: 2px solid var(--ink); }
+.cv-group { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.cv-group h3 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.4; }
+.cv-group h3 span { display: block; margin-top: 4px; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.08em; color: var(--signal-deep); }
+.cv-group ul { list-style: none; margin: 0; padding: 0; }
+.cv-group li { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 18px; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+.cv-group li:first-child { padding-top: 0; }
+.cv-group li:last-child { border-bottom: 0; padding-bottom: 0; }
+.cv-when { font-size: 0.82rem; color: var(--concrete); padding-top: 3px; }
+.cv-group li strong { display: block; font-size: 0.98rem; font-weight: 600; color: var(--ink); line-height: 1.55; }
+.cv-group li small { display: block; margin-top: 2px; font-size: 0.86rem; line-height: 1.6; color: var(--concrete); }
+
+.lec-topics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 30px 0 8px; }
+.lec-topics > div { border: 1px solid var(--line-dark); border-radius: 8px; padding: 20px 22px; }
+.lec-topics h3, .lec-log h3 { font-size: 1.02rem; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.lec-topics ul, .lec-log ul { list-style: none; margin: 0; padding: 0; }
+.lec-topics li { font-size: 0.9rem; line-height: 1.6; color: #D6D6D2; padding: 3px 0; }
+.lec-log { margin-top: 40px; }
+.lec-log ul { columns: 2; column-gap: 40px; border-top: 1px solid var(--line-dark); padding-top: 6px; }
+.lec-log li { break-inside: avoid; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 9px 0; font-size: 0.9rem; line-height: 1.6; color: #E4E4E0; }
+.lec-log li .mono { font-size: 0.8rem; color: var(--signal); padding-top: 2px; }
+
+@media (max-width: 900px) {
+  .cv-group { grid-template-columns: 1fr; gap: 16px; }
+  .cv-group h3 span { display: inline; margin: 0 0 0 10px; }
+  .lec-topics { grid-template-columns: 1fr; }
+  .lec-log ul { columns: 1; }
+}
+@media (max-width: 480px) {
+  .cv-group li { grid-template-columns: 84px minmax(0, 1fr); gap: 12px; }
+  .cv-when { font-size: 0.78rem; }
+}
+
+/* 사진이 없는 레퍼런스는 빈 그림 칸을 두지 않는다 */
+.ref-thumb:not(:has(img)) { display: none; }

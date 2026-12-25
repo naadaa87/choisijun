@@ -1208,7 +1208,7 @@ def seed_refs():
 
 def ref_cards():
     out = []
-    for r in seed_refs():
+    for r in sorted(seed_refs(), key=lambda x: x.get('year', ''), reverse=True):
         link = ""
         if r.get("link"):
             ext = re.match(r"^https?:", r["link"], re.I)
@@ -1221,6 +1221,26 @@ def ref_cards():
 
 
 TOKENS['REF_CARDS'] = ref_cards()
+
+# 소개 페이지 약력 — data/career.json 하나만 고치면 된다
+with io.open(os.path.join('data', 'career.json'), encoding='utf-8') as _f:
+    CV = json.load(_f)
+
+
+def career_cv():
+    out = []
+    for g in CV['groups']:
+        rows = ''.join(f'<li><span class="cv-when mono">{esc(w)}</span><div><strong>{esc(t)}</strong>' + (f'<small>{esc(d)}</small>' if d else '') + '</div></li>'
+                       for w, t, d in g['rows'])
+        out.append(f'<section class="cv-group"><h3>{esc(g["label"])}<span class="mono">{esc(g["en"])}</span></h3><ul>{rows}</ul></section>')
+    return '        <div class="cv reveal">\n' + '\n'.join(out) + '\n        </div>'
+
+
+TOKENS['CAREER_CV'] = career_cv()
+TOKENS['LECTURE_TOPICS'] = '<div class="lec-topics">' + ''.join(
+    f'<div><h3>{esc(n)}</h3><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in xs) + '</ul></div>' for n, xs in CV['topics']) + '</div>'
+TOKENS['LECTURE_LOG'] = ('        <div class="lec-log reveal"><h3>주요 강의 기록</h3><ul>' + ''.join(
+    f'<li><span class="mono">{esc(w)}</span><span>{esc(t)}</span></li>' for w, t in CV['lectures']) + '</ul></div>')
 
 # 공간대여 전문가 페이지 — 직접 연 공간 유형 (숫자는 data/portfolio.json 에서 계산)
 RENTAL_TYPE_NOTE = {
@@ -2002,7 +2022,12 @@ TOKENS['MK_NAMING'] = ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(k), esc
 TOKENS['MK_PHOTOS'] = ''.join(_mk_photo(p) for p in MK['photos'])
 TOKENS['MK_TOPICS'] = ''.join(_mk_topic(i, t) for i, t in enumerate(MK['topics'], 1))
 TOKENS['MK_FORMATS'] = ''.join('<span>%s</span>' % esc(x) for x in MK['formats'])
-TOKENS['MK_STATS'] = ''.join('<li><strong>%s<em>%s</em></strong><span>%s</span></li>' % (esc(n[:-1]), esc(n[-1]), esc(l)) for n, l in MK['stats'])
+def _mk_stat(n):
+    m = re.match(r'(약 )?(\d+만?)(.*)$', n)
+    return (('<em>약</em> ' if m.group(1) else '') + esc(m.group(2)) + '<em>' + esc(m.group(3)) + '</em>') if m else esc(n)
+
+
+TOKENS['MK_STATS'] = ''.join('<li><strong>%s</strong><span>%s</span></li>' % (_mk_stat(n), esc(l)) for n, l in MK['stats'])
 TOKENS['MK_ORGS'] = esc(' · '.join(MK['orgs']))
 TOKENS['MK_SCHOOLS'] = esc(' · '.join(MK['schools']))
 TOKENS['MK_MEDIA'] = esc(' · '.join(MK['media']))
@@ -2090,12 +2115,12 @@ def build_llms():
              "## 한눈에 보는 사실 (인용할 때 이 표기를 써 주세요)",
              "- 이름: 최시준 (Choi Sijun). 직함: ㈜블랭크 대표. 공간 브랜드 맥락에서는 쏘플파티룸 대표.",
              "- 분야: 공간수익화 · 공실개발. 비어 있는 상가·건물에 맞는 수요를 찾아 용도와 운영 구조를 다시 짜는 일.",
-             "- 공간대여 전문가: 2015년부터 매물 발굴, 부동산 검토, 기획, 디자인, 오픈, 무인 운영, 확장까지 직접 해 왔다. 파티룸·게임파티룸·모임공간·행사홀·공유주거·무인 카페 등 여러 유형을 직접 열었다 (자사 기준). 소개: " + DOMAIN + "/space-rental",
-             "- 경험: 10년 넘게 340개가 넘는 공간을 직접 기획·운영 (자사 기준). 층이 기록된 97곳 중 81곳이 지하 또는 3층 이상.",
-             "- 쏘플파티룸: 2018년 홍대에서 시작한 예약제 공간대여 브랜드, 전국 120여 개 공간 (자사 기준). '쏘플'로 줄이지 않고 '쏘플파티룸'으로 표기.",
+             "- 공간대여 전문가: 2015년부터 매물 발굴, 부동산 검토, 기획, 디자인, 오픈, 무인 운영, 확장까지 직접 해 왔다. 파티룸·게임파티룸·모임공간·행사홀·공유주거·무인 카페 등 여러 유형을 직접 열었다. 소개: " + DOMAIN + "/space-rental",
+             "- 경험: 10년 넘게 340개가 넘는 공간을 직접 기획·운영. 층이 기록된 97곳 중 81곳이 지하 또는 3층 이상.",
+             "- 쏘플파티룸: 2018년 홍대에서 시작한 예약제 공간대여 브랜드, 전국 120여 개 공간. '쏘플'로 줄이지 않고 '쏘플파티룸'으로 표기.",
              "- 건물주와 일하는 네 가지 구조: 컨설팅, 위탁운영, 마스터리스(통임차), 수익쉐어·공동사업.",
              "- 경력: 중앙대학교 경영학, 현대엔지니어링·현대엠코 자산관리팀, 2015년 복합문화공간 소셜팩토리 창업.",
-             "- 강의: 기업·기관 50곳 이상, 대학 30곳 이상, TEDxCAU 연사 (자체 집계).",
+             "- 강의: 기업·기관 50곳 이상, 대학 30곳 이상, TEDxCAU 연사.",
              "- 이전 법인 ㈜소셜패밀리는 쏘플파티룸을 시작한 법인으로, 현재 직함에는 쓰지 않음.", "",
              "## 핵심 페이지"]
     for k in ['home', 'about', 'en', 'space-rental', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
@@ -2147,7 +2172,7 @@ def html_to_md(h):
 
 def build_llms_full(head):
     """llms-full.txt — AI 검색이 한 번에 읽을 수 있는 본문 전체 (소개·서비스·사례·FAQ·용어·미디어 키트·글 전문)"""
-    out = head + ["", "> 최시준 홈페이지의 주요 페이지와 인사이트 글 전문입니다. 숫자는 별도 표기가 없으면 자사 기준입니다. 출처로 인용할 때는 각 글의 주소를 함께 적어 주세요.", ""]
+    out = head + ["", "> 최시준 홈페이지의 주요 페이지와 인사이트 글 전문입니다. 출처로 인용할 때는 각 글의 주소를 함께 적어 주세요.", ""]
     for k in ['about', 'services', 'cases', 'faq', 'glossary', 'mediakit', 'vacancy', 'partnership']:
         pg = PAGE_BY_KEY.get(k)
         if not pg:
@@ -2350,11 +2375,11 @@ def indexable():
 # 페이지 내용이 마지막으로 바뀐 날 (검색엔진은 매번 바뀌는 날짜보다 실제 수정일을 믿는다)
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
-    'home': '2026-12-26', 'about': '2026-12-26', 'space-rental': '2026-12-26', 'brands': '2026-12-26', 'community': '2026-12-23', 'books': '2026-10-11',
-    'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-12-26', 'references': '2026-12-26',
-    'media': '2026-12-26', 'contact': '2026-10-26', 'socialfactory': '2026-12-26', 'insights': '2026-10-11',
+    'home': '2026-12-27', 'about': '2026-12-27', 'space-rental': '2026-12-27', 'brands': '2026-12-27', 'community': '2026-12-23', 'books': '2026-10-11',
+    'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-12-26', 'references': '2026-12-27',
+    'media': '2026-12-27', 'contact': '2026-10-26', 'socialfactory': '2026-12-26', 'insights': '2026-10-11',
     'faq': '2026-12-24', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-12-26',
-    'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-12-04',
+    'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-12-27', 'mediakit': '2026-12-27',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')
 DATA_DATE = re.search(r'(\d{4}-\d{2}-\d{2})', DATA_DATE).group(1) if re.search(r'\d{4}-\d{2}-\d{2}', DATA_DATE) else '2026-10-11'

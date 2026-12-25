@@ -1,4 +1,4 @@
-"""미디어 키트 프로필 PDF 만들기 — data/mediakit.json 을 읽어 assets/media-kit/choisijun-profile.pdf 를 만든다.
+"""미디어 키트 프로필 PDF 만들기 — data/mediakit.json 을 읽어 그 안의 pdf 경로에 만든다(내용을 바꾸면 파일 이름도 바꾼다: assets 는 1년 캐시).
 실행: python3 tools/make_mediakit_pdf.py  (Playwright + Chromium 필요)
 """
 import html, json, os, pathlib
@@ -30,17 +30,17 @@ h1 {{ font-size: 30pt; margin: 0; letter-spacing: -.02em; line-height: 1.1; }}
 .en {{ font-size: 9pt; letter-spacing: .12em; color: #616160; margin: 1.5mm 0 3mm; }}
 .title {{ font-size: 11pt; font-weight: 700; margin: 0; }}
 .field {{ font-size: 10pt; color: #FF4712; font-weight: 700; margin: 1mm 0 0; }}
-.top img {{ width: 36mm; height: 36mm; object-fit: cover; border-radius: 2mm; }}
-h3 {{ font-size: 8pt; letter-spacing: .12em; color: #FF4712; margin: 5mm 0 2mm; font-weight: 700; }}
-.lead {{ font-size: 10.2pt; line-height: 1.7; margin: 0; }}
-.cols {{ display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }}
+.top img {{ width: 32mm; height: 32mm; object-fit: cover; border-radius: 2mm; }}
+h3 {{ font-size: 8pt; letter-spacing: .12em; color: #FF4712; margin: 4mm 0 1.6mm; font-weight: 700; }}
+.lead {{ font-size: 9.6pt; line-height: 1.62; margin: 0; }}
+.cols {{ display: grid; grid-template-columns: 1fr 1.2fr; gap: 5mm; }}
 ul {{ margin: 0; padding-left: 4.5mm; }} li {{ margin: .6mm 0; }}
-.box {{ background: #F8F7F4; border-radius: 2mm; padding: 3mm 4.5mm; }}
+.box {{ background: #F8F7F4; border-radius: 2mm; padding: 2.4mm 4mm; font-size: 8.8pt; line-height: 1.5; }}
 .box p.k {{ font-size: 7.6pt; letter-spacing: .08em; color: #616160; font-weight: 700; margin: 0 0 1mm; }}
 .stats {{ display: grid; grid-template-columns: repeat(4, 1fr); border: .6pt solid #E4E2DB; border-radius: 2mm; }}
 .stats div {{ padding: 2.6mm 4mm; border-right: .6pt solid #E4E2DB; }} .stats div:last-child {{ border-right: 0; }}
 .stats strong {{ display: block; font-size: 17pt; line-height: 1.1; }} .stats span {{ font-size: 8pt; color: #616160; }}
-.rec {{ margin-top: 3mm; display: grid; grid-template-columns: 22mm 1fr; gap: 1.5mm 4mm; font-size: 9pt; }}
+.rec {{ margin-top: 3mm; display: grid; grid-template-columns: 22mm 1fr; gap: 1mm 4mm; font-size: 8.6pt; line-height: 1.5; }}
 .rec b {{ color: #616160; font-size: 8pt; }}
 .note {{ font-size: 7.4pt; color: #8a8a86; margin-top: 2mm; }}
 .long p {{ margin: 0 0 2.5mm; line-height: 1.75; }}
@@ -51,9 +51,9 @@ ul {{ margin: 0; padding-left: 4.5mm; }} li {{ margin: .6mm 0; }}
 .tp .sub {{ color: #FF4712; font-weight: 700; font-size: 8.4pt; margin: .5mm 0 1mm; }}
 .tp p {{ margin: 0; font-size: 8.6pt; line-height: 1.55; }}
 .tp .who {{ color: #616160; font-size: 7.8pt; margin-top: 1.5mm; }}
-table {{ width: 100%; border-collapse: collapse; font-size: 8.6pt; }}
-th {{ text-align: left; width: 22mm; font-size: 8.2pt; color: #FF4712; font-weight: 700; vertical-align: top; padding: 1.1mm 0; }}
-td {{ padding: 1.1mm 0; border-bottom: .5pt solid #EFEDE7; }}
+table {{ width: 100%; border-collapse: collapse; font-size: 8pt; line-height: 1.45; }}
+th {{ text-align: left; width: 22mm; font-size: 8.2pt; color: #FF4712; font-weight: 700; vertical-align: top; padding: .8mm 0; }}
+td {{ padding: .8mm 0; border-bottom: .5pt solid #EFEDE7; }}
 .foot {{ position: absolute; left: 16mm; right: 16mm; bottom: 10mm; display: flex; justify-content: space-between; align-items: center; background: #121212; color: #fff; border-radius: 2mm; padding: 3.2mm 5mm; font-size: 9pt; }}
 .foot b {{ color: #FF4712; letter-spacing: .1em; font-size: 7.6pt; display: block; }}
 .pg {{ position: absolute; right: 16mm; top: 8mm; font-size: 7pt; color: #A5A5A0; letter-spacing: .1em; }}
@@ -66,8 +66,7 @@ td {{ padding: 1.1mm 0; border-bottom: .5pt solid #EFEDE7; }}
   <h3>강의 · 출연</h3><div class="stats">{stats}</div>
   <div class="rec"><b>기업 · 기관</b><span>{e(' · '.join(D['orgs']))}</span><b>대학</b><span>{e(' · '.join(D['schools']))}</span>
     <b>방송 · 언론</b><span>{e(' · '.join(D['media']))}</span><b>무대</b><span>TEDxCAU 연사</span></div>
-  <p class="note">* 숫자는 자사 집계 기준입니다.</p>
-  <h3 style="margin-top:4mm">표기 안내</h3><table>{naming}</table>
+  <h3>표기 안내</h3><table>{naming}</table>
   <div class="foot"><div><b>CONTACT</b>{e(c['email'])} · {e(c['phone'])}</div><div style="text-align:right"><b>WEB</b>choisijun.com/mediakit</div></div>
 </section>
 <section class="page"><span class="pg">CHOI SIJUN · MEDIA KIT · {e(D['updated'])}</span>
