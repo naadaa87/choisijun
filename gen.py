@@ -1170,6 +1170,7 @@ def pf_tokens():
                             + f'<option value="off">지하 + 3층 이상 ({floor_cnt["basement"] + floor_cnt["upper"]})</option>',
         'PF_TYPE_CHIPS': ''.join(f'<button class="f-chip" type="button" data-type="{esc(t)}">{esc(t)} <em>{by_type[t]}</em></button>'
                                  for t in sorted(by_type, key=lambda t: TYPE_ORDER.index(t) if t in TYPE_ORDER else len(TYPE_ORDER))),
+        'PF_PHOTO_STRIP': photo_strip(['CSJ-PC-S40', 'CSJ-PC-S07', 'CSJ-PC-S01', 'CSJ-PC-S16', 'CSJ-PC-S17', 'CSJ-PC-S19']),
         'PF_CARDS': '\n'.join(pf_card(i) for i in sorted(items, key=richness)),
         'PF_SF_N': str(sum(i['spaces'] for i in sf)),
         'PF_DD_N': str(sum(i['spaces'] for i in items if i['group'] == '두둠칫')),
@@ -2349,10 +2350,10 @@ def indexable():
 # 페이지 내용이 마지막으로 바뀐 날 (검색엔진은 매번 바뀌는 날짜보다 실제 수정일을 믿는다)
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
-    'home': '2026-12-26', 'about': '2026-12-04', 'space-rental': '2026-12-04', 'brands': '2026-10-20', 'community': '2026-12-23', 'books': '2026-10-11',
-    'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-10-20', 'references': '2026-10-11',
-    'media': '2026-10-11', 'contact': '2026-10-26', 'socialfactory': '2026-10-20', 'insights': '2026-10-11',
-    'faq': '2026-12-24', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-11-26',
+    'home': '2026-12-26', 'about': '2026-12-26', 'space-rental': '2026-12-26', 'brands': '2026-12-26', 'community': '2026-12-23', 'books': '2026-10-11',
+    'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-12-26', 'references': '2026-12-26',
+    'media': '2026-12-26', 'contact': '2026-10-26', 'socialfactory': '2026-12-26', 'insights': '2026-10-11',
+    'faq': '2026-12-24', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-12-26',
     'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-11-26', 'mediakit': '2026-12-04',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')
@@ -2363,7 +2364,7 @@ def page_date(p):
     if p.get('article'):
         return p['article']['updated']
     if p['key'].startswith('region-'):
-        return max(DATA_DATE, '2026-12-24')
+        return max(DATA_DATE, '2026-12-26')
     if p.get('topic'):
         arts = [a for a in INSIGHTS if a['category'] == p['topic']['cat']]
         return max(['2026-11-26'] + [a['updated'] for a in arts] + [a['date'] for a in arts])

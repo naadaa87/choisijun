@@ -6,7 +6,7 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:41:45 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:43:42 +0900</lastBuildDate>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
@@ -15,18 +15,109 @@
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>자기소개서 쓰는 법, 관점부터 바꾸기 | 최시준</title>
-      <link>https://choisijun.com/insights/self-intro-strategy</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/self-intro-strategy</guid>
-      <description>자기소개서는 내가 가진 것을 늘어놓는 글이 아니라 회사가 찾는 것을 내 경험으로 증명하는 글입니다. 2013년부터 취업 강의에서 늘 하던 이야기와 문항별로 쓰는 순서를 정리했습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <title>최시준 소개 — 340개+ 공간을 만든 공간수익화 전문가</title>
+      <link>https://choisijun.com/about</link>
+      <guid isPermaLink="true">https://choisijun.com/about</guid>
+      <description>현대엔지니어링 자산관리팀에서 출발해 소셜팩토리, 두둠칫, 쏘플파티룸, 공백까지. 최시준의 이력과 타임라인, 일하는 원칙, 강의·대외활동을 정리했습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간대여 전문가 최시준 — 340개+ 공간을 직접 발굴·기획·디자인·운영</title>
+      <link>https://choisijun.com/space-rental</link>
+      <guid isPermaLink="true">https://choisijun.com/space-rental</guid>
+      <description>공간대여 한 분야에서 10년. 최시준은 매물 발굴과 부동산 검토부터 기획, 디자인, 오픈, 무인 운영, 확장까지 340개가 넘는 공간을 직접 만든 공간대여 전문가입니다. 파티룸·모임공간·게임파티룸·행사홀 등 8가지 유형의 기록과 판단기준을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>브랜드 — 쏘플파티룸·소셜팩토리·플레이션·공백 | 최시준</title>
+      <link>https://choisijun.com/brands</link>
+      <guid isPermaLink="true">https://choisijun.com/brands</guid>
+      <description>무인 파티룸 쏘플파티룸, 모임공간 소셜팩토리, 게임파티룸 플레이션, 공실개발 공백, 무인 디저트카페 밍글, 레스텔까지. 최시준이 직접 만들고 운영한 공간 브랜드입니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간 포트폴리오 — 전국 245개 공간·공실개발 38건 | 최시준</title>
+      <link>https://choisijun.com/portfolio</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio</guid>
+      <description>서울·경기·인천부터 충청·경상·전라까지 15개 시·도. 최시준이 기획·오픈·운영한 파티룸, 게임파티룸, 모임공간, 공유주거, F&amp;B, 행사홀 245개와 공실개발 프로젝트 38건을 지역·유형·브랜드별로 정리했습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>레퍼런스 — 공간개발·브랜드·강의·언론 기록 | 최시준</title>
+      <link>https://choisijun.com/references</link>
+      <guid isPermaLink="true">https://choisijun.com/references</guid>
+      <description>10년 넘게 340개가 넘는 공간을 만든 기록. 공간개발, 브랜드 런칭, 파트너십, 기업·대학 강의, 언론 보도까지 최시준의 레퍼런스를 연도별로 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>소셜팩토리 — 2015년 홍대에서 시작한 모임공간 | 최시준</title>
+      <link>https://choisijun.com/socialfactory</link>
+      <guid isPermaLink="true">https://choisijun.com/socialfactory</guid>
+      <description>소셜팩토리는 최시준이 2015년 홍대에서 처음 만든 모임공간 브랜드입니다. 신촌·합정·인천을 거쳐 2026년 건대에서 모임룸 5개, 24시간 코워킹, 독립사무실로 이어집니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>패밀리 사이트 — 쏘플파티룸·플레이션·소셜팩토리·메가스팟·밍글·공백·코어무드 | 최시준</title>
+      <link>https://choisijun.com/network</link>
+      <guid isPermaLink="true">https://choisijun.com/network</guid>
+      <description>최시준이 만들고 운영하는 공간과 서비스를 한곳에 모았습니다. 파티룸·게임파티룸·모임공간·대형 행사장·무인 디저트카페부터 공실개발·공간 브랜딩·상업용 부동산 중개까지, 필요한 곳을 바로 찾아가세요.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>서울 파티룸·모임공간 포트폴리오 144곳 — 홍대·신촌·건대·강남 | 최시준</title>
+      <link>https://choisijun.com/portfolio-seoul</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio-seoul</guid>
+      <description>최시준이 서울에서 기획·오픈·운영한 공간 144개. 홍대 50, 신촌 23, 건대 13, 강남 9, 사당 5, 신림 5 등 34개 지역의 파티룸, 테마 파티룸, 모임·교육 공간 기록과 공실개발 프로젝트 21건을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>경기 파티룸·모임공간 포트폴리오 48곳 — 수원·부천·평택·안양 | 최시준</title>
+      <link>https://choisijun.com/portfolio-gyeonggi</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio-gyeonggi</guid>
+      <description>최시준이 경기에서 기획·오픈·운영한 공간 48개. 수원 17, 부천 5, 평택 4, 안양 3, 미사 2, 분당 2 등 19개 지역의 파티룸, 게임파티룸, 게임·커뮤니티 기록과 공실개발 프로젝트 10건을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인천 파티룸·모임공간 포트폴리오 13곳 — 인천·강화도·부평·월미도 | 최시준</title>
+      <link>https://choisijun.com/portfolio-incheon</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio-incheon</guid>
+      <description>최시준이 인천에서 기획·오픈·운영한 공간 13개. 인천 6, 강화도 5, 부평 1, 월미도 1 등 4개 지역의 파티룸, 모임·교육 공간 기록을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>충청권 파티룸·모임공간 포트폴리오 19곳 — 천안·대전·청주 | 최시준</title>
+      <link>https://choisijun.com/portfolio-chungcheong</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio-chungcheong</guid>
+      <description>최시준이 충청권에서 기획·오픈·운영한 공간 19개. 천안 12, 대전 6, 청주 1 등 3개 지역의 파티룸 기록을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>경상권 파티룸·모임공간 포트폴리오 18곳 — 부산·경주·대구·구미 | 최시준</title>
+      <link>https://choisijun.com/portfolio-gyeongsang</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio-gyeongsang</guid>
+      <description>최시준이 경상권에서 기획·오픈·운영한 공간 18개. 부산 7, 경주 4, 대구 3, 구미 2, 울산 1, 진주 1 등 6개 지역의 파티룸 기록과 공실개발 프로젝트 3건을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>전라권 파티룸·모임공간 포트폴리오 3곳 — 광주·전주 | 최시준</title>
+      <link>https://choisijun.com/portfolio-jeolla</link>
+      <guid isPermaLink="true">https://choisijun.com/portfolio-jeolla</guid>
+      <description>최시준이 전라권에서 기획·오픈·운영한 공간 3개. 광주 2, 전주 1 등 2개 지역의 파티룸 기록과 공실개발 프로젝트 2건을 모았습니다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>자기소개서 쓰는 법, 관점부터 바꾸기 | 최시준</title>
+      <link>https://choisijun.com/insights/self-intro-strategy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/self-intro-strategy</guid>
+      <description>자기소개서는 내가 가진 것을 늘어놓는 글이 아니라 회사가 찾는 것을 내 경험으로 증명하는 글입니다. 2013년부터 취업 강의에서 늘 하던 이야기와 문항별로 쓰는 순서를 정리했습니다.</description>
+      <category>강연 · 교육</category>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -87,48 +178,6 @@
       <link>https://choisijun.com/glossary</link>
       <guid isPermaLink="true">https://choisijun.com/glossary</guid>
       <description>공실개발, 공간수익화, 비선호층, 마스터리스, 수익쉐어, 위탁운영, 목적형 공간, 무인공간, 예약제, SPMS, 가동률, 고정비 등 공간사업에서 쓰는 말을 최시준의 기준으로 풀었습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>서울 파티룸·모임공간 포트폴리오 144곳 — 홍대·신촌·건대·강남 | 최시준</title>
-      <link>https://choisijun.com/portfolio-seoul</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-seoul</guid>
-      <description>최시준이 서울에서 기획·오픈·운영한 공간 144개. 홍대 50, 신촌 23, 건대 13, 강남 9, 사당 5, 신림 5 등 34개 지역의 파티룸, 테마 파티룸, 모임·교육 공간 기록과 공실개발 프로젝트 21건을 모았습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>경기 파티룸·모임공간 포트폴리오 48곳 — 수원·부천·평택·안양 | 최시준</title>
-      <link>https://choisijun.com/portfolio-gyeonggi</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-gyeonggi</guid>
-      <description>최시준이 경기에서 기획·오픈·운영한 공간 48개. 수원 17, 부천 5, 평택 4, 안양 3, 미사 2, 분당 2 등 19개 지역의 파티룸, 게임파티룸, 게임·커뮤니티 기록과 공실개발 프로젝트 10건을 모았습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인천 파티룸·모임공간 포트폴리오 13곳 — 인천·강화도·부평·월미도 | 최시준</title>
-      <link>https://choisijun.com/portfolio-incheon</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-incheon</guid>
-      <description>최시준이 인천에서 기획·오픈·운영한 공간 13개. 인천 6, 강화도 5, 부평 1, 월미도 1 등 4개 지역의 파티룸, 모임·교육 공간 기록을 모았습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>충청권 파티룸·모임공간 포트폴리오 19곳 — 천안·대전·청주 | 최시준</title>
-      <link>https://choisijun.com/portfolio-chungcheong</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-chungcheong</guid>
-      <description>최시준이 충청권에서 기획·오픈·운영한 공간 19개. 천안 12, 대전 6, 청주 1 등 3개 지역의 파티룸 기록을 모았습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>경상권 파티룸·모임공간 포트폴리오 18곳 — 부산·경주·대구·구미 | 최시준</title>
-      <link>https://choisijun.com/portfolio-gyeongsang</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-gyeongsang</guid>
-      <description>최시준이 경상권에서 기획·오픈·운영한 공간 18개. 부산 7, 경주 4, 대구 3, 구미 2, 울산 1, 진주 1 등 6개 지역의 파티룸 기록과 공실개발 프로젝트 3건을 모았습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>전라권 파티룸·모임공간 포트폴리오 3곳 — 광주·전주 | 최시준</title>
-      <link>https://choisijun.com/portfolio-jeolla</link>
-      <guid isPermaLink="true">https://choisijun.com/portfolio-jeolla</guid>
-      <description>최시준이 전라권에서 기획·오픈·운영한 공간 3개. 광주 2, 전주 1 등 2개 지역의 파티룸 기록과 공실개발 프로젝트 2건을 모았습니다.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -253,58 +302,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/topic-building</guid>
       <description>통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.</description>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>무인공간 운영 가이드 — 예약 · 출입 · 정산 · 청소 시스템 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-unmanned</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-unmanned</guid>
-      <description>무인 파티룸과 무인 매장은 사람이 없는 사업이 아니라 프로세스가 있는 사업입니다. 예약·출입·정산·관리 네 가지 프로세스, 청소 기준, 리뷰 관리, 다점포 운영 시스템을 정리했습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간대여 · 상가 시장 분석 — 공실률, 파티룸 시장, 무인 매장 흐름 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-market</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-market</guid>
-      <description>상가 공실률과 투자수익률, 파티룸 시장의 변화, 무인 매장이 늘어나는 이유, 시간 단위로 쓰는 공간의 흐름. 공공 통계와 현장 경험으로 공간 시장을 읽습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>회사에 다니며 교육 회사를 맡았던 시간 — ㈜디와이브 | 최시준</title>
-      <link>https://choisijun.com/insights/dwyv-education-company</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/dwyv-education-company</guid>
-      <description>2013년 하반기 일곱 명이 꾸린 교육 기획 팀이 2014년 ㈜디와이브가 됐고, 저는 그해 8월 회사에 다니면서 대표이사를 맡았습니다. 교육·마케팅·플랫폼 세 갈래로 벌인 일이 2015년 첫 모임공간 소셜팩토리로 이어진 과정을 정리했습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실 매물, 임대료보다 보여 주는 방법부터 바꾸기 — 사진·평면도·용도 제안 | 최시준</title>
-      <link>https://choisijun.com/insights/vacancy-photos-and-listing</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/vacancy-photos-and-listing</guid>
-      <description>오래 비어 있는 상가는 임대료를 내리기 전에 매물을 보여 주는 방법부터 바꿔 볼 만합니다. 빈 공간 사진, 평면도, 용도 제안을 함께 붙일 때 보는 사람의 질문이 어떻게 달라지는지 정리했습니다.</description>
-      <category>공실개발</category>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간 사업의 다음 10년, 소유보다 운영이 가치를 정합니다 | 최시준</title>
-      <link>https://choisijun.com/insights/next-ten-years-of-space</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/next-ten-years-of-space</guid>
-      <description>앞으로 10년, 공간의 가치는 누가 가졌느냐보다 누가 어떻게 채우고 운영하느냐에서 정해진다고 봅니다. 340개가 넘는 공간을 운영하며 본 흐름과, 시스템과 AI가 맡을 일, 사람이 끝까지 맡아야 할 일을 정리했습니다.</description>
-      <category>생각</category>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간 사업의 원칙 — 최시준의 생각과 판단 기준 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-thinking</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-thinking</guid>
-      <description>수익모델보다 비용구조, 지나간 일보다 지금 할 일, 오래 사랑받는 브랜드. 10년 동안 공간을 만들고 운영하며 정리한 판단 기준과 생각을 모았습니다.</description>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

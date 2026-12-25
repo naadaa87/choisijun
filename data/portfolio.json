@@ -270,7 +270,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "hongdae-gameplex",
+   "photoAlt": "양쪽으로 게이밍 PC 좌석이 놓인 게임파티룸"
   },
   {
    "id": "CSJ-FLD-052",
@@ -832,7 +834,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "hongdae-orange-county-terrace",
+   "photoAlt": "천막과 긴 테이블, 바비큐 그릴이 있는 야간 테라스"
   },
   {
    "id": "CSJ-PH-00109",
@@ -1293,7 +1297,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "sinchon-restel",
+   "photoAlt": "한옥풍 좌식 공간과 타원형 테이블이 있는 파티룸"
   },
   {
    "id": "CSJ-FLD-077",
@@ -1413,7 +1419,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "sinchon-urban-holy",
+   "photoAlt": "긴 테이블과 프로젝터 스크린이 있는 모임 공간"
   },
   {
    "id": "CSJ-FLD-058",
@@ -1773,7 +1781,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "kondae-catchball",
+   "photoAlt": "분홍색 바 카운터가 있는 파티룸"
   },
   {
    "id": "CSJ-PH-00118",
@@ -2552,7 +2562,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "seonyudo-rooftop",
+   "photoAlt": "큰 창과 긴 원목 테이블, 화분이 있는 루프탑 층 실내 공간"
   },
   {
    "id": "CSJ-FLD-061",
@@ -2674,7 +2686,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "sindorim-gongganseoga-terrace",
+   "photoAlt": "인조잔디 위에 야외 테이블과 전구 조명이 있는 테라스"
   },
   {
    "id": "CSJ-PH-00033",
@@ -2916,7 +2930,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "guro-urban-island",
+   "photoAlt": "검은 가죽 소파와 유리 테이블, TV가 있는 파티룸 라운지"
   },
   {
    "id": "CSJ-PC-S04",
@@ -2967,7 +2983,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "kkachisan-happy-hour",
+   "photoAlt": "곡선형 크림색 소파와 대형 스크린이 있는 파티룸"
   },
   {
    "id": "CSJ-FLD-086",
@@ -3255,7 +3273,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "cheonho-desert-fox",
+   "photoAlt": "베이지톤 라운지 소파와 식사 테이블이 있는 파티룸"
   },
   {
    "id": "CSJ-FLD-084",
@@ -3306,7 +3326,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "hyehwa-naksan-parador",
+   "photoAlt": "흰 벽돌벽과 밝은 소파, 원목 테이블이 있는 파티룸"
   },
   {
    "id": "CSJ-MJ-001",
@@ -3428,7 +3450,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "suwon-byeolbit",
+   "photoAlt": "갈색 가죽 소파 라운지와 아치 너머 실내 캠핑 공간"
   },
   {
    "id": "CSJ-PC-S29",
@@ -3526,7 +3550,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "ingye-gameplex",
+   "photoAlt": "포켓볼대와 게이밍 PC, 복층 계단이 있는 게임파티룸"
   },
   {
    "id": "CSJ-PC-S33",
@@ -3578,7 +3604,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "ingye-gameplex-premium-3",
+   "photoAlt": "홀덤 테이블과 소파, PC 좌석이 있는 넓은 게임파티룸"
   },
   {
    "id": "CSJ-PC-S35",
@@ -4054,7 +4082,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "bundang-dalbit-garden",
+   "photoAlt": "긴 테이블 두 개와 미러볼이 있는 밝은 파티룸"
   },
   {
    "id": "CSJ-SP-001",
@@ -4250,7 +4280,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "namyangju-beautiful-moment",
+   "photoAlt": "아치형 벽과 흰 테이블, 회색 소파가 있는 밝은 파티룸"
   },
   {
    "id": "CSJ-PH-00071",
@@ -4300,7 +4332,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "dongtan-daily-garden",
+   "photoAlt": "남색 소파와 원목 식탁, 주방이 한눈에 보이는 파티룸"
   },
   {
    "id": "CSJ-FLD-020",
@@ -4622,7 +4656,9 @@
    "tags": [],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "bupyeong-partyroom-game",
+   "photoAlt": "소파와 원목 테이블, 대형 TV가 있는 거실형 파티룸"
   },
   {
    "id": "CSJ-PC-S40",
@@ -4648,7 +4684,9 @@
    ],
    "desc": "",
    "rooms": null,
-   "spaces": 1
+   "spaces": 1,
+   "photo": "wolmido-ocean-terrace",
+   "photoAlt": "통창 너머로 바다와 테라스가 보이는 파티룸 라운지, 파란 소파"
   },
   {
    "id": "CSJ-FLD-050",
