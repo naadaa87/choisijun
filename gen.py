@@ -154,7 +154,7 @@ PAGES = [
     dict(key="brands", file="brands.html", nav="브랜드", crumb="브랜드", schema="CollectionPage",
          title="브랜드 — 쏘플파티룸·소셜팩토리·플레이션·공백 | 최시준",
          desc="무인 파티룸 쏘플파티룸, 모임공간 소셜팩토리, 게임파티룸 플레이션, 공실개발 공백, 무인 디저트카페 밍글, 레스텔까지. 최시준이 직접 만들고 운영한 공간 브랜드입니다.",
-         keywords=f"{BASE_KEYWORDS}, 소셜팩토리, 플레이션, 공백, 밍글, 레스텔, 잭슨빌피자, SPMS"),
+         keywords=f"{BASE_KEYWORDS}, 소셜팩토리, 플레이션, 공백, 밍글, 레스텔, SPMS"),
     dict(key="community", file="community.html", nav="커뮤니티", crumb="커뮤니티", schema="WebPage",
          title="커뮤니티 — 건물주·중개사·창업자 제휴 라운지 | 최시준",
          desc="건물주, 부동산 중개사, 브랜드, 예비 창업자가 제휴를 제안하고 질문을 나누는 게시판입니다. 공실·공간사업 이야기를 남겨주세요.",
@@ -448,7 +448,7 @@ TOPICS = [
          desc="통건물 공실을 층별 포트폴리오로 채우는 법, 마스터리스(통임차) 구조, 1층이 건물 전체에 미치는 영향까지. 건물주가 알아 두면 좋은 건물 기획의 기준을 정리했습니다.",
          keywords="건물 기획, 통건물 공실, 마스터리스, 통임차, 통임대 건물, 건물 밸류업, 1층 상가 업종, 층별 공간 기획",
          intro=["건물 기획은 층 하나가 아니라 건물 전체를 한 번에 보는 일입니다. 1층에 무엇이 들어오느냐에 따라 위층 손님이 지나가는 길이 달라지고, 층마다 다른 수요를 두면 한 업종의 경기에 건물 전체가 흔들리지 않습니다.",
-                "건물주와 일할 때는 컨설팅, 위탁운영, 마스터리스, 수익쉐어 네 가지 구조 가운데 건물 상황에 맞는 방식을 고릅니다. 건물을 통째로 임차해 개발하고 운영하는 마스터리스는 TGRZ SPACE에서 하고 있습니다.",
+                "건물주와 일할 때는 컨설팅, 위탁운영, 마스터리스, 수익쉐어 네 가지 구조 가운데 건물 상황에 맞는 방식을 고릅니다. 마스터리스는 저희가 건물을 통째로 임차해 개발하고 운영하는 방식입니다.",
                 "아래 글에서 통건물 공실을 포트폴리오로 보는 법, 마스터리스 계약에서 확인할 것, 1층 기획의 기준을 차례로 정리했습니다."],
          pin=["whole-building-portfolio", "master-lease-basics", "first-floor-sets-the-building"],
          extra=["landlord-four-structures", "restoration-scope", "kondae-day-in-one-building", "ref-vacancy-projects-38"],
@@ -1670,11 +1670,6 @@ NETWORK = [
     dict(tier="more", key="guspace", group="m-build", name="지유공간개발", en="GU SPACE", url="https://guspace.kr", mark="GU", color="#35506B",
          kind="건물 관리 · 공실 관리", line="건물은 시스템으로 관리하고, 공실은 끝까지 맡아 해결하는 건물 관리 회사입니다.",
          facts=[], uses=["owner", "vacancy"], internal=None, anchor="건물 관리·공실 관리 지유공간개발"),
-    dict(tier="more", key="tgrz", group="m-build", name="TGRZ SPACE", en="TGRZ SPACE", url="https://tgrzspace.pages.dev/", mark="TG", color="#3B3B3B",
-         kind="통건물 마스터리스", line="건물 전체를 임차해 개발·운영하는 통건물 전담 브랜드. 임대인은 공실 걱정 없이 임대수익을 받습니다.",
-         facts=["통건물 마스터리스", "층별 개발 · 운영"],
-         uses=["owner", "vacancy"], internal=None,
-         anchor="통건물 마스터리스 TGRZ SPACE"),
     dict(tier="more", key="blankspaceindex", group="m-build", name="BLANK SPACE INDEX", en="BLANK SPACE INDEX", url="https://blankspaceindex.pages.dev", mark="BX", color="#111111",
          kind="공간 가치 진단 지수", line="주소 하나로 공간·상업용 부동산의 가치를 진단하고, 왜 그런지와 무엇을 해야 하는지까지 짚어 주는 평가 체계입니다.",
          facts=[], uses=["vacancy", "property"], internal=None, anchor="공간·상업용 부동산 가치 진단 BLANK SPACE INDEX"),
@@ -1746,7 +1741,7 @@ NETWORK_USES = [
     ("office", "코워킹 · 1인 사무실", ["socialfactory"]),
     ("cafe", "카페 · 동네 모임 · 언어교환", ["mingle"]),
     ("rest", "혼자 쉬기 · 휴식", ["restel", "honplace", "hantang", "pvit"]),
-    ("vacancy", "상가 · 건물 공실 해결", ["gongbaek", "guspace", "tgrz", "orbis", "blankspaceindex", "proppeer"]),
+    ("vacancy", "상가 · 건물 공실 해결", ["gongbaek", "guspace", "orbis", "blankspaceindex", "proppeer"]),
     ("property", "빌딩 · 상가 매매 · 임대", ["orbis", "proppeer", "blankspaceindex"]),
     ("interior", "매장 브랜딩 · 인테리어 · 셀프시공", ["coremood", "seuseurolab"]),
     ("exit", "매장 정리 · 퇴거 · 원상복구", ["wonsangtaero", "orbis"]),
@@ -1759,7 +1754,7 @@ NETWORK_USES = [
 # 글 주제별로 함께 보여줄 사이트
 NETWORK_BY_CATEGORY = {
     '공실개발': ["gongbaek", "orbis", "coremood"],
-    '건물 기획': ["gongbaek", "tgrz", "megaspot"],
+    '건물 기획': ["gongbaek", "orbis", "megaspot"],
     '창업': ["coremood", "ssople", "orbis"],
     '무인 운영': ["ssople", "mingle", "playtion"],
     '생각': ["ssople", "socialfactory", "gongbaek"],
@@ -2058,6 +2053,8 @@ TOKENS['NETWORK_PICK_SPACE'] = network_pick(["ssople", "playtion", "socialfactor
 
 # 방문 통계에 예전부터 쓰던 이름 — 지난 기록과 이어지도록 그대로 둔다
 FAMILY_LABEL_KEEP = {'hellomingle.kr': '헬로밍글', 'vacancy.co.kr': '공실개발', 'orbis-estate.com': '오르비스'}
+# 화면에는 보이지 않지만 관리자 통계에서는 계속 구분하는 사이트 (host, 이름, 이 host 앞에 넣기)
+FAMILY_STATS_ONLY = [('tgrzspace.pages.dev', 'TGRZ SPACE', 'blankspaceindex.pages.dev')]
 
 
 def build_family_sync():
@@ -2070,8 +2067,12 @@ def build_family_sync():
         h = re.sub(r'^https?://(www\.)?', '', n['url']).split('/')[0].lower()
         if h not in [x for x, _ in hosts]:
             hosts.append((h, FAMILY_LABEL_KEEP.get(h, n['name'])))
+    stat_hosts = list(hosts)
+    for h, l, before in FAMILY_STATS_ONLY:
+        at = next((i for i, (x, _) in enumerate(stat_hosts) if x == before), len(stat_hosts))
+        stat_hosts.insert(at, (h, l))
     js = ('/* gen.py 가 패밀리 사이트 목록(NETWORK)에서 만든 파일입니다. 직접 고치지 말고 gen.py 를 고친 뒤 다시 만드세요. */\n'
-          'export const FAMILY_SITES = [\n' + ''.join(f"  ['{h}', '{l}'],\n" for h, l in hosts) + '];\n')
+          'export const FAMILY_SITES = [\n' + ''.join(f"  ['{h}', '{l}'],\n" for h, l in stat_hosts) + '];\n')
     with io.open(os.path.join('functions', '_lib', 'family.js'), 'w', encoding='utf-8') as f:
         f.write(js)
     rx = '|'.join(re.escape(h).replace('\\-', '-') for h, _ in hosts)
@@ -2376,9 +2377,9 @@ def indexable():
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
     'home': '2026-12-27', 'about': '2026-12-27', 'space-rental': '2026-12-27', 'brands': '2026-12-27', 'community': '2026-12-23', 'books': '2026-10-11',
-    'cases': '2026-10-11', 'services': '2026-12-04', 'portfolio': '2026-12-26', 'references': '2026-12-27',
+    'cases': '2026-10-11', 'services': '2026-12-27', 'portfolio': '2026-12-26', 'references': '2026-12-27',
     'media': '2026-12-27', 'contact': '2026-10-26', 'socialfactory': '2026-12-26', 'insights': '2026-10-11',
-    'faq': '2026-12-24', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-12-26',
+    'faq': '2026-12-27', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-12-27',
     'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-12-27', 'mediakit': '2026-12-27',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')

@@ -551,7 +551,7 @@ const Track = (function trackModule() {
   window.addEventListener('pageshow', (e) => { if (e.persisted) { touchSession(false); start(); } });
 
   /* 클릭: 링크·버튼의 종류와 이름 */
-  const FAMILY = /(^|\.)(ssople\.com|megaspot\.kr|socialfactory\.co\.kr|vacancy\.co\.kr|orbis-estate\.com|coremood\.kr|playtion\.kr|hellomingle\.kr|restel\.kr|pvit\.kr|mezzanine\.life|honplace\.com|todaypartyroom\.pages\.dev|bagstop\.pages\.dev|seuseurolab\.com|guspace\.kr|tgrzspace\.pages\.dev|blankspaceindex\.pages\.dev|wonsangtaero\.pages\.dev|proppeer\.pages\.dev|ksba-web\.pages\.dev|passionstore\.kr|myworks\.ai\.kr|factanddo\.com|mychallenge\.kr|bfconsulting\.pages\.dev|yeongyeoljeom\.pages\.dev|myeonmyeon\.com|bareunbp\.com|rulerule\.kr|hantang\.kr|yeodeol\.kr|yuntoworld\.pages\.dev|fleating-web\.pages\.dev|mongcrew\.pages\.dev)$/i;
+  const FAMILY = /(^|\.)(ssople\.com|megaspot\.kr|socialfactory\.co\.kr|vacancy\.co\.kr|orbis-estate\.com|coremood\.kr|playtion\.kr|hellomingle\.kr|restel\.kr|pvit\.kr|mezzanine\.life|honplace\.com|todaypartyroom\.pages\.dev|bagstop\.pages\.dev|seuseurolab\.com|guspace\.kr|blankspaceindex\.pages\.dev|wonsangtaero\.pages\.dev|proppeer\.pages\.dev|ksba-web\.pages\.dev|passionstore\.kr|myworks\.ai\.kr|factanddo\.com|mychallenge\.kr|bfconsulting\.pages\.dev|yeongyeoljeom\.pages\.dev|myeonmyeon\.com|bareunbp\.com|rulerule\.kr|hantang\.kr|yeodeol\.kr|yuntoworld\.pages\.dev|fleating-web\.pages\.dev|mongcrew\.pages\.dev)$/i;
   const SNS = /(^|\.)(instagram\.com|threads\.(net|com)|youtube\.com|youtu\.be|facebook\.com|linkedin\.com|blog\.naver\.com|brunch\.co\.kr|x\.com|twitter\.com)$/i;
   const labelOf = (el) => (el.getAttribute('data-track') || el.getAttribute('aria-label') || el.textContent || el.getAttribute('title') || '')
     .replace(/\s+/g, ' ').trim().slice(0, 60);
@@ -1758,7 +1758,7 @@ const SEED_REFS = [
   { id: 'r-06', year: '2020', category: '언론·미디어', title: '시사뉴스 — 직영점 50개 돌파 보도', desc: '"파티룸 창업 유행 선도" — 직영 중심 확장이 언론에 보도.', link: 'http://www.sisa-news.com/news/article.html?no=125421' },
   { id: 'r-07', year: '2020', category: '파트너십',   title: 'SPMS(공간관리시스템) 고도화', desc: '예약·출입·정산·CS를 통합 관리하는 자체 시스템 구축 — 전국 무인운영의 기반.', link: '' },
   { id: 'r-08', year: '2020', category: '강의·교육',  title: '파티룸 창업 설명회 — 신촌 · 강남', desc: '공간대여 창업을 주제로 한 오프라인 창업 설명회를 신촌·강남에서 개최, 성황리 종료.', link: '' },
-  { id: 'r-09', year: '2023', category: '공간개발',   title: '쏘플파티룸 100호점 돌파 — 4년 만에 전국 확장', desc: '2018년 홍대 1호점 이후 서울·경기·부산·대구·광주 등 전국으로 확장. 2023년 1월 언론 보도.', link: 'https://thevc.kr/socialfamily' },
+  { id: 'r-09', year: '2023', category: '공간개발',   title: '쏘플파티룸 100호점 돌파 — 4년 만에 전국 확장', desc: '2018년 홍대 1호점 이후 서울·경기·부산·대구·광주 등 전국으로 확장. 2023년 1월 언론 보도.', link: '' },
   { id: 'r-10', year: '2022', category: '브랜드',     title: '공백 — 공실솔루션 브랜드 런칭', desc: '장기 공실·비선호 공간을 진단하고 수익공간으로 개발하는 공실개발 서비스 시작.', link: '' },
   { id: 'r-11', year: '2023', category: '브랜드',     title: '밍글 — 무인 디저트 카페 런칭', desc: '국내 최초 콘셉트의 무인 디저트 카페. 인건비 없는 F&B 운영구조 실험.', link: '' },
   { id: 'r-12', year: '2023', category: '브랜드',     title: '레스텔 — 도심 웰니스 스테이 런칭', desc: 'REST+HOTEL. 동양적 무드의 휴식 특화 스테이 공간(신촌).', link: '' },
@@ -1773,7 +1773,6 @@ const SEED_REFS = [
   { id: 'r-22', year: '2015~', category: '언론·미디어', title: 'KBS 9시뉴스 · JTBC · 중국 CCTV · MBC 다큐 출연', desc: '청년 창업, 퇴사 트렌드, 공간 비즈니스를 주제로 한 방송 인터뷰·보도. EBS, 매경이코노미 등 지면 다수.', link: '/media' },
   { id: 'r-23', year: '2016~', category: '파트너십',   title: '한국스타트업협회 위원장 · 청년허브 심사위원', desc: '청년허브 공간지원 심사위원, 로컬크리에이터 평가위원, (사)한국마케팅협회 이사, (재)한국교육문화재단 교육문화연구소장 등 위촉·심사 활동.', link: '' },
   { id: 'r-24', year: '2026', category: '브랜드',     title: '공백 — 공실개발 플랫폼 vacancy.co.kr 오픈', desc: '공실 진단부터 수익공간 개발까지, 공실 솔루션 전용 사이트 구축·공개.', link: 'https://vacancy.co.kr/' },
-  { id: 'r-25', year: '2026', category: '공간개발',   title: 'TGRZ SPACE — 통건물 마스터리스 사업 런칭', desc: '건물 전체를 임차·개발·운영하는 통건물 전담 브랜드와 사이트 공개.', link: 'https://tgrzspace.pages.dev/' },
   { id: 'r-26', year: '2026', category: '파트너십',   title: '오르비스중개법인 — 부동산 중개 파트너 운영', desc: '빌딩·상가·오피스의 매매와 임대차, 상권분석 기반 점포개발과 매각 전략을 다루는 중개법인 사이트 공개.', link: 'https://orbis-estate.com' },
   { id: 'r-27', year: '2026', category: '브랜드',     title: '개인 브랜드 허브 choisijun.com 구축', desc: '사례·포트폴리오·레퍼런스·미디어·커뮤니티·전자책을 한곳에 모은 공식 홈페이지.', link: '/' },
   { id: 'r-28', year: '2026', category: '강의·교육',  title: "전자책 시리즈 2종 기획 — '공실은 자산이다' 외", desc: "'예약되는 공간'까지 — 340개+ 공간의 판단기준을 담은 전자책 시리즈 준비.", link: '/books' },

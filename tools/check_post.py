@@ -82,7 +82,7 @@ WARN_TERMS = [
     (r"추정|것으로\s*보입니다|것\s*같습니다", "흐린 표현"),
 ]
 ALLOWED_EXT = ("choisijun.com", "ssople.com", "playtion.kr", "socialfactory.co.kr", "megaspot.kr", "hellomingle.kr",
-               "vacancy.co.kr", "coremood.kr", "orbis-estate.com", "tgrzspace.pages.dev", "yeodeol.kr",
+               "vacancy.co.kr", "coremood.kr", "orbis-estate.com", "yeodeol.kr",
                "myworks.ai.kr", "go.kr", "or.kr", "reb.or.kr", "kostat.go.kr", "threads.com", "instagram.com")
 
 

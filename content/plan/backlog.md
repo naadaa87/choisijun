@@ -202,8 +202,6 @@
   근거: 컨셉·브랜드 개발, 설계·시공 직접 관리, 촬영·오픈 마케팅 연계. https://coremood.kr
 - [ ] `orbis-brokerage-planning` 중개와 기획을 같이 보는 이유 — 오르비스중개법인 · 사업 이야기
   근거: 빌딩·상가·오피스 중개, 상권분석·점포개발, 건물 1차 진단. https://orbis-estate.com
-- [ ] `tgrz-whole-building` 통건물을 맡는다는 것 — TGRZ SPACE · 사업 이야기
-  근거: 통건물 마스터리스, 층별 개발·운영. 특정 건물·거래·투자 내용 쓰지 않음. https://tgrzspace.pages.dev/
 - [ ] `ai-agents-at-work` AI 에이전트 13종과 일하는 방식 · 사업 이야기
   근거: 소개 페이지 'AI 에이전트 13종'. 역할 예: 문의 분류·답변 초안, 리뷰 모니터링, 공실 매물 1차 검토, 상권 1차 검토, 강의 설계, 주간 브리핑
 - [ ] `myworks-solo-business` 혼자 일하는 사람을 위한 업무 시스템, 마이웍스 · 사업 이야기

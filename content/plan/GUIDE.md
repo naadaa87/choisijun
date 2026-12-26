@@ -106,7 +106,7 @@ related: 이미 있는 글 slug 2~3개, 쉼표로
 ## 5. 써도 되는 이름 (공개된 것)
 
 - 회사·본인: 최시준, ㈜블랭크, 현대엔지니어링·현대엠코 자산관리팀(첫 직장), 중앙대학교 경영학
-- 공간·서비스 (공식 주소): 쏘플파티룸 https://ssople.com · 플레이션 https://playtion.kr · 소셜팩토리 https://socialfactory.co.kr · 메가스팟 https://megaspot.kr · 밍글 https://hellomingle.kr · 공백 공간백서 https://vacancy.co.kr · 코어무드 https://coremood.kr · 오르비스중개법인 https://orbis-estate.com · TGRZ SPACE https://tgrzspace.pages.dev/ · 여덟글자 https://yeodeol.kr · 마이웍스 https://myworkspro.pages.dev/
+- 공간·서비스 (공식 주소): 쏘플파티룸 https://ssople.com · 플레이션 https://playtion.kr · 소셜팩토리 https://socialfactory.co.kr · 메가스팟 https://megaspot.kr · 밍글 https://hellomingle.kr · 공백 공간백서 https://vacancy.co.kr · 코어무드 https://coremood.kr · 오르비스중개법인 https://orbis-estate.com · 여덟글자 https://yeodeol.kr · 마이웍스 https://myworkspro.pages.dev/
 - 그 밖의 공개 브랜드: 레스텔(스테이), SPMS(자체 운영 시스템), 메이저리그 멘토링(진로교육), 두둠칫(2017년 함께 운영한 파티룸 브랜드 — 이름까지만)
 - 지나온 활동: ASE Project, (사)청년we함 청춘문화연구소, 중앙대 경영경제대학 졸업생 멘토단 CAU HON, 아웃테이블(OUTABLE), ㈜디와이브(WYV), 에이블컬리지, 프라이머 배치 15기, TEDxCAU, 공군 중앙관리단 예산회계처, CAU Campus CEO, 크라제버거 '마이버거', 교학사 영어교과서
 - 약력의 원본은 `data/career.json` 입니다(소개 페이지에 그대로 나옵니다). 경력·위촉·수상·강의 기록은 여기 있는 표기를 따릅니다.
@@ -125,7 +125,7 @@ related: 이미 있는 글 slug 2~3개, 쉼표로
 - 2020 자체 운영 시스템 SPMS 고도화 (예약·정산·운영 통합 관리)
 - 2022 공실개발 브랜드 공백 시작
 - 2023.1 쏘플파티룸 100호점 돌파 보도 (홍대 1호점 이후 4년 만), 서울·경기·부산·대구·광주 등 전국. 밍글·레스텔로 모델 확장
-- 지금: ㈜블랭크 대표 · 쏘플파티룸 대표. 전국 120여 개 공간, 연간 20만여 명 방문. 공백(공실개발), TGRZ SPACE(통건물 마스터리스), 오르비스중개법인, 코어무드. AI 에이전트 13종과 업무 시스템 마이웍스
+- 지금: ㈜블랭크 대표 · 쏘플파티룸 대표. 전국 120여 개 공간, 연간 20만여 명 방문. 공백(공실개발), 오르비스중개법인, 코어무드. AI 에이전트 13종과 업무 시스템 마이웍스
 - 2026 건대입구 한 건물: 4층 소셜팩토리(모임룸 5개 15~40명, 24시간 코워킹 50석, 독립사무실 4실), 2층 메가스팟(1호점 190평 최대 200명, 2호점 400평 최대 500명, 200인치 빔프로젝터·음향), 1층 밍글(24시간 무인 디저트카페, 30평)과 플레이션(게임파티룸 — PC·PS5·스위치·노래방, 2~30인 단독, 캡슐토이 600대 규모 가챠샵)
 - 다른 사례: 천안 한 건물 7·9층 호실을 객실형 파티룸 11실로, 홍대 한 건물 1~5층에 콘셉트가 다른 파티룸 6곳
 - 강의: 대학 30곳+, 기업·기관 50곳+, 진로교육 약 160개교 · 13만 명 내외, 제5회 TEDxCAU 연사('非hind', 주제 '공감'), 언론: KBS 9시뉴스·JTBC·MBC 다큐스페셜('대학 5학년')·EBS·CCTV
