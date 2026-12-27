@@ -39,7 +39,7 @@
 - [x] 2026-12-23 `restoration-scope` [SEO] 원상복구 범위, 계약할 때 정해 두면 덜 다툽니다 · 공실개발
   각도: 검색어 '원상복구 범위', '상가 원상복구'. 입주 기록·계약 문구·퇴거 순서. 패밀리 사이트 원상태로(공식 주소) 연결. 법률 판단은 전문가 확인으로 맺기
 - [x] 2026-12-24 `rent-free-basics` [SEO] 렌트프리란 — 기간을 정하는 기준과 계약서에 적을 것 · 공실개발
-- [ ] `officetel-vacancy-use` [SEO] 오피스텔·지식산업센터 호실 공실, 임대 말고 쓸 수 있는 방법 · 공실개발
+- [x] 2026-12-28 `officetel-vacancy-use` [SEO] 오피스텔·지식산업센터 호실 공실, 임대 말고 쓸 수 있는 방법 · 공실개발
   각도: 건축물 용도와 관리규약이 먼저, 가능한 용도와 안 되는 용도. 근거: /insights/room-type-from-office-units, /insights/before-change-of-use. 법령 세부는 전문가 확인으로 맺기
 - [ ] `vacancy-cost-calculation` [SEO] 공실 손실 계산법 — 한 달 비어 있을 때 실제로 나가는 돈 · 공실개발
   각도: 항목과 계산 순서만(금액 예시는 쓰지 않음). 근거: /insights/vacancy-hidden-costs, 용어 사전 실질임대료
