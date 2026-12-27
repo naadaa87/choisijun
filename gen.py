@@ -567,7 +567,8 @@ def page_url(fname):
 # ------------------------------------------------------------------
 PERSON_ID = f"{DOMAIN}/#person"
 WEBSITE_ID = f"{DOMAIN}/#website"
-BLANK_ID = f"{DOMAIN}/#blank"
+BLANK_URL = "https://blankgroup.kr"          # 주식회사 블랭크 공식 홈페이지
+BLANK_ID = f"{BLANK_URL}/#org"              # 회사 홈페이지의 구조화 데이터와 같은 식별자
 
 PERSON = {
     "@type": "Person", "@id": PERSON_ID,
@@ -585,21 +586,22 @@ PERSON = {
     "hasOccupation": {"@type": "Occupation", "name": "공간수익화 · 공실개발 컨설턴트",
                       "occupationLocation": {"@type": "Country", "name": "대한민국"},
                       "skills": "공실 진단, 매물 발굴·검토, 공간대여 기획, 공간 기획, 무인 운영 설계, 건물 기획, 창업 교육"},
-    "sameAs": ["https://www.threads.com/@sijun.choi", "https://www.instagram.com/sijun.choi", "https://blog.naver.com/runactivator"],
+    "sameAs": ["https://www.threads.com/@sijun.choi", "https://www.instagram.com/sijun.choi", "https://blog.naver.com/runactivator", f"{BLANK_URL}/ceo/"],
     "brand": [{"@type": "Brand", "name": n, "url": u} for n, u in [
         ("쏘플파티룸", "https://ssople.com"), ("플레이션", "https://playtion.kr"), ("소셜팩토리", "https://socialfactory.co.kr"),
         ("메가스팟", "https://megaspot.kr"), ("밍글", "https://hellomingle.kr"), ("공백", "https://vacancy.co.kr"),
         ("코어무드", "https://coremood.kr"), ("오르비스중개법인", "https://orbis-estate.com"), ("여덟글자", "https://yeodeol.kr")]],
 }
 BLANK = {
-    "@type": "Organization", "@id": BLANK_ID, "name": "㈜블랭크", "alternateName": "BLANK",
+    "@type": "Organization", "@id": BLANK_ID, "name": "㈜블랭크", "legalName": "주식회사 블랭크", "alternateName": ["블랭크", "BLANK"], "url": f"{BLANK_URL}/",
     "founder": {"@id": PERSON_ID},
     "description": "비어 있는 공간을 수익공간으로 바꾸는 회사. 공실개발, 공간 운영, 상업용 부동산 중개, 공간 브랜딩·인테리어를 함께 한다.",
     "brand": [{"@type": "Brand", "name": n, **({"url": u} if u else {})} for n, u in [
         ("쏘플파티룸", "https://ssople.com"), ("공백", "https://vacancy.co.kr"), ("플레이션", "https://playtion.kr"),
         ("소셜팩토리", "https://socialfactory.co.kr"), ("메가스팟", "https://megaspot.kr"), ("밍글", "https://hellomingle.kr"),
-        ("오르비스중개법인", "https://orbis-estate.com"), ("코어무드", "https://coremood.kr"), ("레스텔", "https://restel.kr")]],
-    "sameAs": ["https://ssople.com", "https://vacancy.co.kr/", "https://www.instagram.com/ssople_partyroom/"],
+        ("오르비스중개법인", "https://orbis-estate.com"), ("코어무드", "https://coremood.kr"), ("레스텔", "https://restel.kr"),
+        ("BLANK SPACE INDEX", "https://blankspaceindex.com"), ("블랭크 파트너스", "https://blankpartners.kr")]],
+    "sameAs": ["https://vacancy.co.kr/about", "https://blankpartners.kr/about", "https://blankspaceindex.com/company/"],
 }
 WEBSITE = {
     "@type": "WebSite", "@id": WEBSITE_ID, "url": f"{DOMAIN}/",
@@ -1667,10 +1669,13 @@ NETWORK = [
     dict(tier="more", key="seuseurolab", group="m-build", name="스스로연구소", en="SEUSEURO LAB", url="https://seuseurolab.com", mark="SL", color="#4A7C59",
          kind="상업공간 셀프시공", line="가게 공사를 직접 할 일과 맡길 일로 나눠 주는 셀프시공 연구소입니다.",
          facts=[], uses=["interior", "startup"], internal=None, anchor="상업공간 셀프시공 스스로연구소"),
+    dict(tier="more", key="blank", group="m-build", name="블랭크", en="BLANK", url="https://blankgroup.kr", mark="BL", color="#0B2138",
+         kind="㈜블랭크 공식 홈페이지", line="상가·건물 공실을 진단하고 공간을 기획·시공해 직접 운영하는 ㈜블랭크의 회사 홈페이지입니다. 사업 영역과 포트폴리오를 볼 수 있습니다.",
+         facts=[], uses=["vacancy", "owner"], internal=None, anchor="주식회사 블랭크 공식 홈페이지"),
     dict(tier="more", key="guspace", group="m-build", name="지유공간개발", en="GU SPACE", url="https://guspace.kr", mark="GU", color="#35506B",
          kind="건물 관리 · 공실 관리", line="건물은 시스템으로 관리하고, 공실은 끝까지 맡아 해결하는 건물 관리 회사입니다.",
          facts=[], uses=["owner", "vacancy"], internal=None, anchor="건물 관리·공실 관리 지유공간개발"),
-    dict(tier="more", key="blankspaceindex", group="m-build", name="BLANK SPACE INDEX", en="BLANK SPACE INDEX", url="https://blankspaceindex.pages.dev", mark="BX", color="#111111",
+    dict(tier="more", key="blankspaceindex", group="m-build", name="BLANK SPACE INDEX", en="BLANK SPACE INDEX", url="https://blankspaceindex.com", mark="BX", color="#111111",
          kind="공간 가치 진단 지수", line="주소 하나로 공간·상업용 부동산의 가치를 진단하고, 왜 그런지와 무엇을 해야 하는지까지 짚어 주는 평가 체계입니다.",
          facts=[], uses=["vacancy", "property"], internal=None, anchor="공간·상업용 부동산 가치 진단 BLANK SPACE INDEX"),
     dict(tier="more", key="wonsangtaero", group="m-build", name="원상태로", en="WONSANGTAERO", url="https://wonsangtaero.pages.dev", mark="원상", color="#5D6D7E",
@@ -1682,6 +1687,9 @@ NETWORK = [
     dict(tier="more", key="ksba", group="m-build", name="한국공간비즈니스협회", en="KSBA", url="https://ksba-web.pages.dev", mark="KS", color="#1E3A5F", stage="설립 준비",
          kind="공간산업 협회", line="공간대여·공실개발 산업의 표준과 품질인증, 교육, 회원사 거래 생태계를 만들기 위해 설립을 준비하는 단체입니다.",
          facts=[], uses=["startup"], internal=None, anchor="한국공간비즈니스협회 KSBA"),
+    dict(tier="more", key="blankpartners", group="m-work", name="블랭크 파트너스", en="BLANK PARTNERS", url="https://blankpartners.kr", mark="BP", color="#1D4ED8",
+         kind="사업 파트너 모집", line="㈜블랭크의 공간·플랫폼 사업을 함께 운영하거나, 자기 사업을 함께 키울 파트너를 모집합니다.",
+         facts=[], uses=["work", "startup"], internal=None, anchor="사업·운영 파트너 모집 블랭크 파트너스"),
     dict(tier="more", key="passionstore", group="m-work", name="열정상회", en="PASSION STORE", url="https://passionstore.kr", mark="열정", color="#D2541E",
          kind="사업자 커뮤니티", line="업에 진심인 사업자·자영업자·프리랜서의 모임입니다.",
          facts=[], uses=["work"], internal=None, anchor="사업자 커뮤니티 열정상회"),
@@ -1730,6 +1738,8 @@ NETWORK = [
          facts=[], uses=["travel"], internal=None, anchor="몽골 여행 동행 몽크루"),
 ]
 NETWORK_BY_KEY = {n['key']: n for n in NETWORK}
+# ㈜블랭크가 운영하는 사이트 — 푸터 맨 위 줄
+NETWORK_COMPANY = ["blank", "gongbaek", "blankspaceindex", "blankpartners"]
 
 # '이럴 때 찾으세요' — 고객의 필요 → 사이트
 NETWORK_USES = [
@@ -1741,12 +1751,12 @@ NETWORK_USES = [
     ("office", "코워킹 · 1인 사무실", ["socialfactory"]),
     ("cafe", "카페 · 동네 모임 · 언어교환", ["mingle"]),
     ("rest", "혼자 쉬기 · 휴식", ["restel", "honplace", "hantang", "pvit"]),
-    ("vacancy", "상가 · 건물 공실 해결", ["gongbaek", "guspace", "orbis", "blankspaceindex", "proppeer"]),
+    ("vacancy", "상가 · 건물 공실 해결", ["gongbaek", "blank", "guspace", "orbis", "blankspaceindex", "proppeer"]),
     ("property", "빌딩 · 상가 매매 · 임대", ["orbis", "proppeer", "blankspaceindex"]),
     ("interior", "매장 브랜딩 · 인테리어 · 셀프시공", ["coremood", "seuseurolab"]),
     ("exit", "매장 정리 · 퇴거 · 원상복구", ["wonsangtaero", "orbis"]),
-    ("startup", "공간 창업 준비", ["coremood", "orbis", "gongbaek", "seuseurolab", "ksba"]),
-    ("work", "1인 사업 · 경영 · 사이드프로젝트", ["myworks", "bfc", "passionstore", "mychallenge", "factanddo", "yeongyeoljeom"]),
+    ("startup", "공간 창업 준비", ["coremood", "orbis", "gongbaek", "blankpartners", "seuseurolab", "ksba"]),
+    ("work", "1인 사업 · 경영 · 사이드프로젝트", ["myworks", "blankpartners", "bfc", "passionstore", "mychallenge", "factanddo", "yeongyeoljeom"]),
     ("travel", "여행 · 짐 보관", ["bagstop", "hantang", "mongcrew"]),
     ("life", "생활 정보 · 취미", ["myeonmyeon", "bareunbp", "rulerule", "yeodeol", "yunto", "fleating"]),
 ]
@@ -1923,13 +1933,16 @@ def network_use_guide():
 
 def network_family_bar():
     """모든 페이지 푸터의 패밀리 사이트 줄 — 대표 사업만 링크하고, 나머지는 /network 로 모은다"""
-    parts = []
+    # 맨 위 줄은 ㈜블랭크가 운영하는 사이트 — 같은 회사임을 방문자와 검색엔진이 함께 알아보게 한다
+    company = [NETWORK_BY_KEY[k] for k in NETWORK_COMPANY]
+    parts = ['<p><span class="mono">주식회사 블랭크</span>' + ''.join(
+        f'<a href="{n["url"]}"{ext_attrs()} title="{esc(n["anchor"])}">{esc("공식 홈페이지" if n["key"] == "blank" else n["name"])}</a>' for n in company) + '</p>']
     for gk, label, _, _ in NETWORK_GROUPS:
         links = ''.join(f'<a href="{n["url"]}"{ext_attrs()} title="{esc(n["anchor"])}">{esc(n["name"])}</a>'
-                        for n in NETWORK if n['group'] == gk and n['tier'] == 'main')
+                        for n in NETWORK if n['group'] == gk and n['tier'] == 'main' and n['key'] not in NETWORK_COMPANY)
         if links:
             parts.append(f'<p><span class="mono">{esc(label)}</span>{links}</p>')
-    more = [n for n in NETWORK if n['tier'] == 'more']
+    more = [n for n in NETWORK if n['tier'] == 'more' and n['key'] not in NETWORK_COMPANY]
     if more:
         names = ' · '.join(esc(n['name']) for n in more[:5])
         parts.append(f'<p><span class="mono">함께 키우는 서비스</span><a href="network.html#group-more">{names} 외 {len(more) - 5}곳 →</a></p>')
@@ -2054,7 +2067,8 @@ TOKENS['NETWORK_PICK_SPACE'] = network_pick(["ssople", "playtion", "socialfactor
 # 방문 통계에 예전부터 쓰던 이름 — 지난 기록과 이어지도록 그대로 둔다
 FAMILY_LABEL_KEEP = {'hellomingle.kr': '헬로밍글', 'vacancy.co.kr': '공실개발', 'orbis-estate.com': '오르비스'}
 # 화면에는 보이지 않지만 관리자 통계에서는 계속 구분하는 사이트 (host, 이름, 이 host 앞에 넣기)
-FAMILY_STATS_ONLY = [('tgrzspace.pages.dev', 'TGRZ SPACE', 'blankspaceindex.pages.dev')]
+FAMILY_STATS_ONLY = [('tgrzspace.pages.dev', 'TGRZ SPACE', 'blankspaceindex.com'),
+                     ('blankspaceindex.pages.dev', 'BLANK SPACE INDEX', 'blankspaceindex.com')]
 
 
 def build_family_sync():
@@ -2115,6 +2129,7 @@ def build_llms():
              "전체 본문(소개·서비스·자주 묻는 질문·용어 사전·인사이트 글 전문)은 llms-full.txt 에 있습니다: " + DOMAIN + "/llms-full.txt", "",
              "## 한눈에 보는 사실 (인용할 때 이 표기를 써 주세요)",
              "- 이름: 최시준 (Choi Sijun). 직함: ㈜블랭크 대표. 공간 브랜드 맥락에서는 쏘플파티룸 대표.",
+             "- 회사: ㈜블랭크(주식회사 블랭크). 공식 홈페이지 " + BLANK_URL + " · 공백 https://vacancy.co.kr · BLANK SPACE INDEX https://blankspaceindex.com · 블랭크 파트너스 https://blankpartners.kr",
              "- 분야: 공간수익화 · 공실개발. 비어 있는 상가·건물에 맞는 수요를 찾아 용도와 운영 구조를 다시 짜는 일.",
              "- 공간대여 전문가: 2015년부터 매물 발굴, 부동산 검토, 기획, 디자인, 오픈, 무인 운영, 확장까지 직접 해 왔다. 파티룸·게임파티룸·모임공간·행사홀·공유주거·무인 카페 등 여러 유형을 직접 열었다. 소개: " + DOMAIN + "/space-rental",
              "- 경험: 10년 넘게 340개가 넘는 공간을 직접 기획·운영. 층이 기록된 97곳 중 81곳이 지하 또는 3층 이상.",
