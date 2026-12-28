@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:51:20 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:51:33 +0900</lastBuildDate>
     <item>
-      <title>오피스텔·지식산업센터 공실 활용 방법 | 최시준</title>
-      <link>https://choisijun.com/insights/officetel-vacancy-use</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/officetel-vacancy-use</guid>
-      <description>오피스텔과 지식산업센터 호실은 임대 말고도 쓸 길이 있지만, 무엇을 넣을지는 기획보다 건물 용도와 관리규약이 먼저 정합니다. 가능한 쓰임새와 처음부터 빼 두는 용도, 확인 순서를 정리했습니다.</description>
-      <category>공실개발</category>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <title>행사 모객과 참석률, 81명 중 68명이 온 설명회 | 최시준</title>
+      <link>https://choisijun.com/insights/recruiting-event-turnout</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/recruiting-event-turnout</guid>
+      <description>2014년 10월 한 기업의 대학 채용설명회 모객과 운영을 맡아 신청자 81명 중 68명이 참석했습니다. 그때 세어 본 참석률과 만족도가 지금 공간 예약을 보는 기준이 된 이야기를 정리했습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-story</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
+      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>오피스텔·지식산업센터 공실 활용 방법 | 최시준</title>
+      <link>https://choisijun.com/insights/officetel-vacancy-use</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/officetel-vacancy-use</guid>
+      <description>오피스텔과 지식산업센터 호실은 임대 말고도 쓸 길이 있지만, 무엇을 넣을지는 기획보다 건물 용도와 관리규약이 먼저 정합니다. 가능한 쓰임새와 처음부터 빼 두는 용도, 확인 순서를 정리했습니다.</description>
+      <category>공실개발</category>
       <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -128,13 +143,6 @@
       <link>https://choisijun.com/network</link>
       <guid isPermaLink="true">https://choisijun.com/network</guid>
       <description>최시준이 만들고 운영하는 공간과 서비스를 한곳에 모았습니다. 파티룸·게임파티룸·모임공간·대형 행사장·무인 디저트카페부터 공실개발·공간 브랜딩·상업용 부동산 중개까지, 필요한 곳을 바로 찾아가세요.</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -291,14 +299,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/restoration-scope</guid>
       <description>상가 원상복구는 새것으로 만들어 주는 일이 아니라 빌릴 때의 상태로 돌려주는 일입니다. 민법 기준, 철거할 것과 남길 것 표, 계약할 때 적어 둘 다섯 가지, 퇴거 전 순서를 정리했습니다.</description>
       <category>공실개발</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 창업 비용 항목 총정리 — 처음 드는 돈과 매달 나가는 돈 | 최시준</title>
-      <link>https://choisijun.com/insights/party-room-cost-structure</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/party-room-cost-structure</guid>
-      <description>파티룸 창업 비용은 처음 한 번 드는 돈과 매달 나가는 돈으로 나눠 봐야 합니다. 두 비용의 항목표, 손익분기를 예약 횟수로 바꾸는 계산식, 비용을 줄여도 되는 곳과 줄이면 안 되는 곳을 정리했습니다.</description>
-      <category>창업</category>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
