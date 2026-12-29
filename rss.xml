@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:51:33 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:51:46 +0900</lastBuildDate>
     <item>
-      <title>행사 모객과 참석률, 81명 중 68명이 온 설명회 | 최시준</title>
-      <link>https://choisijun.com/insights/recruiting-event-turnout</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/recruiting-event-turnout</guid>
-      <description>2014년 10월 한 기업의 대학 채용설명회 모객과 운영을 맡아 신청자 81명 중 68명이 참석했습니다. 그때 세어 본 참석률과 만족도가 지금 공간 예약을 보는 기준이 된 이야기를 정리했습니다.</description>
-      <category>사업 이야기</category>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <title>팝업스토어 단기 임대, 건물주에게 공실 대책이 될 수 있을까 | 최시준</title>
+      <link>https://choisijun.com/insights/popup-and-short-lease</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/popup-and-short-lease</guid>
+      <description>팝업과 단기 임대는 빈 기간을 메우고 공간을 알리는 데 쓸모가 있지만, 그것만으로 공실이 풀리지는 않습니다. 한국부동산원 2026년 3분기 통계와 행사장·공간대여를 운영하며 본 것으로, 단기 수요의 쓰임과 한계, 장기 운영 모델과의 차이를 정리했습니다.</description>
+      <category>시장 · 산업</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간대여 · 상가 시장 분석 — 공실률, 파티룸 시장, 무인 매장 흐름 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-market</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-market</guid>
+      <description>상가 공실률과 투자수익률, 파티룸 시장의 변화, 무인 매장이 늘어나는 이유, 시간 단위로 쓰는 공간의 흐름. 공공 통계와 현장 경험으로 공간 시장을 읽습니다.</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>행사 모객과 참석률, 81명 중 68명이 온 설명회 | 최시준</title>
+      <link>https://choisijun.com/insights/recruiting-event-turnout</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/recruiting-event-turnout</guid>
+      <description>2014년 10월 한 기업의 대학 채용설명회 모객과 운영을 맡아 신청자 81명 중 68명이 참석했습니다. 그때 세어 본 참석률과 만족도가 지금 공간 예약을 보는 기준이 된 이야기를 정리했습니다.</description>
+      <category>사업 이야기</category>
       <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -283,22 +298,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/unmanned-incident-response</guid>
       <description>무인 공간의 사고는 안전, 시설, 이용 문제로 나눠 대응합니다. 119에 먼저 연락할 일, 원격으로 풀 수 있는 일, 사람이 가야 하는 일을 표로 정리하고, 사고 뒤 기록과 파손 정산 순서를 안내합니다.</description>
       <category>무인 운영</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간대여 창업 업종 비교 — 파티룸·스터디룸·세미나실·게임파티룸 | 최시준</title>
-      <link>https://choisijun.com/insights/space-rental-types-compared</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/space-rental-types-compared</guid>
-      <description>공간대여는 업종마다 손님이 몰리는 시간, 맞는 층과 면적, 준비할 시설이 다릅니다. 파티룸, 게임파티룸, 스터디룸, 모임·세미나 공간, 행사장을 표로 비교하고 직접 운영한 공간의 면적 자료를 함께 실었습니다.</description>
-      <category>창업</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>상가 원상복구 범위 — 어디까지 해야 하나, 계약 전 정할 것 | 최시준</title>
-      <link>https://choisijun.com/insights/restoration-scope</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/restoration-scope</guid>
-      <description>상가 원상복구는 새것으로 만들어 주는 일이 아니라 빌릴 때의 상태로 돌려주는 일입니다. 민법 기준, 철거할 것과 남길 것 표, 계약할 때 적어 둘 다섯 가지, 퇴거 전 순서를 정리했습니다.</description>
-      <category>공실개발</category>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
