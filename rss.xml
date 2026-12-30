@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:12:14 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:51:15 +0900</lastBuildDate>
     <item>
-      <title>팝업스토어 단기 임대, 건물주에게 공실 대책이 될 수 있을까 | 최시준</title>
-      <link>https://choisijun.com/insights/popup-and-short-lease</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/popup-and-short-lease</guid>
-      <description>팝업과 단기 임대는 빈 기간을 메우고 공간을 알리는 데 쓸모가 있지만, 그것만으로 공실이 풀리지는 않습니다. 한국부동산원 2026년 3분기 통계와 행사장·공간대여를 운영하며 본 것으로, 단기 수요의 쓰임과 한계, 장기 운영 모델과의 차이를 정리했습니다.</description>
-      <category>시장 · 산업</category>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <title>공간대여 운영, 매일 보는 숫자 세 가지 | 최시준</title>
+      <link>https://choisijun.com/insights/daily-numbers-for-space</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/daily-numbers-for-space</guid>
+      <description>공간대여 운영자가 매일 보는 숫자는 예약률, 재방문, 리뷰 세 가지면 충분합니다. 각 숫자를 어떤 단위로 나눠 보고, 숫자가 흔들릴 때 무엇부터 확인하는지 정리했습니다.</description>
+      <category>무인 운영</category>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>무인공간 운영 가이드 — 예약 · 출입 · 정산 · 청소 시스템 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-unmanned</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-unmanned</guid>
+      <description>무인 파티룸과 무인 매장은 사람이 없는 사업이 아니라 프로세스가 있는 사업입니다. 예약·출입·정산·관리 네 가지 프로세스, 청소 기준, 리뷰 관리, 다점포 운영 시스템을 정리했습니다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>팝업스토어 단기 임대, 건물주에게 공실 대책이 될 수 있을까 | 최시준</title>
+      <link>https://choisijun.com/insights/popup-and-short-lease</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/popup-and-short-lease</guid>
+      <description>팝업과 단기 임대는 빈 기간을 메우고 공간을 알리는 데 쓸모가 있지만, 그것만으로 공실이 풀리지는 않습니다. 한국부동산원 2026년 3분기 통계와 행사장·공간대여를 운영하며 본 것으로, 단기 수요의 쓰임과 한계, 장기 운영 모델과의 차이를 정리했습니다.</description>
+      <category>시장 · 산업</category>
       <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -284,21 +299,6 @@
       <guid isPermaLink="true">https://choisijun.com/glossary</guid>
       <description>공실개발, 공간수익화, 비선호층, 마스터리스, 수익쉐어, 위탁운영, 목적형 공간, 무인공간, 예약제, SPMS, 가동률, 고정비 등 공간사업에서 쓰는 말을 최시준의 기준으로 풀었습니다.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 · 공간대여 창업 가이드 — 계약 전 점검부터 첫 달까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-startup</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-startup</guid>
-      <description>파티룸·공간대여 창업은 인테리어보다 매물, 고정비, 수요, 운영 방식이 먼저입니다. 계약 전 점검표, 무인으로 하기 쉬운 업종, 오픈 첫 달에 챙길 일까지 정리했습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>무인 매장·파티룸 사고 대응법 — 파손·소음·누수·안전사고 기준 | 최시준</title>
-      <link>https://choisijun.com/insights/unmanned-incident-response</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/unmanned-incident-response</guid>
-      <description>무인 공간의 사고는 안전, 시설, 이용 문제로 나눠 대응합니다. 119에 먼저 연락할 일, 원격으로 풀 수 있는 일, 사람이 가야 하는 일을 표로 정리하고, 사고 뒤 기록과 파손 정산 순서를 안내합니다.</description>
-      <category>무인 운영</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
