@@ -6,34 +6,49 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:51:15 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:51:47 +0900</lastBuildDate>
     <item>
-      <title>공간대여 운영, 매일 보는 숫자 세 가지 | 최시준</title>
-      <link>https://choisijun.com/insights/daily-numbers-for-space</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/daily-numbers-for-space</guid>
-      <description>공간대여 운영자가 매일 보는 숫자는 예약률, 재방문, 리뷰 세 가지면 충분합니다. 각 숫자를 어떤 단위로 나눠 보고, 숫자가 흔들릴 때 무엇부터 확인하는지 정리했습니다.</description>
-      <category>무인 운영</category>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <title>공간 창업 강의 원칙, 강사로서 지키는 네 가지 | 최시준</title>
+      <link>https://choisijun.com/insights/lecture-principles</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/lecture-principles</guid>
+      <description>2013년부터 대학 30곳, 기업과 기관 50곳 넘게 강의하며 주제는 네 번 바뀌었지만 원칙은 그대로였습니다. 해 본 일만 말하고, 계산법을 주고, 하지 말아야 할 조건까지 말하는 이유를 적었습니다.</description>
+      <category>강연 · 교육</category>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준 강연 · 교육 — 공간 사업 강의, 대학 특강, 창업 교육 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-lecture</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-lecture</guid>
+      <description>공실개발·공간대여 창업·무인 운영을 주제로 한 기업·대학 강의 구성과, 2014년부터 이어 온 대학 순회강연·실행력 강의의 기록. 강연 섭외 전에 읽어 보세요.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간대여 운영, 매일 보는 숫자 세 가지 | 최시준</title>
+      <link>https://choisijun.com/insights/daily-numbers-for-space</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/daily-numbers-for-space</guid>
+      <description>공간대여 운영자가 매일 보는 숫자는 예약률, 재방문, 리뷰 세 가지면 충분합니다. 각 숫자를 어떤 단위로 나눠 보고, 숫자가 흔들릴 때 무엇부터 확인하는지 정리했습니다.</description>
+      <category>무인 운영</category>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -176,13 +191,6 @@
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>최시준 강연 · 교육 — 공간 사업 강의, 대학 특강, 창업 교육 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-lecture</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-lecture</guid>
-      <description>공실개발·공간대여 창업·무인 운영을 주제로 한 기업·대학 강의 구성과, 2014년부터 이어 온 대학 순회강연·실행력 강의의 기록. 강연 섭외 전에 읽어 보세요.</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>공간 사업의 원칙 — 최시준의 생각과 판단 기준 | 최시준</title>
       <link>https://choisijun.com/insights/topic-thinking</link>
       <guid isPermaLink="true">https://choisijun.com/insights/topic-thinking</guid>
@@ -291,13 +299,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/noise-and-neighbors</guid>
       <description>파티룸 소음 민원은 오픈한 뒤에 규칙으로 줄이는 것보다 계약 전에 자리를 고르는 단계에서 대부분 정해집니다. 위아래층 업종, 벽과 바닥, 출입 동선, 이용 규칙과 퇴실 안내를 어떤 순서로 보는지 정리했습니다.</description>
       <category>창업</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공간사업 용어 사전 — 공실개발·마스터리스·무인공간·SPMS | 최시준</title>
-      <link>https://choisijun.com/glossary</link>
-      <guid isPermaLink="true">https://choisijun.com/glossary</guid>
-      <description>공실개발, 공간수익화, 비선호층, 마스터리스, 수익쉐어, 위탁운영, 목적형 공간, 무인공간, 예약제, SPMS, 가동률, 고정비 등 공간사업에서 쓰는 말을 최시준의 기준으로 풀었습니다.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
