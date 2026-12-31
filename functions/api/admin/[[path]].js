@@ -15,6 +15,7 @@ import { sitesRoute, sitesSummary, ensureSeed } from '../../_lib/sites.js';
 import { leads, markLead } from '../../_lib/leads.js';
 import { opsRoute } from '../../_lib/ops.js';
 import { seoRoute } from '../../_lib/seo.js';
+import { ssoTicket } from '../../_lib/sso.js';
 
 const REPO_DEFAULT = 'naadaa87/choisijun';
 const BACKLOG_PATH = 'content/plan/backlog.md';
@@ -59,6 +60,7 @@ export async function onRequest(context) {
       if (method === 'POST') return contentPost(request, env);
     }
     if (!DB) return notReady();
+    if (route === 'sso' && method === 'POST') return ssoTicket(DB, env, String((await readJson(request, 2_000)).to || ''));
     if (route === 'overview' && method === 'GET') return overview(DB, env);
     if (route === 'kpi' && method === 'GET') return kpi(DB, request);
     if (route === 'trend' && method === 'GET') return trend(DB, env, request);

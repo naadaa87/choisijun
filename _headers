@@ -28,6 +28,12 @@
   X-Robots-Tag: noindex, nofollow
 /admin.js
   Cache-Control: no-store
+/go
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+/go.js
+  Cache-Control: no-store
 
 # 원고·조각 파일은 검색 결과에 나오지 않게
 /fragments/*

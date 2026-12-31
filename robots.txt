@@ -6,6 +6,8 @@ Disallow: /content/
 Disallow: /setup/
 Disallow: /tools/
 Disallow: /admin
+Disallow: /go$
+Disallow: /go?
 Disallow: /*.md$
 Disallow: /search-verification.txt
 Disallow: /cdn-cgi/
