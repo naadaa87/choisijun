@@ -283,6 +283,17 @@ related: vacancy-development-guide, basement-upper-floor-vacancy
 
 ## 10. 변경 기록
 
+**2027.01.02 — 최신 내용 반영, AI 검색 대응 3차**
+
+- 새 페이지 `/now`(요즘 하는 일): 지금 하는 일 여섯 가지, 최근 소식, 대상별 문의, 질문 5개. 하는 일이 바뀌면 `fragments/now.html`과 위쪽 날짜, `gen.py`의 제목·설명·CONTENT_DATES를 함께 고침
+- 영문 소개 `/en` 보강: 핵심 사실 표, 브랜드 표, 연혁, 강연·수상, 질문 6개. 메가스팟을 두 홀 기준으로 정정
+- 소개: 파티룸을 시작한 이야기(2017년 신촌 다락방, 낮타임·밤타임), 2026년 건대입구 한 건물, 질문 2개 추가. 소셜팩토리 페이지에 시작 이야기와 공간 철학 추가
+- 새 글 `how-party-room-started`, 예약 초안 `content/drafts/jacksonville-pizza-brand.md`(2027-01-03). 메가스팟 글에 2호점(400평, 최대 500명) 반영
+- 숫자 정정: 층이 기록된 공간 97곳 → 98곳(지하 21, 3층 이상 60). 페이지는 `{{PF_FLOOR_KNOWN}}` 자리표시로 바꿔 자동 반영
+- AI 에이전트용 마크다운 판: 공개 페이지마다 `/md/<주소>.md`를 함께 만들고(`gen.py`의 `page_markdown`), `Accept: text/markdown` 요청에는 같은 주소에서 마크다운을 돌려줌(`functions/_middleware.js`, `_routes.json`)
+- `robots.txt`에 Content-Signal(검색·AI 답변·AI 학습 허용) 추가. `llms.txt`에 요즘 하는 일, 출발점 이야기, 짧은 질문·답, 목적별 문의 경로 추가
+- 구조화 데이터: 인물 정보에 수상(award)과 목적별 연락 경로(contactPoint), 모든 페이지에 수정일(dateModified)
+
 **2026.12.27 — 약력·레퍼런스 보강, 숫자와 표기 정정**
 
 - '자사 기준' 문구를 모든 페이지와 글에서 삭제. 1위는 '공간대여 업계 1위 브랜드 쏘플파티룸'으로 표기

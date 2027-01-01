@@ -6,34 +6,114 @@
     <atom:link href="https://choisijun.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>최시준 공식 홈페이지의 새 소식 — 공간 포트폴리오, 공실개발 사례, 브랜드, 강의·미디어.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:51:47 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:06:17 +0900</lastBuildDate>
     <item>
-      <title>공간 창업 강의 원칙, 강사로서 지키는 네 가지 | 최시준</title>
-      <link>https://choisijun.com/insights/lecture-principles</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/lecture-principles</guid>
-      <description>2013년부터 대학 30곳, 기업과 기관 50곳 넘게 강의하며 주제는 네 번 바뀌었지만 원칙은 그대로였습니다. 해 본 일만 말하고, 계산법을 주고, 하지 말아야 할 조건까지 말하는 이유를 적었습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <title>파티룸의 시작 — 스터디룸 옆에 놀 공간을 만든 이야기 | 최시준</title>
+      <link>https://choisijun.com/insights/how-party-room-started</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/how-party-room-started</guid>
+      <description>2015년 무렵 시간 단위로 빌리는 공간은 대부분 스터디룸이었습니다. 놀 수 있는 공간은 왜 없을까 하는 질문에서 2017년 신촌 다락방 파티룸이 나왔고, 낮타임과 밤타임, 테마 파티룸을 거쳐 쏘플파티룸으로 이어진 과정을 적었습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>메가스팟 건대 — 190평·400평 행사장, 최대 500명까지 | 최시준</title>
+      <link>https://choisijun.com/insights/megaspot-190</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/megaspot-190</guid>
+      <description>메가스팟은 건대입구에 있는 단독 대관 행사장입니다. 1호점은 190평에 최대 200명, 2호점은 400평에 최대 500명까지 받습니다. 큰 홀을 나누지 않고 연 이유와, 세미나·네트워킹 파티·팝업을 여는 분들이 먼저 보는 것을 정리했습니다.</description>
+      <category>사업 이야기</category>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>지하와 고층 상가가 파티룸이 되는 이유 — 층이 기록된 98곳 중 81곳 | 최시준</title>
+      <link>https://choisijun.com/insights/basement-upper-floor-vacancy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/basement-upper-floor-vacancy</guid>
+      <description>제가 만든 공간 가운데 층이 기록된 98곳을 세어 보니 지하가 21곳, 3층 이상이 60곳이었습니다. 비선호층이 목적형 공간에 맞는 이유와, 지하·고층을 고를 때 먼저 확인하는 것들.</description>
+      <category>공실개발</category>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>최시준 | 공실개발·공간수익화 전문가, 쏘플파티룸 대표</title>
       <link>https://choisijun.com/</link>
       <guid isPermaLink="true">https://choisijun.com/</guid>
       <description>비어 있는 공간을 수익공간으로 바꾸는 최시준. 10년+ 340개+ 공간을 직접 기획·오픈·운영했고, 전국 15개 시·도의 파티룸·모임공간·게임파티룸 기록과 공실개발 상담, 강의, 전자책을 한곳에 모았습니다.</description>
-      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준 소개 — 340개+ 공간을 만든 공간수익화 전문가</title>
+      <link>https://choisijun.com/about</link>
+      <guid isPermaLink="true">https://choisijun.com/about</guid>
+      <description>현대엔지니어링 자산관리팀에서 출발해 소셜팩토리, 두둠칫, 쏘플파티룸, 공백까지. 최시준의 이력과 타임라인, 일하는 원칙, 강의·대외활동을 정리했습니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>미디어 — 쇼릴·언론 보도·방송 출연 | 최시준</title>
       <link>https://choisijun.com/media</link>
       <guid isPermaLink="true">https://choisijun.com/media</guid>
       <description>15초 쇼릴 2026, KBS·JTBC·CCTV 등 언론 보도와 방송 출연, 공식 채널, 그리고 공간사업 판단기준을 담은 최시준의 최근 글.</description>
-      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공실 등록 — 비어 있는 상가·건물, 수익공간으로 바꿀 수 있을지 검토해 드립니다 | 최시준</title>
+      <link>https://choisijun.com/vacancy</link>
+      <guid isPermaLink="true">https://choisijun.com/vacancy</guid>
+      <description>지하·고층·장기 공실, 건물 한 채까지. 위치와 층, 면적, 비어 있던 기간만 남겨 주시면 어떤 용도로 수익을 낼 수 있을지 검토해 연락드립니다. 건물주·중개사·자산 담당자 누구나 3분이면 등록할 수 있습니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>소셜팩토리 — 2015년 홍대에서 시작한 모임공간 | 최시준</title>
+      <link>https://choisijun.com/socialfactory</link>
+      <guid isPermaLink="true">https://choisijun.com/socialfactory</guid>
+      <description>소셜팩토리는 최시준이 2015년 홍대에서 처음 만든 모임공간 브랜드입니다. 신촌·합정·인천을 거쳐 2026년 건대에서 모임룸 5개, 24시간 코워킹, 독립사무실로 이어집니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>인사이트 — 공실개발·파티룸 창업·무인공간 운영의 판단기준 | 최시준</title>
       <link>https://choisijun.com/insights</link>
       <guid isPermaLink="true">https://choisijun.com/insights</guid>
       <description>340개+ 공간을 만들며 굳어진 판단기준을 글로 정리합니다. 상가 공실 해결, 지하·고층 공실 활용, 파티룸·공간대여 창업, 무인공간 운영, 건물 단위 기획.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>자주 묻는 질문 — 공실개발·파티룸 창업·상담·강의 | 최시준</title>
+      <link>https://choisijun.com/faq</link>
+      <guid isPermaLink="true">https://choisijun.com/faq</guid>
+      <description>건물주와 중개사가 공실개발에 대해, 예비창업자가 파티룸·공간대여 창업에 대해, 담당자가 강의와 제휴에 대해 자주 묻는 질문 39가지에 최시준이 답합니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Choi Sijun — Vacant Space Developer in Korea</title>
+      <link>https://choisijun.com/en</link>
+      <guid isPermaLink="true">https://choisijun.com/en</guid>
+      <description>Korean space developer and CEO of Blank. Over ten years Choi Sijun has planned and run 340+ spaces, turning vacant floors into venues people book.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준이 요즘 하는 일 — 2027년 1월 | 최시준</title>
+      <link>https://choisijun.com/now</link>
+      <guid isPermaLink="true">https://choisijun.com/now</guid>
+      <description>㈜블랭크 대표 최시준이 2027년 1월 기준으로 하고 있는 일입니다. 공실개발, 건대입구 메가스팟과 소셜팩토리, 전국 120여 개 쏘플파티룸, 강의와 글, 최근 소식과 문의 방법을 한 장에 정리했습니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-vacancy</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
+      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
+      <link>https://choisijun.com/insights/topic-story</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
+      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>공간 창업 강의 원칙, 강사로서 지키는 네 가지 | 최시준</title>
+      <link>https://choisijun.com/insights/lecture-principles</link>
+      <guid isPermaLink="true">https://choisijun.com/insights/lecture-principles</guid>
+      <description>2013년부터 대학 30곳, 기업과 기관 50곳 넘게 강의하며 주제는 네 번 바뀌었지만 원칙은 그대로였습니다. 해 본 일만 말하고, 계산법을 주고, 하지 말아야 할 조건까지 말하는 이유를 적었습니다.</description>
+      <category>강연 · 교육</category>
       <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -82,25 +162,11 @@
       <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>최시준의 사업 이야기 — 모임공간 하나에서 340개 공간까지 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-story</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-story</guid>
-      <description>대기업 자산관리팀에서 소셜팩토리, 쏘플파티룸, 공실개발까지. 최시준이 직접 겪은 사업과 프로젝트, 실패와 확장의 기록을 모았습니다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>오피스텔·지식산업센터 공실 활용 방법 | 최시준</title>
       <link>https://choisijun.com/insights/officetel-vacancy-use</link>
       <guid isPermaLink="true">https://choisijun.com/insights/officetel-vacancy-use</guid>
       <description>오피스텔과 지식산업센터 호실은 임대 말고도 쓸 길이 있지만, 무엇을 넣을지는 기획보다 건물 용도와 관리규약이 먼저 정합니다. 가능한 쓰임새와 처음부터 빼 두는 용도, 확인 순서를 정리했습니다.</description>
       <category>공실개발</category>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>공실개발 가이드 — 상가 공실 활용, 지하·고층·장기 공실 해결 | 최시준</title>
-      <link>https://choisijun.com/insights/topic-vacancy</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/topic-vacancy</guid>
-      <description>상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.</description>
       <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -125,13 +191,6 @@
       <guid isPermaLink="true">https://choisijun.com/insights/career-class-for-teens</guid>
       <description>고등학생에게 전공을 설명할 때 학과 소개서를 읽어 주면 잘 남지 않습니다. 진로교육 메이저리그에서 쓴 순서, 학생이 먼저 자기를 말하고 대학생 멘토가 지금·과거·앞으로를 이야기하는 방식을 정리했습니다.</description>
       <category>강연 · 교육</category>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>최시준 소개 — 340개+ 공간을 만든 공간수익화 전문가</title>
-      <link>https://choisijun.com/about</link>
-      <guid isPermaLink="true">https://choisijun.com/about</guid>
-      <description>현대엔지니어링 자산관리팀에서 출발해 소셜팩토리, 두둠칫, 쏘플파티룸, 공백까지. 최시준의 이력과 타임라인, 일하는 원칙, 강의·대외활동을 정리했습니다.</description>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -163,24 +222,10 @@
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>공실 등록 — 비어 있는 상가·건물, 수익공간으로 바꿀 수 있을지 검토해 드립니다 | 최시준</title>
-      <link>https://choisijun.com/vacancy</link>
-      <guid isPermaLink="true">https://choisijun.com/vacancy</guid>
-      <description>지하·고층·장기 공실, 건물 한 채까지. 위치와 층, 면적, 비어 있던 기간만 남겨 주시면 어떤 용도로 수익을 낼 수 있을지 검토해 연락드립니다. 건물주·중개사·자산 담당자 누구나 3분이면 등록할 수 있습니다.</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>미디어 키트 — 최시준 공식 프로필·사진·강연 주제 | 최시준</title>
       <link>https://choisijun.com/mediakit</link>
       <guid isPermaLink="true">https://choisijun.com/mediakit</guid>
       <description>기사와 행사 안내, 강연 포스터에 바로 쓸 수 있는 최시준(㈜블랭크 대표, 공간수익화·공실개발 전문가)의 공식 프로필, 사진, 강연·인터뷰 주제, 강의·출연 이력을 모았습니다.</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>자주 묻는 질문 — 공실개발·파티룸 창업·상담·강의 | 최시준</title>
-      <link>https://choisijun.com/faq</link>
-      <guid isPermaLink="true">https://choisijun.com/faq</guid>
-      <description>건물주와 중개사가 공실개발에 대해, 예비창업자가 파티룸·공간대여 창업에 대해, 담당자가 강의와 제휴에 대해 자주 묻는 질문 39가지에 최시준이 답합니다.</description>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -210,13 +255,6 @@
       <link>https://choisijun.com/portfolio</link>
       <guid isPermaLink="true">https://choisijun.com/portfolio</guid>
       <description>서울·경기·인천부터 충청·경상·전라까지 15개 시·도. 최시준이 기획·오픈·운영한 파티룸, 게임파티룸, 모임공간, 공유주거, F&amp;B, 행사홀 245개와 공실개발 프로젝트 38건을 지역·유형·브랜드별로 정리했습니다.</description>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>소셜팩토리 — 2015년 홍대에서 시작한 모임공간 | 최시준</title>
-      <link>https://choisijun.com/socialfactory</link>
-      <guid isPermaLink="true">https://choisijun.com/socialfactory</guid>
-      <description>소셜팩토리는 최시준이 2015년 홍대에서 처음 만든 모임공간 브랜드입니다. 신촌·합정·인천을 거쳐 2026년 건대에서 모임룸 5개, 24시간 코워킹, 독립사무실로 이어집니다.</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -260,46 +298,6 @@
       <guid isPermaLink="true">https://choisijun.com/portfolio-jeolla</guid>
       <description>최시준이 전라권에서 기획·오픈·운영한 공간 3개. 광주 2, 전주 1 등 2개 지역의 파티룸 기록과 공실개발 프로젝트 2건을 모았습니다.</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>자기소개서 쓰는 법, 관점부터 바꾸기 | 최시준</title>
-      <link>https://choisijun.com/insights/self-intro-strategy</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/self-intro-strategy</guid>
-      <description>자기소개서는 내가 가진 것을 늘어놓는 글이 아니라 회사가 찾는 것을 내 경험으로 증명하는 글입니다. 2013년부터 취업 강의에서 늘 하던 이야기와 문항별로 쓰는 순서를 정리했습니다.</description>
-      <category>강연 · 교육</category>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>전대차와 전대 동의 — 공간대여·파티룸 계약 전 확인할 것 | 최시준</title>
-      <link>https://choisijun.com/insights/sublease-consent-guide</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/sublease-consent-guide</guid>
-      <description>상가를 빌려 공간대여를 하려면 건물주의 전대 동의를 계약서에 남겨 두는 것이 안전합니다. 전대차의 뜻, 민법이 정한 기준, 동의 없이 운영할 때의 위험, 계약서에 적을 네 가지를 정리했습니다.</description>
-      <category>창업</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>렌트프리 뜻과 기간 — 상가 계약서에 꼭 적을 5가지 | 최시준</title>
-      <link>https://choisijun.com/insights/rent-free-basics</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/rent-free-basics</guid>
-      <description>렌트프리는 임대차 계약 초기에 일정 기간 임대료를 받지 않는 조건입니다. 건물주와 임차인에게 각각 어떤 의미인지, 기간을 정하는 기준, 관리비·시작일·중도 해지처럼 계약서에 적어야 할 다섯 가지를 정리했습니다.</description>
-      <category>공실개발</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 수익 구조 — 매출 공식과 남는 돈 계산법 | 최시준</title>
-      <link>https://choisijun.com/insights/party-room-revenue-structure</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/party-room-revenue-structure</guid>
-      <description>파티룸 매출은 팔 수 있는 타임 수, 예약되는 비율, 타임 요금의 곱으로 정해집니다. 주말과 밤에 매출이 몰리는 이유, 추가 수입이 생기는 곳, 매출에서 남는 돈을 계산하는 순서를 금액 없이 구조로 정리했습니다.</description>
-      <category>창업</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>파티룸 소음 민원 막는 법 — 계약 전 확인할 것 | 최시준</title>
-      <link>https://choisijun.com/insights/noise-and-neighbors</link>
-      <guid isPermaLink="true">https://choisijun.com/insights/noise-and-neighbors</guid>
-      <description>파티룸 소음 민원은 오픈한 뒤에 규칙으로 줄이는 것보다 계약 전에 자리를 고르는 단계에서 대부분 정해집니다. 위아래층 업종, 벽과 바닥, 출입 동선, 이용 규칙과 퇴실 안내를 어떤 순서로 보는지 정리했습니다.</description>
-      <category>창업</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/assets/*",
+    "/md/*",
+    "/styles.css",
+    "/script.js",
+    "/k1.js",
+    "/site-config.js",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/rss.xml",
+    "/llms.txt",
+    "/llms-full.txt",
+    "/favicon.ico",
+    "/4e802235f2e5fd1078c45fb381ede353.txt"
+  ]
+}

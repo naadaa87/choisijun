@@ -182,6 +182,12 @@
   각도: 검색어 '공간대여 전문가', '공간대여 컨설팅'. /space-rental 의 일곱 단계를 한 공간이 만들어지는 순서대로 풀어 쓰기. 단계마다 직접 겪은 장면 하나씩(GUIDE 6장 범위). 순위 단정 표현 없이 숫자와 과정으로. /space-rental 링크
 - [x] 2026-12-26 `ref-upper-floors` 3층 이상 공간 60곳에서 본 것, 위층에도 예약이 차는 조건
   근거: data/portfolio.json(floorClass upper 60곳, 층 분포 3F·4F·5F·6F·13F·14F 등)
+- [x] 2027-01-02 `how-party-room-started` 파티룸은 어떻게 시작됐나 — '왜 놀 수 있는 공간은 없을까'에서 쏘플파티룸까지
+  근거: GUIDE 6장 '파티룸의 시작'(대표가 2026.12에 직접 말한 내용), 포트폴리오의 모쿠모쿠 신촌, /insights/day-night-time-slots
+- [ ] `kondae-four-vacancies` 한 건물의 빈 자리 네 곳이 서로 다른 공간이 되기까지 · 사업 이야기
+  근거: GUIDE 6장 건대 구성, /now, /insights/kondae-day-in-one-building(손님의 하루)와 겹치지 않게 '빈 자리마다 무엇을 넣을지 정한 순서'로. 이전 임차 업종과 건물 이름은 쓰지 않습니다
+- [ ] `first-space-socialfactory` 첫 공간 소셜팩토리 — 월 방문 1,000명이 13,000명이 되기까지 · 사업 이야기
+  근거: /socialfactory 의 HISTORY, https://socialfactory.co.kr 연혁. 방문자 수는 당시 자체 집계라고 밝힙니다(2016.01 1,000명, 2016.12 4,500명, 2017.12 13,000명)
 - [ ] `mingle-24h-cafe` 24시간 무인 디저트카페 밍글 · 사업 이야기
   근거: 1층 30평, 24시간·연중무휴, 모임·스터디·언어교환. /insights/cafe-to-unmanned 연결. https://hellomingle.kr
 - [ ] `ref-100-pyeong-complex` 100평대 복합공간 세 곳 — 신촌, 인천, 건대 · 건물 기획 (레퍼런스)
@@ -228,6 +234,8 @@
   근거: 앞으로의 목표(GUIDE 7장), 공실·운영 시스템·AI. 미발표 사업 언급 없이
 - [x] 2026-12-27 `reasons-to-gather` 공간은 사람이 모일 이유를 파는 일입니다
   근거: 강연 단체·연구소·멘토단(사람을 모으는 일)에서 공간으로, 원칙 ③④
+- [d] 초안 2027-01-03 `jacksonville-pizza-brand` 피자집 벽이 손님 글씨로 가득 찰 때까지 — 잭슨빌피자에서 배운 브랜드 · 사업 이야기
+  근거: GUIDE 5장 '지나온 공간·브랜드', /brands 의 '유인 F&B의 고정비'. 과거형으로, 문을 닫았는지는 적지 않습니다
 - [ ] `criteria-over-numbers` 숫자보다 기준을 쌓는 이유 · 생각
   근거: 결정은 감이 아니라 구조로, 판단기준을 글로 남기는 이유
 - [ ] `open-in-stages` 한 번에 다 열지 않습니다 · 생각

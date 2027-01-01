@@ -1,5 +1,8 @@
+# 검색과 AI 답변에 이 홈페이지 내용을 써도 됩니다 (contentsignals.org)
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+Allow: /md/
 Disallow: /fragments/
 Disallow: /data/
 Disallow: /content/
@@ -9,6 +12,7 @@ Disallow: /admin
 Disallow: /go$
 Disallow: /go?
 Disallow: /*.md$
+Allow: /md/*.md$
 Disallow: /search-verification.txt
 Disallow: /cdn-cgi/
 

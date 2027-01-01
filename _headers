@@ -35,6 +35,12 @@
 /go.js
   Cache-Control: no-store
 
+# AI 에이전트용 마크다운 판: 읽을 수는 있고, 검색 결과에는 원래 페이지만 나오게
+/md/*
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=0, must-revalidate
+
 # 원고·조각 파일은 검색 결과에 나오지 않게
 /fragments/*
   X-Robots-Tag: noindex

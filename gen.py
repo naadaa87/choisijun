@@ -224,6 +224,10 @@ PAGES = [
          title="Choi Sijun — Vacant Space Developer in Korea",
          desc="Korean space developer and CEO of Blank. Over ten years Choi Sijun has planned and run 340+ spaces, turning vacant floors into venues people book.",
          keywords="Choi Sijun, Sijun Choi, 최시준, vacant commercial space Korea, vacancy development, space rental Korea, party room Korea, master lease Korea, unmanned venue operation, SSOPLE"),
+    dict(key="now", file="now.html", nav=None, crumb="요즘 하는 일", schema="WebPage",
+         title="최시준이 요즘 하는 일 — 2027년 1월 | 최시준",
+         desc="㈜블랭크 대표 최시준이 2027년 1월 기준으로 하고 있는 일입니다. 공실개발, 건대입구 메가스팟과 소셜팩토리, 전국 120여 개 쏘플파티룸, 강의와 글, 최근 소식과 문의 방법을 한 장에 정리했습니다.",
+         keywords="최시준, 최시준 근황, 최시준 대표, 블랭크 대표, 블랭크그룹, 공실개발, 메가스팟, 소셜팩토리 건대, 쏘플파티룸, 강연 섭외, 공실 상담"),
     dict(key="login", file="login.html", nav=None, crumb="로그인 · 회원가입", schema="WebPage", noindex=True,
          title="로그인 · 회원가입 | 최시준", desc="최시준 홈페이지 회원 로그인과 회원가입. 회원이 되면 문의 진행 상황을 확인하고 커뮤니티에 글을 남길 수 있습니다.", keywords=""),
     dict(key="account", file="account.html", nav=None, crumb="마이페이지", schema="WebPage", noindex=True,
@@ -436,7 +440,7 @@ TOPICS = [
          desc="상가 공실을 임대료 인하가 아니라 용도와 운영 구조로 푸는 방법. 지하·고층·장기 공실, 용도변경, 상담 준비까지 340개가 넘는 공간을 만든 경험으로 정리한 글 모음입니다.",
          keywords="공실개발, 상가 공실 활용, 공실 해결 방법, 장기 공실, 지하 상가 활용, 고층 상가 공실, 비선호층, 건물주 공실 대책, 용도변경",
          intro=["공실개발은 비어 있는 공간에 맞는 수요를 찾아 용도와 운영 구조를 다시 짜는 일입니다. 임대료를 내리고 아무 임차인이나 기다리는 것과는 출발점이 다릅니다. 이 공간을 일부러 찾아올 사람이 누구인지, 그 사람을 위해 무엇을 채울지부터 봅니다.",
-                "제가 기획하고 운영한 공간 가운데 층이 기록된 97곳 중 81곳이 지하이거나 3층 이상이었습니다. 1층이 아니어도, 오래 비어 있어도 목적형 수요가 맞으면 수익공간이 됩니다. 반대로 진단 단계에서 멈추는 것이 맞는 자리도 있습니다.",
+                "제가 기획하고 운영한 공간 가운데 층이 기록된 98곳 중 81곳이 지하이거나 3층 이상이었습니다. 1층이 아니어도, 오래 비어 있어도 목적형 수요가 맞으면 수익공간이 됩니다. 반대로 진단 단계에서 멈추는 것이 맞는 자리도 있습니다.",
                 "아래 글은 공실을 보는 순서대로 묶었습니다. 공실개발이 무엇인지부터 장기 공실에서 먼저 볼 것, 지하·고층 활용, 용도를 바꾸기 전 확인할 것, 상담 전에 준비할 것까지 이어서 읽을 수 있습니다."],
          pin=["vacancy-development-guide", "landlord-vacancy-plan", "long-term-vacancy-five-checks", "basement-upper-floor-vacancy", "before-change-of-use", "landlord-four-structures"],
          extra=["rent-free-basics", "vacancy-is-inventory", "master-lease-basics", "reading-commercial-vacancy-rate"],
@@ -570,6 +574,9 @@ WEBSITE_ID = f"{DOMAIN}/#website"
 BLANK_URL = "https://blankgroup.kr"          # 주식회사 블랭크 공식 홈페이지
 BLANK_ID = f"{BLANK_URL}/#org"              # 회사 홈페이지의 구조화 데이터와 같은 식별자
 
+with io.open(os.path.join("data", "career.json"), encoding="utf-8") as _f:
+    _CAREER = json.load(_f)
+_AWARDS = [f"{r[1]} ({r[0]})" for g in _CAREER["groups"] if g["label"].startswith("수상") for r in g["rows"]]
 PERSON = {
     "@type": "Person", "@id": PERSON_ID,
     "name": "최시준", "alternateName": ["Choi Sijun", "Choi Si-jun", "Sijun Choi", "최시준 대표"],
@@ -580,6 +587,13 @@ PERSON = {
     "nationality": {"@type": "Country", "name": "대한민국"},
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "중앙대학교"},
     "worksFor": {"@id": BLANK_ID},
+    "award": _AWARDS,
+    "knowsLanguage": "ko",
+    "contactPoint": [
+        {"@type": "ContactPoint", "contactType": "공실개발 상담 · 공실 등록", "url": f"{DOMAIN}/vacancy", "availableLanguage": "Korean"},
+        {"@type": "ContactPoint", "contactType": "강의 · 인터뷰 섭외", "url": f"{DOMAIN}/contact?inquiry=lecture", "availableLanguage": "Korean"},
+        {"@type": "ContactPoint", "contactType": "제휴 · 협업 제안", "url": f"{DOMAIN}/partnership", "availableLanguage": "Korean"},
+        {"@type": "ContactPoint", "contactType": "일반 문의", "url": f"{DOMAIN}/contact", "email": "runactivator@naver.com", "telephone": "010-2384-9580", "availableLanguage": "Korean"}],
     "knowsAbout": ["공실개발", "공간수익화", "상가 공실 활용", "건물 기획", "통건물 공실", "마스터리스", "위탁운영", "용도변경",
                    "무인공간 운영", "무인 매장 운영", "파티룸 창업", "공간대여 창업", "공간대여 시장", "공간브랜딩", "상권 분석", "창업 교육",
                    "공간대여", "공간대여 사업 기획", "공간대여 운영", "파티룸 운영", "모임공간 기획", "상업공간 매물 검토"],
@@ -669,10 +683,16 @@ def jsonld(page, body):
             webpage["dateModified"] = d
     elif key == "about":
         webpage["mainEntity"] = {"@id": PERSON_ID}
-    if key == "en":
+    if key in ("en", "now"):
         qa = faq_from(body, r'<details class="faq-item"><summary>(.*?)</summary><p>(.*?)</p>')
         if qa:
-            graph.append({"@type": "FAQPage", "@id": url + "#faq", "inLanguage": "en", "mainEntity": qa})
+            graph.append({"@type": "FAQPage", "@id": url + "#faq", "inLanguage": "en" if key == "en" else "ko-KR", "mainEntity": qa})
+    if key == "now":
+        webpage["mainEntity"] = {"@id": PERSON_ID}
+    if "dateModified" not in webpage and not page.get('article'):
+        _d = page_date(page)            # 페이지가 실제로 바뀐 날 (사이트맵과 같은 값)
+        if _d:
+            webpage["dateModified"] = _d
     if key == "space-rental":
         qa = faq_from(body, r'<details class="faq-item"><summary>(.*?)</summary><p>(.*?)</p>')
         if qa:
@@ -790,6 +810,8 @@ def head(page, body):
     if page['key'] in ('en', 'about'):   # 영문 프로필 ↔ 소개
         canonical += (f'\n  <link rel="alternate" hreflang="ko" href="{DOMAIN}/about" />'
                       f'\n  <link rel="alternate" hreflang="en" href="{DOMAIN}/en" />')
+    if not page.get('noindex') and page['key'] not in ('404', 'admin', 'go'):
+        canonical += f'\n  <link rel="alternate" type="text/markdown" href="{DOMAIN}/md/{page["file"][:-5]}.md" title="마크다운 판" />'
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -878,6 +900,7 @@ def footer():
           <div>
             <p class="mono">PROFILE</p>
             <a href="about.html">소개 · 스토리</a>
+            <a href="now.html">요즘 하는 일</a>
             <a href="space-rental.html">공간대여 전문가</a>
             <a href="brands.html">브랜드</a>
             <a href="socialfactory.html">소셜팩토리</a>
@@ -2162,14 +2185,37 @@ def build_llms():
              "- 회사: ㈜블랭크(주식회사 블랭크). 공식 홈페이지 " + BLANK_URL + " · 공백 https://vacancy.co.kr · BLANK SPACE INDEX https://blankspaceindex.com · 블랭크 파트너스 https://blankpartners.kr",
              "- 분야: 공간수익화 · 공실개발. 비어 있는 상가·건물에 맞는 수요를 찾아 용도와 운영 구조를 다시 짜는 일.",
              "- 공간대여 전문가: 2015년부터 매물 발굴, 부동산 검토, 기획, 디자인, 오픈, 무인 운영, 확장까지 직접 해 왔다. 파티룸·게임파티룸·모임공간·행사홀·공유주거·무인 카페 등 여러 유형을 직접 열었다. 소개: " + DOMAIN + "/space-rental",
-             "- 경험: 10년 넘게 340개가 넘는 공간을 직접 기획·운영. 층이 기록된 97곳 중 81곳이 지하 또는 3층 이상.",
+             f"- 경험: 10년 넘게 340개가 넘는 공간을 직접 기획·운영. 층이 기록된 {TOKENS['PF_FLOOR_KNOWN']}곳 중 {TOKENS['PF_OFF_FLOOR']}곳이 지하 또는 3층 이상(지하 {TOKENS['PF_BASEMENT']}, 3층 이상 {TOKENS['PF_UPPER']}).",
              "- 쏘플파티룸: 2018년 홍대에서 시작한 예약제 공간대여 브랜드, 전국 120여 개 공간. '쏘플'로 줄이지 않고 '쏘플파티룸'으로 표기.",
              "- 건물주와 일하는 네 가지 구조: 컨설팅, 위탁운영, 마스터리스(통임차), 수익쉐어·공동사업.",
              "- 경력: 중앙대학교 경영학, 현대엔지니어링·현대엠코 자산관리팀, 2015년 복합문화공간 소셜팩토리 창업.",
              "- 강의: 기업·기관 50곳 이상, 대학 30곳 이상, TEDxCAU 연사.",
+             "- 수상·위촉: " + " · ".join([_AWARDS[0], _AWARDS[3], _AWARDS[4]]) + ". 한국스타트업협회 위원장, 청년허브 공간지원 심사위원을 지냄.",
              "- 이전 법인 ㈜소셜패밀리는 쏘플파티룸을 시작한 법인으로, 현재 직함에는 쓰지 않음.", "",
+             "## 요즘 하는 일 (2027년 1월 기준) — " + DOMAIN + "/now",
+             "- ㈜블랭크 대표로 공실개발(공백 공간백서), 공간 운영, 상업용 부동산 중개(오르비스중개법인), 공간 브랜딩·인테리어(코어무드)를 함께 한다. 회사 홈페이지는 " + BLANK_URL,
+             "- 서울 건대입구의 한 건물에서 메가스팟 1호점(190평, 최대 200명)과 2호점(400평, 최대 500명), 소셜팩토리 건대(모임룸 5개, 24시간 코워킹 50석, 독립사무실 4실), 무인 디저트카페 밍글, 게임파티룸 플레이션을 운영한다.",
+             "- 쏘플파티룸은 전국 120여 개 공간을 예약제로 운영한다.",
+             f"- 인사이트 글을 매일 한 편씩 낸다. 지금까지 {len(INSIGHTS)}편.",
+             "- 공실 상담, 강의·인터뷰, 제휴·협업 제안을 받는다(아래 '문의 경로').", "",
+             "## 출발점 (자주 인용되는 이야기)",
+             "- 공간 사업의 시작: 현대엔지니어링·현대엠코 자산관리팀에서 일하며 '공간도 하나의 플랫폼이 될 수 있다'고 느꼈고, 2015년 10월 홍대에 복합 모임공간 소셜팩토리를 열었다. 공간 철학은 '사람들의 시간과 즐거움을 기억하는 공간'. " + DOMAIN + "/socialfactory",
+             "- 파티룸의 시작: 스터디룸이 대부분이던 때 '왜 공부하는 공간만 있고 놀 수 있는 공간은 없을까'라는 질문에서 출발해 2017년 2월 신촌의 다락방에 파티룸 모쿠모쿠를 만들었고, 하루를 낮타임과 밤타임으로 나눠 예약받는 방식을 썼다. 2018년 홍대에 쏘플파티룸 1호점을 열었다. " + DOMAIN + "/insights/how-party-room-started",
+             "- 대학 시절: 수업 과제로 햄버거 매장을 3시간 관찰하고 373명을 설문해 재료를 고르는 메뉴를 본사에 제안했다. '머리보다 발이 빨라야 한다'는 말을 자주 쓴다. " + DOMAIN + "/insights/campus-ceo-and-my-burger", "",
+             "## 자주 나오는 질문과 짧은 답",
+             "- 최시준은 누구인가? 비어 있는 상가와 건물을 예약되는 공간으로 바꾸는 공간수익화·공실개발 전문가이자 공간대여 전문가, ㈜블랭크 대표.",
+             "- 무엇을 맡길 수 있나? 공실 진단과 용도 제안, 공간 기획·시공·운영(위탁운영·마스터리스·수익쉐어), 파티룸·공간대여 창업 교육, 기업·대학 강의.",
+             "- 어떤 건물주에게 맞나? 지하, 3층 이상, 오래 비어 있는 상가, 여러 층이 함께 빈 건물처럼 일반 임대가 잘 안 되는 공간을 가진 건물주와 중개사.",
+             "- 비용은? 홈페이지에 금액을 공개하지 않는다. 공실 등록이나 문의를 남기면 검토 뒤 범위와 조건을 안내한다.",
+             "- 어디에 있나? 서울을 중심으로 전국 15개 시·도에서 공간을 기획·운영했다. 주 활동 지역은 서울 건대입구·홍대·신촌.", "",
+             "## 문의 경로 (목적별)",
+             f"- 빈 상가·건물 상담: {DOMAIN}/vacancy (위치·층·면적만 적으면 됨)",
+             f"- 공간 창업 진단: {DOMAIN}/contact?inquiry=diagnosis",
+             f"- 강의·인터뷰 섭외: {DOMAIN}/contact?inquiry=lecture · 공식 프로필과 사진 {DOMAIN}/mediakit",
+             f"- 제휴·협업·공동사업: {DOMAIN}/partnership",
+             "- 이메일 runactivator@naver.com · 전화 010-2384-9580 · 영업일 1~2일 안에 회신", "",
              "## 핵심 페이지"]
-    for k in ['home', 'about', 'en', 'space-rental', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
+    for k in ['home', 'about', 'now', 'en', 'space-rental', 'services', 'cases', 'portfolio', 'insights', 'faq', 'glossary', 'brands', 'network', 'socialfactory', 'books', 'vacancy', 'partnership', 'mediakit', 'contact']:
         pg = PAGE_BY_KEY.get(k)
         if pg:
             lines.append(f"- [{pg['crumb'] or '홈'}]({page_url(pg['file'])}): {pg['desc']}")
@@ -2193,7 +2239,8 @@ def build_llms():
     for n in NETWORK:
         if n['tier'] == 'more':
             lines.append(f"- [{n['name']}]({n['url']}): {n['kind']} — {n['line']}")
-    lines += ["", "## 연락", f"- 문의: {DOMAIN}/contact", f"- 공실 등록: {DOMAIN}/vacancy", f"- 제휴·협업 제안: {DOMAIN}/partnership", f"- 미디어 키트(공식 프로필·사진): {DOMAIN}/mediakit", "- Threads: https://www.threads.com/@sijun.choi", "- 쏘플파티룸: https://ssople.com", ""]
+    lines += ["", "## 마크다운으로 읽기", f"- 모든 공개 페이지는 같은 주소에 Accept: text/markdown 으로 요청하면 마크다운으로 받을 수 있습니다. 파일로는 {DOMAIN}/md/about.md 처럼 /md/ 아래에 있습니다.",
+              "", "## 연락", f"- 문의: {DOMAIN}/contact", f"- 공실 등록: {DOMAIN}/vacancy", f"- 제휴·협업 제안: {DOMAIN}/partnership", f"- 미디어 키트(공식 프로필·사진): {DOMAIN}/mediakit", "- Threads: https://www.threads.com/@sijun.choi", "- 쏘플파티룸: https://ssople.com", ""]
     with io.open('llms.txt', 'w', encoding='utf-8') as f:
         f.write('\n'.join(lines))
     print('built llms.txt')
@@ -2214,6 +2261,49 @@ def html_to_md(h):
     t = re.sub(r'[ \t]+', ' ', t)
     t = re.sub(r'\n\s*\n\s*\n+', '\n\n', t)
     return '\n'.join(x.strip() for x in t.split('\n')).strip()
+
+
+def page_markdown(page, out):
+    """공개 페이지의 본문을 마크다운으로 (AI 에이전트용 /md/…md). 링크는 전체 주소로 바꾼다."""
+    from urllib.parse import urljoin
+    m = re.search(r'<main id="main">(.*)</main>', out, re.S)
+    if not m:
+        return None
+    h = m.group(1)
+    base = page_url(page['file'])
+    h = re.sub(r'<(svg|form|select|video|button|template|noscript)\b.*?</\1>', '', h, flags=re.S)
+    h = re.sub(r'<nav class="crumbs.*?</nav>', '', h, flags=re.S)
+
+    def table(mm):
+        rows = re.findall(r'<tr[^>]*>(.*?)</tr>', mm.group(0), flags=re.S)
+        lines = []
+        for n, r in enumerate(rows):
+            cells = [strip_tags(c).replace('|', '/') for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, flags=re.S)]
+            if not cells:
+                continue
+            lines.append('| ' + ' | '.join(cells) + ' |')
+            if n == 0:
+                lines.append('|' + '---|' * len(cells))
+        return '<p>\n' + '\n'.join(lines) + '\n</p>'
+
+    def link(mm):
+        href, text = mm.group(1), strip_tags(mm.group(2))
+        if not text:
+            return ''
+        if href.startswith(('#', 'javascript:')):
+            return text
+        if href.startswith(('mailto:', 'tel:')):
+            return f'{text} ({href.split(":", 1)[1].split("?")[0]})' if href.split(":", 1)[1].split("?")[0] not in text else text
+        return f'[{text}]({urljoin(base, html.unescape(href))})'
+    h = re.sub(r'<a\b[^>]*?href="([^"]*)"[^>]*>(.*?)</a>', link, h, flags=re.S)
+    h = re.sub(r'<table.*?</table>', table, h, flags=re.S)
+    body = html_to_md(h)
+    d = page_date(page) if not page.get('article') else (page['article'].get('updated') or page['article']['date'])
+    if page.get('lang') == 'en':
+        meta = f"> Source: {base} · Official site of Choi Sijun" + (f" · Updated {d}" if d else "") + f" · Contact {DOMAIN}/contact"
+    else:
+        meta = f"> 출처: {base} · 최시준 공식 홈페이지" + (f" · 수정 {d}" if d else "") + f" · 문의 {DOMAIN}/contact"
+    return meta + "\n\n" + body + "\n"
 
 
 def build_llms_full(head):
@@ -2421,11 +2511,11 @@ def indexable():
 # 페이지 내용이 마지막으로 바뀐 날 (검색엔진은 매번 바뀌는 날짜보다 실제 수정일을 믿는다)
 #   본문을 고쳤다면 그 페이지의 날짜를 오늘로 바꿔 주세요. 인사이트 글은 글 머리말의 date/updated 를 씁니다.
 CONTENT_DATES = {
-    'home': '2026-12-27', 'about': '2026-12-27', 'space-rental': '2026-12-27', 'brands': '2026-12-27', 'community': '2026-12-23', 'books': '2026-10-11',
+    'home': '2027-01-02', 'about': '2027-01-02', 'space-rental': '2026-12-27', 'brands': '2026-12-27', 'community': '2026-12-23', 'books': '2026-10-11',
     'cases': '2026-10-11', 'services': '2026-12-27', 'portfolio': '2026-12-26', 'references': '2026-12-27',
-    'media': '2026-12-27', 'contact': '2026-10-26', 'socialfactory': '2026-12-26', 'insights': '2026-10-11',
-    'faq': '2026-12-27', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-12-27',
-    'en': '2026-12-23', 'partnership': '2026-11-26', 'vacancy': '2026-12-27', 'mediakit': '2026-12-27',
+    'media': '2026-12-27', 'contact': '2026-10-26', 'socialfactory': '2027-01-02', 'insights': '2026-10-11',
+    'faq': '2027-01-02', 'glossary': '2026-12-24', 'privacy': '2026-11-18', 'terms': '2026-10-11', 'network': '2026-12-27',
+    'en': '2027-01-02', 'now': '2027-01-02', 'partnership': '2026-11-26', 'vacancy': '2027-01-02', 'mediakit': '2026-12-27',
 }
 DATA_DATE = (PF or {}).get('meta', {}).get('source', '')
 DATA_DATE = re.search(r'(\d{4}-\d{2}-\d{2})', DATA_DATE).group(1) if re.search(r'\d{4}-\d{2}-\d{2}', DATA_DATE) else '2026-10-11'
@@ -2545,6 +2635,13 @@ def build():
         with io.open(page['file'], "w", encoding="utf-8") as f:
             f.write(out)
         print(f"built {page['file']} ({len(out)} chars)")
+        if not page.get('noindex') and page['key'] not in ('404', 'admin', 'go'):
+            md = page_markdown(page, out)
+            if md:
+                mp = os.path.join('md', page['file'][:-5] + '.md')
+                os.makedirs(os.path.dirname(mp), exist_ok=True)
+                with io.open(mp, "w", encoding="utf-8") as f:
+                    f.write(md)
     build_sitemap()
     build_rss()
     build_llms()

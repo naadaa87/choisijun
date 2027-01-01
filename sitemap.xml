@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://choisijun.com/</loc><lastmod>2027-01-01</lastmod><priority>1.0</priority>
+  <url><loc>https://choisijun.com/</loc><lastmod>2027-01-02</lastmod><priority>1.0</priority>
     <video:video><video:thumbnail_loc>https://choisijun.com/assets/video/showreel-poster-b.jpg</video:thumbnail_loc><video:title>최시준 쇼릴 2026</video:title><video:description>340개+ 공간, 쏘플파티룸, AI 에이전트 13종, 마이웍스, 강의와 전자책까지 15초로 담은 최시준 쇼릴.</video:description><video:content_loc>https://choisijun.com/assets/video/showreel-2026b-1080.mp4</video:content_loc><video:duration>15</video:duration><video:publication_date>2026-10-10T09:00:00+09:00</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
-  <url><loc>https://choisijun.com/about</loc><lastmod>2026-12-27</lastmod><priority>0.9</priority>
+  <url><loc>https://choisijun.com/about</loc><lastmod>2027-01-02</lastmod><priority>0.9</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/about.jpg</image:loc></image:image>
     <image:image><image:loc>https://choisijun.com/assets/profile.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/space-rental</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority>
@@ -21,10 +21,10 @@
     <image:image><image:loc>https://choisijun.com/assets/og/portfolio.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/references</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/references.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/media</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority>
+  <url><loc>https://choisijun.com/media</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority>
     <video:video><video:thumbnail_loc>https://choisijun.com/assets/video/showreel-poster-b.jpg</video:thumbnail_loc><video:title>최시준 쇼릴 2026</video:title><video:description>340개+ 공간, 쏘플파티룸, AI 에이전트 13종, 마이웍스, 강의와 전자책까지 15초로 담은 최시준 쇼릴.</video:description><video:content_loc>https://choisijun.com/assets/video/showreel-2026b-1080.mp4</video:content_loc><video:duration>15</video:duration><video:publication_date>2026-10-10T09:00:00+09:00</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
     <image:image><image:loc>https://choisijun.com/assets/og/media.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/vacancy</loc><lastmod>2026-12-27</lastmod><priority>0.9</priority>
+  <url><loc>https://choisijun.com/vacancy</loc><lastmod>2027-01-02</lastmod><priority>0.9</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/vacancy.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/mediakit</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/mediakit.jpg</image:loc></image:image>
@@ -33,18 +33,20 @@
     <image:image><image:loc>https://choisijun.com/assets/og/partnership.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/contact</loc><lastmod>2026-10-26</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/contact.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/socialfactory</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/socialfactory</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/socialfactory.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights</loc><lastmod>2027-01-01</lastmod><priority>0.9</priority>
+  <url><loc>https://choisijun.com/insights</loc><lastmod>2027-01-02</lastmod><priority>0.9</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insights.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/faq</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/faq</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/faq.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/glossary</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/glossary.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/network</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/network.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/en</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority>
+  <url><loc>https://choisijun.com/en</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/en.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/now</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/now.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/privacy</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/privacy.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/terms</loc><lastmod>2026-10-11</lastmod><priority>0.6</priority>
@@ -61,6 +63,8 @@
     <image:image><image:loc>https://choisijun.com/assets/og/region-gyeongsang.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/portfolio-jeolla</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/region-jeolla.jpg</image:loc></image:image></url>
+  <url><loc>https://choisijun.com/insights/how-party-room-started</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
+    <image:image><image:loc>https://choisijun.com/assets/og/insight-how-party-room-started.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/lecture-principles</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-lecture-principles.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/daily-numbers-for-space</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority>
@@ -141,7 +145,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-revenue-share-lease.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/structure-not-space</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-structure-not-space.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/megaspot-190</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/megaspot-190</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-megaspot-190.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/questions-from-lectures</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-questions-from-lectures.jpg</image:loc></image:image></url>
@@ -229,7 +233,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-consultation-prep.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/cafe-to-unmanned</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-cafe-to-unmanned.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/basement-upper-floor-vacancy</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/basement-upper-floor-vacancy</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-basement-upper-floor-vacancy.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/vacancy-is-inventory</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-vacancy-is-inventory.jpg</image:loc></image:image></url>
@@ -237,7 +241,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/insight-unmanned-is-process.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/rental-business-is-structure</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/insight-rental-business-is-structure.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-vacancy</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-vacancy</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-vacancy.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/topic-building</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-building.jpg</image:loc></image:image></url>
@@ -247,7 +251,7 @@
     <image:image><image:loc>https://choisijun.com/assets/og/topic-unmanned.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/topic-market</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-market.jpg</image:loc></image:image></url>
-  <url><loc>https://choisijun.com/insights/topic-story</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority>
+  <url><loc>https://choisijun.com/insights/topic-story</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-story.jpg</image:loc></image:image></url>
   <url><loc>https://choisijun.com/insights/topic-lecture</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority>
     <image:image><image:loc>https://choisijun.com/assets/og/topic-lecture.jpg</image:loc></image:image></url>
