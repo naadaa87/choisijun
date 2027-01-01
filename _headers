@@ -1,6 +1,7 @@
 # HTML은 매번 최신 확인 (배포 후 옛 화면 방지)
 /
   Cache-Control: public, max-age=0, must-revalidate
+  Link: </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", </md/index.md>; rel="alternate"; type="text/markdown", </rss.xml>; rel="alternate"; type="application/rss+xml"
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
